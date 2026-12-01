@@ -1,22 +1,18 @@
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie" data-md-element="460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39" data-md-kind="Objecttype">
 <h2>Poerenfunderingsconstructie</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Poerenfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Poerenfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Het gebruik van betonnen blokken als fundering.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/poerenfundering">https://definities.geostandaarden.nl/fundering/begrip/poerenfundering</a></td>
@@ -27,26 +23,16 @@
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="bbb4e6fc-a4c3-4734-adeb-161b1afeeb05" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Poerenfunderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie">Poerenfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>

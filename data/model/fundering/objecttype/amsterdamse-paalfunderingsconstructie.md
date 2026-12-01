@@ -1,25 +1,21 @@
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie" data-md-element="25a3f37a-adbc-43d8-b307-ccdd8a93da39" data-md-kind="Objecttype">
 <h2>Amsterdamse paalfunderingsconstructie</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Amsterdamse paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Amsterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -27,26 +23,16 @@
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-element="6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.generalisatie-Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie">Amsterdamse paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -57,7 +43,7 @@
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -71,36 +57,36 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">materiaal kesp</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-ref="4d926ba9-273c-48f8-8391-5b9352f65ec0">materiaal kesp</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
-</td>
-<td>
-1</td>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">materiaal schuifhout</a>
-</td>
-<td>
-</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">materiaal langshout</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-ref="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7">materiaal schuifhout</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-ref="23ff14fe-3fab-46de-a521-27dabc4ad8d2">materiaal langshout</a>
+</td>
+<td>
+</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 1</td>
@@ -111,28 +97,28 @@
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-element="4d926ba9-273c-48f8-8391-5b9352f65ec0" data-md-kind="Attribuutsoort">
 <h6>materiaal kesp</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20kesp</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal kesp</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -140,28 +126,28 @@
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-element="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7" data-md-kind="Attribuutsoort">
 <h6>materiaal schuifhout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20schuifhout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal schuifhout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -169,28 +155,28 @@
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-element="23ff14fe-3fab-46de-a521-27dabc4ad8d2" data-md-kind="Attribuutsoort">
 <h6>materiaal langshout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20langshout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal langshout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>

@@ -1,41 +1,39 @@
-# Informatiemodel CIM - Funderingen {#informatiemodel_informatiemodel_funderingen}
+<h1 id="informatiemodel_informatiemodel_funderingen" data-md-element="5aa4923a-6258-4e7b-8bba-ae7192501e3a" data-md-kind="Informatiemodel">Informatiemodel CIM - Funderingen</h1>
 
-## Domein Fundering {#informatiemodel_informatiemodel_funderingen_domein_fundering}
+<h2 id="informatiemodel_informatiemodel_funderingen_domein_fundering" data-md-element="d5b79c53-de12-4a23-9958-67fe7bf70ad5" data-md-kind="Domein">Domein Fundering</h2>
 
-<figure data-md-diagram="05d4974a-4d67-3ba3-a19a-bba94e961eae">
+<figure data-md-diagram="d6c37e50-97dc-4e50-9450-ba879b5191f6">
 <div data-include="data/model/fundering/package-view.svg" data-include-format="html"><img src="data/model/fundering/package-view.png" alt="Domein Fundering" loading="lazy"></div>
 <figcaption>Domein Fundering</figcaption>
 </figure>
 
 ### Objecttypen
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-element="a38199bc-c88a-4e9a-8bc6-29a45c144251" data-md-kind="Objecttype">
 <h4>Pand</h4>
 
 <figure data-md-diagram="0bdf254d-bdc6-4063-8167-15c9d0e4b174">
-<div data-include="data/model/fundering/objecttype/pand.pandtypologie.svg" data-include-format="html"><img src="data/model/fundering/objecttype/pand.pandtypologie.png" alt="Pandtypologie" loading="lazy"></div>
-<figcaption>Pandtypologie</figcaption>
+<div data-include="data/model/fundering/objecttype/pand.pand-detail.svg" data-include-format="html"><img src="data/model/fundering/objecttype/pand.pand-detail.png" alt="Pand (Detail)" loading="lazy"></div>
+<figcaption>Pand (Detail)</figcaption>
 </figure>
+
+<div data-include-format="markdown" data-include="md-notes/fundering/objecttype/pand.md"></div>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pand</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Pand</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een pand is een kleinste bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/Pand">https://definities.geostandaarden.nl/fundering/begrip/Pand</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/pand">https://definities.geostandaarden.nl/fundering/begrip/pand</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -43,26 +41,16 @@
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_generalisatie_pand" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_generalisatie_pand" data-md-element="f6d496ce-acd2-44e9-8b2b-157405cb1b7e" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pand.generalisatie-Pand</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_imbag_domein_objecten_objecttype_pand">Pand (IMBAG)</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -73,7 +61,7 @@
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -87,7 +75,7 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_bouwtekening">bouwtekening</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_bouwtekening" data-md-ref="52eedaba-ac63-40a4-a53b-5645b5a591e3">bouwtekening</a>
 </td>
 <td>
 </td>
@@ -99,12 +87,12 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_pandtype">pandtype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_pandtype" data-md-ref="12678a15-5fab-4b4e-bba3-9513667dd27f">pandtype</a>
 </td>
 <td>
 Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden.</td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen">Pandtype - nog te vervangen</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype" data-md-ref="694f096f-e4bd-43e0-84dc-e557170e086c">Pandtype</a>
 </td>
 <td>
 1</td>
@@ -115,28 +103,28 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_bouwtekening">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_bouwtekening" data-md-element="52eedaba-ac63-40a4-a53b-5645b5a591e3" data-md-kind="Attribuutsoort">
 <h6>bouwtekening</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pand.bouwtekening</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>bouwtekening</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -144,39 +132,43 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_pandtype">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_pandtype" data-md-element="12678a15-5fab-4b4e-bba3-9513667dd27f" data-md-kind="Attribuutsoort">
 <h6>pandtype</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pand.pandtype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>pandtype</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Voorbeelden zijn alleenstaand pand, twee-onder-een-kappand, seriematig rijtjespand, niet-seriematig rijtjespand en appartementspand.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype">https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/pandtype">https://definities.geostandaarden.nl/fundering/begrip/pandtype</a></td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
-<th>Indicatie classificerend</th>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Ja</td>
 </tr>
 <tbody>
 </tbody>
@@ -186,25 +178,26 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-element="9c0db91c-3fd9-422c-ba0c-461e5758aefc" data-md-kind="Objecttype">
 <h4>Funderingsconstructie</h4>
+
+<figure data-md-diagram="1855f934-4721-46c4-9e90-53eeeca6b81e">
+<div data-include="data/model/fundering/objecttype/funderingsconstructie.funderingsconstructie-detail.svg" data-include-format="html"><img src="data/model/fundering/objecttype/funderingsconstructie.funderingsconstructie-detail.png" alt="Funderingsconstructie (Detail)" loading="lazy"></div>
+<figcaption>Funderingsconstructie (Detail)</figcaption>
+</figure>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Funderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een constructie die de belastingen van één of meer panden of delen ervan overdraagt aan de ondergrond, van één funderingstype is en als één samenhangend geheel is gerealiseerd.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/funderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/funderingsconstructie</a></td>
@@ -215,26 +208,16 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_generalisatie_constructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_generalisatie_constructie" data-md-element="ec348b98-1130-411f-a9fe-762b4da6656d" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.generalisatie-Constructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie">Constructie (NEN 3610:2022 - Basismodel geo-informatie)</a>
+<a class="link" href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie" data-md-ref="50512610-75a0-4946-88ea-260ecf19cdd7">Constructie (NEN 3610:2022 - Basismodel geo-informatie)</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -245,7 +228,7 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -259,7 +242,7 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur">oorspronkelijke technische levensduur</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur" data-md-ref="55857344-cc9e-4442-b9d7-67733c53c127">oorspronkelijke technische levensduur</a>
 </td>
 <td>
 </td>
@@ -271,7 +254,7 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau">aanlegniveau</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-ref="191af0b0-d133-42b6-b9a8-2b87089098bd">aanlegniveau</a>
 </td>
 <td>
 Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</td>
@@ -283,7 +266,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte">aanleghoogte</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte" data-md-ref="8affa587-5add-4e7c-b1b8-9cd2a78f0052">aanleghoogte</a>
 </td>
 <td>
 </td>
@@ -299,7 +282,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht Relatiesoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -313,36 +296,36 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt">draagt</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt" data-md-ref="28fda92e-09de-48b4-a1de-34ed5311c98a">draagt</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 <td>
 1..*</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van">draagt panden van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van" data-md-ref="84b6f96e-a1ea-4f52-ac38-74f441299471">draagt panden van</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">Funderingseenheid</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">is gekoppeld aan</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan" data-md-ref="8337aa3c-7af6-483b-8a29-450e7138799d">is gekoppeld aan</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 <td>
 0..*</td>
@@ -353,28 +336,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur" data-md-element="55857344-cc9e-4442-b9d7-67733c53c127" data-md-kind="Attribuutsoort">
 <h6>oorspronkelijke technische levensduur</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.oorspronkelijke%20technische%20levensduur</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>oorspronkelijke technische levensduur</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -382,37 +365,37 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd" data-md-kind="Attribuutsoort">
 <h6>aanlegniveau</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.aanlegniveau</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>aanlegniveau</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/aanlegniveau">https://definities.geostandaarden.nl/fundering/begrip/aanlegniveau</a></td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -420,28 +403,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte" data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052" data-md-kind="Attribuutsoort">
 <h6>aanleghoogte</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.aanleghoogte</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>aanleghoogte</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -453,147 +436,147 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Details Relatiesoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt" data-md-element="28fda92e-09de-48b4-a1de-34ed5311c98a" data-md-kind="Relatiesoort">
 <h6>draagt</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.draagt</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>draagt</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 </tr>
 <tbody>
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van" data-md-element="84b6f96e-a1ea-4f52-ac38-74f441299471" data-md-kind="Relatiesoort">
 <h6>draagt panden van</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.draagt%20panden%20van</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>draagt panden van</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">Funderingseenheid</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
 </td>
 </tr>
 <tbody>
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan" data-md-element="8337aa3c-7af6-483b-8a29-450e7138799d" data-md-kind="Relatiesoort">
 <h6>is gekoppeld aan</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingsconstructie.is%20gekoppeld%20aan</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>is gekoppeld aan</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..*</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
 <tbody>
@@ -602,28 +585,33 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-element="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29" data-md-kind="Objecttype">
 <h5>Diepe funderingsconstructie</h5>
+
+<figure data-md-diagram="ff0403b6-f55c-47ad-8a72-86dba97b029d">
+<div data-include="data/model/fundering/objecttype/diepe-funderingsconstructie.diepe-funderingsconstructie-detail.svg" data-include-format="html"><img src="data/model/fundering/objecttype/diepe-funderingsconstructie.diepe-funderingsconstructie-detail.png" alt="Diepe funderingsconstructie (Detail)" loading="lazy"></div>
+<figcaption>Diepe funderingsconstructie (Detail)</figcaption>
+</figure>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Diepe%20funderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Diepe funderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Fundering in diepere lagen, ontleent draagkracht aan wrijving langs de schacht en weerstand van de paalpunt</td>
+<td>Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een diepe funderingsconstructie ontleent draagkracht aan wrijving langs de schacht van de palen en weerstand van de paalpunten.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/diepe_fundering">https://definities.geostandaarden.nl/fundering/begrip/diepe_fundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/diepe_funderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/diepe_funderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -631,26 +619,16 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_generalisatie_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-element="604f13be-dc28-4c17-8a0b-7e6a3f9f2490" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Diepe%20funderingsconstructie.generalisatie-Funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie">Diepe funderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -661,7 +639,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -675,7 +653,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoet">diepte paalvoet</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoet" data-md-ref="a2eb2076-2e19-483e-a47a-457e7eb14c8b">diepte paalvoet</a>
 </td>
 <td>
 </td>
@@ -687,7 +665,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_aantal_palen">aantal palen</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_aantal_palen" data-md-ref="ef429346-835e-4af8-b41d-3e25545d7b3d">aantal palen</a>
 </td>
 <td>
 </td>
@@ -699,7 +677,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalkop">diepte paalkop</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalkop" data-md-ref="6a8016ac-c89a-4d18-b45e-ee6401872849">diepte paalkop</a>
 </td>
 <td>
 </td>
@@ -715,28 +693,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoet">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoet" data-md-element="a2eb2076-2e19-483e-a47a-457e7eb14c8b" data-md-kind="Attribuutsoort">
 <h6>diepte paalvoet</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Diepe%20funderingsconstructie.diepte%20paalvoet</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>diepte paalvoet</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -744,28 +722,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_aantal_palen">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_aantal_palen" data-md-element="ef429346-835e-4af8-b41d-3e25545d7b3d" data-md-kind="Attribuutsoort">
 <h6>aantal palen</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Diepe%20funderingsconstructie.aantal%20palen</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>aantal palen</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -773,28 +751,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalkop">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalkop" data-md-element="6a8016ac-c89a-4d18-b45e-ee6401872849" data-md-kind="Attribuutsoort">
 <h6>diepte paalkop</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Diepe%20funderingsconstructie.diepte%20paalkop</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>diepte paalkop</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -804,28 +782,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-element="9081da8e-8784-4b3f-9c5e-e158f51ce8cf" data-md-kind="Objecttype">
 <h6>Houten paalfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Houten paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/houten_paalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/houten_paalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -833,26 +811,16 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="78ddceac-f03b-4585-8ee6-11f7f921dcd2" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie.generalisatie-Diepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie">Diepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -863,7 +831,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -877,7 +845,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout">bovenkant funderingshout</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-ref="d992911e-ca26-4939-baae-e4807b5e8256">bovenkant funderingshout</a>
 </td>
 <td>
 </td>
@@ -889,7 +857,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_aanleghoogte_funderingshout">aanleghoogte funderingshout</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_aanleghoogte_funderingshout" data-md-ref="4b716a83-1ce9-4c10-95f2-f71a367a95a0">aanleghoogte funderingshout</a>
 </td>
 <td>
 </td>
@@ -901,12 +869,47 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houttype">houttype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houttype" data-md-ref="77610092-cb30-4026-86e9-eb6fd7d6cbe2">houttype</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype">Houttype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype" data-md-ref="b546aa73-c542-4620-809d-3b8a36c401a0">Houttype</a>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_oplanger" data-md-ref="7ef4c72a-2646-41c0-b412-5314e4f1fd67">oplanger</a>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_oplanger" data-md-ref="35a22d39-7ff0-4067-8524-ec2d441402c0">materiaal oplanger</a>
+</td>
+<td>
+</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_lengte_oplanger" data-md-ref="44ecd98f-ad96-46b3-b5a2-1daa81894630">lengte oplanger</a>
+</td>
+<td>
+</td>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
 <td>
 1</td>
@@ -917,28 +920,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-element="d992911e-ca26-4939-baae-e4807b5e8256" data-md-kind="Attribuutsoort">
 <h6>bovenkant funderingshout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie.bovenkant%20funderingshout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>bovenkant funderingshout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -946,28 +949,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_aanleghoogte_funderingshout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_aanleghoogte_funderingshout" data-md-element="4b716a83-1ce9-4c10-95f2-f71a367a95a0" data-md-kind="Attribuutsoort">
 <h6>aanleghoogte funderingshout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie.aanleghoogte%20funderingshout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>aanleghoogte funderingshout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -975,28 +978,115 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houttype">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houttype" data-md-element="77610092-cb30-4026-86e9-eb6fd7d6cbe2" data-md-kind="Attribuutsoort">
 <h6>houttype</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie.houttype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>houttype</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_oplanger" data-md-element="7ef4c72a-2646-41c0-b412-5314e4f1fd67" data-md-kind="Attribuutsoort">
+<h6>oplanger</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>oplanger</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_oplanger" data-md-element="35a22d39-7ff0-4067-8524-ec2d441402c0" data-md-kind="Attribuutsoort">
+<h6>materiaal oplanger</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>materiaal oplanger</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_lengte_oplanger" data-md-element="44ecd98f-ad96-46b3-b5a2-1daa81894630" data-md-kind="Attribuutsoort">
+<h6>lengte oplanger</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>lengte oplanger</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1006,28 +1096,24 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie" class="notoc">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie" data-md-element="25a3f37a-adbc-43d8-b307-ccdd8a93da39" data-md-kind="Objecttype" class="notoc">
 <h6>Amsterdamse paalfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Amsterdamse paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Amsterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/amsterdamse_paalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -1035,26 +1121,16 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-element="6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.generalisatie-Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie">Amsterdamse paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -1065,7 +1141,7 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -1079,36 +1155,36 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">materiaal kesp</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-ref="4d926ba9-273c-48f8-8391-5b9352f65ec0">materiaal kesp</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
-</td>
-<td>
-1</td>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">materiaal schuifhout</a>
-</td>
-<td>
-</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">materiaal langshout</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-ref="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7">materiaal schuifhout</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-ref="23ff14fe-3fab-46de-a521-27dabc4ad8d2">materiaal langshout</a>
+</td>
+<td>
+</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 1</td>
@@ -1119,28 +1195,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-element="4d926ba9-273c-48f8-8391-5b9352f65ec0" data-md-kind="Attribuutsoort">
 <h6>materiaal kesp</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20kesp</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal kesp</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1148,28 +1224,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-element="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7" data-md-kind="Attribuutsoort">
 <h6>materiaal schuifhout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20schuifhout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal schuifhout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1177,28 +1253,28 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-element="23ff14fe-3fab-46de-a521-27dabc4ad8d2" data-md-kind="Attribuutsoort">
 <h6>materiaal langshout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Amsterdamse%20paalfunderingsconstructie.materiaal%20langshout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal langshout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1210,29 +1286,25 @@ Niveau van de onderkant van het funderingselement t.o.v. een referentieniveau.</
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie" class="notoc">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie" data-md-element="af3c29dc-87e1-45a5-94fa-91fc5c06f61b" data-md-kind="Objecttype" class="notoc">
 <h6>Rotterdamse paalfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Rotterdamse%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Rotterdamse paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>
 Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/rotterdamse_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/rotterdamse_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/rotterdamse_paalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/rotterdamse_paalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -1240,26 +1312,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-element="55276de7-1afd-4c2c-a0b6-63340a7deb07" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Rotterdamse%20paalfunderingsconstructie.generalisatie-Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie">Rotterdamse paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -1270,7 +1332,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -1284,36 +1346,36 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">materiaal schuifhout</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-ref="cdd7bb80-816a-41b8-b463-ffe0e19e0796">materiaal schuifhout</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
-</td>
-<td>
-1</td>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">materiaal langshout</a>
-</td>
-<td>
-</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">materiaal kesp</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-ref="e78fa87d-af36-4a09-bccf-929ee8de82c3">materiaal langshout</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal">Materiaal</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
+<td>
+1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-ref="82a72a8d-5ee6-44a5-9ea4-3aeefe8f9c6a">materiaal kesp</a>
+</td>
+<td>
+</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
 0...1</td>
@@ -1324,28 +1386,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-element="cdd7bb80-816a-41b8-b463-ffe0e19e0796" data-md-kind="Attribuutsoort">
 <h6>materiaal schuifhout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Rotterdamse%20paalfunderingsconstructie.materiaal%20schuifhout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal schuifhout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1353,28 +1415,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-element="e78fa87d-af36-4a09-bccf-929ee8de82c3" data-md-kind="Attribuutsoort">
 <h6>materiaal langshout</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Rotterdamse%20paalfunderingsconstructie.materiaal%20langshout</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal langshout</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1382,272 +1444,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-element="82a72a8d-5ee6-44a5-9ea4-3aeefe8f9c6a" data-md-kind="Attribuutsoort">
 <h6>materiaal kesp</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Rotterdamse%20paalfunderingsconstructie.materiaal%20kesp</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal kesp</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0...1</td>
 </tr>
-<tr>
-<th>Indicatie classificerend</th>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
 <td>Nee</td>
 </tr>
-<tbody>
-</tbody>
-</table>
-</section>
-</section>
-
-</section>
-
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonkop" class="notoc">
-<h6>Houten paalfunderingsconstructie met betonkop</h6>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonkop</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Houten paalfunderingsconstructie met betonkop</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Bij houten paalfunderingen kan de overgang tussen paal en funderingsbalk kwetsbaar zijn, vooral als deze zich rond de grondwaterlijn bevindt. Zodra het hout afwisselend nat en droog wordt, kan rotting optreden. Om dit te voorkomen, werd vanaf het einde van de 19e eeuw, soms een betonnen kop op de houten paal aangebracht. Deze betonkop fungeert als een beschermende laag. De houten paal blijft hierbij onder water, terwijl de betonkop de bovenzijde van het hout afsluit tegen zuurstof en vochtwisselingen. Deze methode werd tot halverwege de 20e eeuw veel toegepast bij nieuwbouw op houten palen.</td>
-</tr>
-<tr>
-<th>Begrip</th>
-<td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering_met_betonkop">https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering_met_betonkop</a></td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-<section class="notoc">
-<h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonkop_generalisatie_houten_paalfunderingsconstructie" style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonkop.generalisatie-Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonkop">Houten paalfunderingsconstructie met betonkop</a>
-</td>
-</tr>
-<tr>
-<th>Supertype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Mixin</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
-<colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
-<tbody>
-<tr>
-  <th>Naam</th>
-  <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonkop_attribuutsoort_betontype">betontype</a>
-</td>
-<td>
-</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype">Betontype</a>
-</td>
-<td>
-1</td>
-</tr>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonkop_attribuutsoort_betontype">
-<h6>betontype</h6>
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonkop.betontype</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>betontype</td>
-</tr>
-<tr>
-<th>Identificerend</th>
-<td>Nee</td>
-</tr>
-<tr>
-<th>Kardinaliteit</th>
-<td>1</td>
-</tr>
-<tr>
-<th>Indicatie classificerend</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-</section>
-
-</section>
-
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonoplanger" class="notoc">
-<h6>Houten paalfunderingsconstructie met betonoplanger</h6>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonoplanger</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Houten paalfunderingsconstructie met betonoplanger</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Bij een houten paal met betonoplanger steekt het funderingshout 5 tot 10 cm in de betonoplanger. Betonoplangers zijn gebruikt in de periode 1930 – 1970. In eerste instantie ging het om metselwerk te besparen. Later zijn langere betonoplangers gebruikt waardoor het hoogste funderingshout dieper in het grondwater kwam te staan.</td>
-</tr>
-<tr>
-<th>Begrip</th>
-<td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering_met_betonoplanger">https://definities.geostandaarden.nl/fundering/begrip/houten_paalfundering_met_betonoplanger</a></td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-<section class="notoc">
-<h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonoplanger_generalisatie_houten_paalfunderingsconstructie" style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonoplanger.generalisatie-Houten%20paalfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonoplanger">Houten paalfunderingsconstructie met betonoplanger</a>
-</td>
-</tr>
-<tr>
-<th>Supertype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie">Houten paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Mixin</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
-<colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
-<tbody>
-<tr>
-  <th>Naam</th>
-  <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonoplanger_attribuutsoort_betontype">betontype</a>
-</td>
-<td>
-</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype">Betontype</a>
-</td>
-<td>
-1</td>
-</tr>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_met_betonoplanger_attribuutsoort_betontype">
-<h6>betontype</h6>
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houten%20paalfunderingsconstructie%20met%20betonoplanger.betontype</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>betontype</td>
-</tr>
-<tr>
-<th>Identificerend</th>
-<td>Nee</td>
-</tr>
-<tr>
-<th>Kardinaliteit</th>
-<td>1</td>
-</tr>
-<tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1660,28 +1478,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie" data-md-element="8f012a75-b461-44c0-afd4-63ce4d2de6f1" data-md-kind="Objecttype">
 <h6>Betonnen paalfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Betonnen%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Betonnen paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
+<td>Diepe funderingsconstructie waarbij de funderingspalen van beton zijn.​</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
 <td>Vanaf 1970 zijn in de woningbouw betonnen palen gebruikt. Funderingsproblemen bij betonpalen komen relatief weinig voor, maar als deze er zijn heeft dat meestal te maken met een tekort aan draagvermogen veroorzaakt door constructieve problemen.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/betonnen_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/betonnen_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betonnen_paalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/betonnen_paalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -1689,26 +1507,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="a9eda16e-9135-4f7c-8c17-d7953c3be04e" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Betonnen%20paalfunderingsconstructie.generalisatie-Diepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie">Betonnen paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie">Diepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -1719,7 +1527,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -1733,12 +1541,12 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype">betontype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype" data-md-ref="496f1f91-fabb-42f2-8e75-74da1c14660d">betontype</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype">Betontype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
 </td>
 <td>
 1</td>
@@ -1749,28 +1557,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype" data-md-element="496f1f91-fabb-42f2-8e75-74da1c14660d" data-md-kind="Attribuutsoort">
 <h6>betontype</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Betonnen%20paalfunderingsconstructie.betontype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>betontype</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1782,28 +1590,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_staalbuizen_paalfunderingsconstructie">
-<h6>Staalbuizen paalfunderingsconstructie</h6>
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie" data-md-element="2a7fdbf7-8a96-4e50-9004-d725cb116695" data-md-kind="Objecttype">
+<h6>Stalen paalfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Staalbuizen%20paalfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
-<td>Staalbuizen paalfunderingsconstructie</td>
+<td>Stalen paalfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Stalen buispalen worden gebruikt om bij gebleken funderingsproblemen  een nieuwe fundering onder een bestaande woning aan te brengen.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Stalen buispalen worden gebruikt om bij gebleken funderingsproblemen een nieuwe fundering onder een bestaande woning aan te brengen.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/staalbuizen_paalfundering">https://definities.geostandaarden.nl/fundering/begrip/staalbuizen_paalfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/stalen_buispaalfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/stalen_buispaalfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -1811,26 +1619,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_staalbuizen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="7a9c0014-6e06-4cf5-bfa6-a43a598148db" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Staalbuizen%20paalfunderingsconstructie.generalisatie-Diepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_staalbuizen_paalfunderingsconstructie">Staalbuizen paalfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie">Diepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -1842,28 +1640,29 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-element="22eddc3a-cb2d-424e-96d8-57a2847be58f" data-md-kind="Objecttype">
 <h5>Ondiepe funderingsconstructie</h5>
+
+<figure data-md-diagram="2c866688-99da-4065-9d20-95746d9901fb">
+<div data-include="data/model/fundering/objecttype/ondiepe-funderingsconstructie.ondiepe-funderingsconstructie-detail.svg" data-include-format="html"><img src="data/model/fundering/objecttype/ondiepe-funderingsconstructie.ondiepe-funderingsconstructie-detail.png" alt="Ondiepe funderingsconstructie (Detail)" loading="lazy"></div>
+<figcaption>Ondiepe funderingsconstructie (Detail)</figcaption>
+</figure>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Ondiepe funderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/ondiepe_fundering">https://definities.geostandaarden.nl/fundering/begrip/ondiepe_fundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/ondiepe_funderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/ondiepe_funderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -1871,26 +1670,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-element="0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Ondiepe%20funderingsconstructie.generalisatie-Funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -1901,7 +1690,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -1915,19 +1704,19 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype">betontype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype" data-md-ref="8dc425e2-6743-4638-abc9-95450361948c">betontype</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype">Betontype</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie">afmeting ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie" data-md-ref="41ec9bda-820e-4666-800e-dba9b9f36a4b">afmeting ondiepe funderingsconstructie</a>
 </td>
 <td>
 </td>
@@ -1943,28 +1732,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype" data-md-element="8dc425e2-6743-4638-abc9-95450361948c" data-md-kind="Attribuutsoort">
 <h6>betontype</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Ondiepe%20funderingsconstructie.betontype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>betontype</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -1972,28 +1761,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie" data-md-element="41ec9bda-820e-4666-800e-dba9b9f36a4b" data-md-kind="Attribuutsoort">
 <h6>afmeting ondiepe funderingsconstructie</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Ondiepe%20funderingsconstructie.afmeting%20ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>afmeting ondiepe funderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -2003,209 +1792,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_op_funderingsconstructie">
-<h6>Fundering op funderingsconstructie</h6>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Fundering%20op%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Fundering op funderingsconstructie</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Een slietenfundering is een historische funderingswijze waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond werden geslagen om de draagkracht te vergroten</td>
-</tr>
-<tr>
-<th>Begrip</th>
-<td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/fundering_op_slieten">https://definities.geostandaarden.nl/fundering/begrip/fundering_op_slieten</a></td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-<section class="notoc">
-<h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_op_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Fundering%20op%20funderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_op_funderingsconstructie">Fundering op funderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Supertype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Mixin</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-
-</section>
-
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie">
-<h6>Strokenfunderingsconstructie</h6>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Strokenfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Strokenfunderingsconstructie</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
-</tr>
-<tr>
-<th>Begrip</th>
-<td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/strokenfundering">https://definities.geostandaarden.nl/fundering/begrip/strokenfundering</a></td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-<section class="notoc">
-<h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Strokenfunderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie">Strokenfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Supertype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
-</td>
-</tr>
-<tr>
-<th>Mixin</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
-<colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
-<tbody>
-<tr>
-  <th>Naam</th>
-  <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand">vorstrand</a>
-</td>
-<td>
-</td>
-<td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
-</td>
-<td>
-1</td>
-</tr>
-</tbody>
-</table>
-</section>
-
-<section class="notoc">
-<h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand">
-<h6>vorstrand</h6>
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Strokenfunderingsconstructie.vorstrand</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>vorstrand</td>
-</tr>
-<tr>
-<th>Identificerend</th>
-<td>Nee</td>
-</tr>
-<tr>
-<th>Kardinaliteit</th>
-<td>1</td>
-</tr>
-<tr>
-<th>Indicatie classificerend</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-</section>
-
-</section>
-
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie" data-md-element="1b38b99d-d76c-4f4d-a994-33dc17c4996b" data-md-kind="Objecttype">
 <h6>Plaatfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Plaatfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een plaatfundering bestaat uit een doorlopende gewapende betonplaat onder het gehele gebouw, waardoor het gewicht gelijkmatig over de ondergrond wordt verdeeld. Dit type kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een plaatfunderingsconstructie kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/Plaatfundering">https://definities.geostandaarden.nl/fundering/begrip/Plaatfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/plaatfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/plaatfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -2213,26 +1821,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie">Plaatfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -2243,7 +1841,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -2257,7 +1855,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand">vorstrand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="59b50315-27d2-485e-afc5-d61d7cd4cbaf">vorstrand</a>
 </td>
 <td>
 </td>
@@ -2273,28 +1871,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="59b50315-27d2-485e-afc5-d61d7cd4cbaf" data-md-kind="Attribuutsoort">
 <h6>vorstrand</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie.vorstrand</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>vorstrand</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -2306,25 +1904,174 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie" data-md-element="178c0149-cd6a-4007-9491-50d330e75a48" data-md-kind="Objecttype">
+<h6>Strokenfunderingsconstructie</h6>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Strokenfunderingsconstructie</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/strokenfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/strokenfunderingsconstructie</a></td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Overzicht generalisaties</h5>
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="428eeeb0-772c-43c1-81f0-742921b05f08" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="05278eac-c471-45cc-8ef0-5c39c6b526f3">vorstrand</a>
+</td>
+<td>
+</td>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
+<td>
+1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten</h5>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="05278eac-c471-45cc-8ef0-5c39c6b526f3" data-md-kind="Attribuutsoort">
+<h6>vorstrand</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>vorstrand</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten" data-md-element="3a81b4dd-440f-43a9-a191-8c3c7d0af3aa" data-md-kind="Objecttype">
+<h6>Funderingsconstructie op slieten</h6>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Funderingsconstructie op slieten</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Een slietenfundering is een historische funderingswijze waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond werden geslagen om de draagkracht te vergroten</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/funderingsconstructie_op_slieten">https://definities.geostandaarden.nl/fundering/begrip/funderingsconstructie_op_slieten</a></td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Overzicht generalisaties</h5>
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie" data-md-element="81bc3b07-30fc-454f-9018-5777707a4136" data-md-kind="Generalisatie" style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="supertype">
+<th>Supertype</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+</tr>
+<tr data-md-field="mixin">
+<th>Mixin</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+
+</section>
+
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie" data-md-element="460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39" data-md-kind="Objecttype">
 <h6>Poerenfunderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Poerenfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Poerenfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Het gebruik van betonnen blokken als fundering.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/poerenfundering">https://definities.geostandaarden.nl/fundering/begrip/poerenfundering</a></td>
@@ -2335,26 +2082,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="bbb4e6fc-a4c3-4734-adeb-161b1afeeb05" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Poerenfunderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie">Poerenfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -2365,28 +2102,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie" data-md-element="1b3420e9-1a56-45e3-a779-233cf8a13bf3" data-md-kind="Objecttype">
 <h6>Getrapte funderingsconstructie</h6>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Getrapte%20funderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Getrapte funderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De getrapte of gemetselde fundering is een traditionele vorm van funderen op staal, vaak bestaande uit een verbrede voet van baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. In ons werk komen we deze nog vaak tegen bij renovaties of verbouwingen, bijvoorbeeld wanneer een boerderij wordt omgebouwd tot woonhuis. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/getrapte_fundering">https://definities.geostandaarden.nl/fundering/begrip/getrapte_fundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/getrapte_funderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/getrapte_funderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -2394,26 +2131,16 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="be2f251f-c173-4e27-821f-af93009e5bab" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Getrapte%20funderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie">Getrapte funderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -2426,25 +2153,21 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </section>
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-element="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b" data-md-kind="Objecttype">
 <h4>Funderingseenheid</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Funderingseenheid</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een cluster van één of meer panden, waarbij voor een cluster dat meerdere panden omvat de belastingen van één of meer panden in het cluster geheel of gedeeltelijk via de fundering van één of meer andere panden in het cluster aan de ondergrond worden overgedragen.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/">https://definities.geostandaarden.nl/fundering/begrip/</a></td>
@@ -2455,7 +2178,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -2469,7 +2192,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam">naam</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam" data-md-ref="42a5b199-06d6-40b2-8ee0-dcccd2a9abf2">naam</a>
 </td>
 <td>
 </td>
@@ -2485,7 +2208,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht Relatiesoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -2499,12 +2222,12 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat">omvat</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-ref="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0">omvat</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 <td>
 1..*</td>
@@ -2515,28 +2238,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam" data-md-element="42a5b199-06d6-40b2-8ee0-dcccd2a9abf2" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid.naam</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>naam</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -2548,49 +2271,49 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details Relatiesoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-element="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0" data-md-kind="Relatiesoort">
 <h6>omvat</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid.omvat</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>omvat</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">Funderingseenheid</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 </tr>
 <tbody>
@@ -2601,17 +2324,13 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 </section>
 
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering" data-md-element="102c1b87-b802-4bba-a997-756bcd4edf58" data-md-kind="Objecttype">
 <h4>Fundering</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Fundering</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Fundering</td>
 </tr>
@@ -2621,7 +2340,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Overzicht Relatiesoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -2635,24 +2354,24 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_hoort_bij">hoort bij</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_hoort_bij" data-md-ref="802e980e-6a2a-4165-b41d-3a743dc78ec4">hoort bij</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 <td>
 1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_omvat_geheel_of_deel_van">omvat geheel of deel van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_omvat_geheel_of_deel_van" data-md-ref="51e7d110-efec-4d50-b4f2-8b0c44e68c10">omvat geheel of deel van</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 <td>
 1..*</td>
@@ -2663,98 +2382,98 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 <section class="notoc">
 <h5>Details Relatiesoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_hoort_bij">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_hoort_bij" data-md-element="802e980e-6a2a-4165-b41d-3a743dc78ec4" data-md-kind="Relatiesoort">
 <h6>hoort bij</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Fundering.hoort%20bij</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>hoort bij</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering">Fundering</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering" data-md-ref="102c1b87-b802-4bba-a997-756bcd4edf58">Fundering</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 </tr>
 <tbody>
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_omvat_geheel_of_deel_van">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering_relatiesoort_omvat_geheel_of_deel_van" data-md-element="51e7d110-efec-4d50-b4f2-8b0c44e68c10" data-md-kind="Relatiesoort">
 <h6>omvat geheel of deel van</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Fundering.omvat%20geheel%20of%20deel%20van</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>omvat geheel of deel van</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering">Fundering</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_fundering" data-md-ref="102c1b87-b802-4bba-a997-756bcd4edf58">Fundering</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">Funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
 </td>
 </tr>
 <tbody>
@@ -2767,27 +2486,27 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 
 ### Enumeraties
 
-#### Pandtype - nog te vervangen {#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen}
+<h4 id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype" data-md-element="694f096f-e4bd-43e0-84dc-e557170e086c" data-md-kind="Enumeratie">Pandtype</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pandtype%20-%20nog%20te%20vervangen</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
-<td>Pandtype - nog te vervangen</td>
+<td>Pandtype</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Voorbeelden zijn alleenstaand pand, twee-onder-een-kappand, seriematig rijtjespand, niet-seriematig rijtjespand en appartementspand.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype">https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/pandtype">https://definities.geostandaarden.nl/fundering/begrip/pandtype</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -2803,51 +2522,35 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
   <th>Waarde</th>
   <th>Definitie</th>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen_enumeratiewaarde_twee_onder_een_kappand">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_enumeratiewaarde_alleenstaand_pand" data-md-element="da3c36f2-619f-44b0-92e0-f6ba9cc9bc86" data-md-kind="Enumeratiewaarde">
 <td>
-twee-onder-een-kappand</td>
+alleenstaand pand</td>
 <td>
-Een pand met maximaal drie bouwlagen dat een dragende muur deelt met één naastgelegen pand en daarom constructief verbonden is aan één ander pand.</td>
+Een pand met maximaal drie bouwlagen dat geen wanden of daken gemeenschappelijk heeft met naastgelegen panden en daarom constructief en functioneel gescheiden is van andere panden.</td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen_enumeratiewaarde_seriematig_rijtjespand">
-<td>
-seriematig rijtjespand</td>
-<td>
-Een pand dat deel uitmaakt van een aaneengesloten rij panden waarbij naastgelegen panden dragende wanden delen en waarvan de bouwkundige kenmerken grotendeels uniform zijn.</td>
-</tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen_enumeratiewaarde_niet_seriematig_rijtjespand">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_enumeratiewaarde_niet_seriematig_rijtjespand" data-md-element="89cc7d0e-6236-441e-940f-3eaf05030f7d" data-md-kind="Enumeratiewaarde">
 <td>
 niet-seriematig rijtjespand</td>
 <td>
 Een pand dat deel uitmaakt van een aaneengesloten rij panden waarvan de bouwkundige kenmerken niet grotendeels uniform zijn, maar waarbij sprake is van samenhang met andere panden in de rij die impact kunnen hebben op de fundering.</td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen_enumeratiewaarde_appartementspand">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_enumeratiewaarde_seriematig_rijtjespand" data-md-element="24038209-a8b0-47d8-b1f8-f285b009c15f" data-md-kind="Enumeratiewaarde">
 <td>
-appartementspand</td>
+seriematig rijtjespand</td>
 <td>
-Een pand met meerdere bouwlagen dat bestaat uit meerdere appartementen, die doorgaans via een gemeenschappelijke ontsluiting of gemeenschappelijke voorzieningen met elkaar samenhangen.</td>
-</tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_pandtype_nog_te_vervangen_enumeratiewaarde_alleenstaand_pand">
-<td>
-alleenstaand pand</td>
-<td>
-Een pand met maximaal drie bouwlagen dat geen wanden of daken gemeenschappelijk heeft met naastgelegen panden en daarom constructief en functioneel gescheiden is van andere panden.</td>
+Een pand dat deel uitmaakt van een aaneengesloten rij panden waarbij naastgelegen panden dragende wanden delen en waarvan de bouwkundige kenmerken grotendeels uniform zijn.</td>
 </tr>
 </tbody>
 </table>
 
 </section>
 
-#### Houttype {#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype}
+<h4 id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype" data-md-element="b546aa73-c542-4620-809d-3b8a36c401a0" data-md-kind="Enumeratie">Houttype</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houttype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Houttype</td>
 </tr>
@@ -2865,13 +2568,13 @@ Een pand met maximaal drie bouwlagen dat geen wanden of daken gemeenschappelijk 
   <th>Waarde</th>
   <th>Definitie</th>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_vuren">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_vuren" data-md-element="079e1ee3-6f61-42c8-abb0-30ca3dd98813" data-md-kind="Enumeratiewaarde">
 <td>
 vuren</td>
 <td>
 </td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_grenen">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
 <td>
 grenen</td>
 <td>
@@ -2882,16 +2585,12 @@ grenen</td>
 
 </section>
 
-#### Betontype {#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype}
+<h4 id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-element="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13" data-md-kind="Enumeratie">Betontype</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Betontype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Betontype</td>
 </tr>
@@ -2909,13 +2608,13 @@ grenen</td>
   <th>Waarde</th>
   <th>Definitie</th>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_gewapend_beton">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_gewapend_beton" data-md-element="9b8dee35-e9c0-43ef-9cff-0a3bcf4a02eb" data-md-kind="Enumeratiewaarde">
 <td>
 gewapend beton</td>
 <td>
 </td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton" data-md-element="89367a68-467b-4e65-98c3-2856b58d1a54" data-md-kind="Enumeratiewaarde">
 <td>
 ongewapend beton</td>
 <td>
@@ -2928,42 +2627,12 @@ ongewapend beton</td>
 
 ### Codelijsten
 
-#### Pandtype - Nog in te vullen {#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_pandtype_nog_in_te_vullen}
+<h4 id="informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-element="188b116d-ac8a-4d0f-afc4-cfb1ec5df051" data-md-kind="Codelijst">Materiaal</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Pandtype%20-%20Nog%20in%20te%20vullen</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Pandtype - Nog in te vullen</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden.</td>
-</tr>
-<tr>
-<th>Begrip</th>
-<td>
-<a href="https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype">https://definities.geostandaarden.nl/fundering/id/begrippenkader/Pandtype</a></td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-#### Materiaal {#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal}
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Materiaal</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Materiaal</td>
 </tr>
@@ -2971,7 +2640,354 @@ ongewapend beton</td>
 </tbody>
 </table>
 
-## Extern NEN3610 {#extern_nen3610}
+<h2 id="informatiemodel_informatiemodel_funderingen_view_imbag" data-md-element="9d7a768a-2ebc-41ce-a426-35103ccf60d4" data-md-kind="View">View IMBAG</h2>
+
+<figure data-md-diagram="3cfef967-56ec-343b-b38a-4e196caa12c1">
+<div data-include="data/model/imbag/package-view.svg" data-include-format="html"><img src="data/model/imbag/package-view.png" alt="View IMBAG" loading="lazy"></div>
+<figcaption>View IMBAG</figcaption>
+</figure>
+
+### Objecttypen
+
+<section id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-element="e053648f-defa-4625-b090-f63609603f40" data-md-kind="Objecttype">
+<h4>Pand</h4>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Pand</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_identificatie" data-md-ref="64ffbd4e-32e0-431d-ab1e-cb862562704f">identificatie</a>
+</td>
+<td>
+De unieke aanduiding van een pand.</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_geometrie" data-md-ref="74ef49f9-4e10-41e6-a6d5-9a063eda6a7e">geometrie</a>
+</td>
+<td>
+De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/uml-datatypen/#global_class_ISO191072003_GM_Surface"> GM_Surface</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar" data-md-ref="56ff89e0-d87e-4957-835d-933caa5f864a">oorspronkelijk bouwjaar</a>
+</td>
+<td>
+De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_status" data-md-ref="5167cf01-55b4-4c4b-a52b-0077fbc66d46">status</a>
+</td>
+<td>
+De fase van de levenscyclus van een pand, waarin het
+betreffende pand zich bevindt.</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand" data-md-ref="68e2add5-5683-498d-9967-cc7cda852411">StatusPand</a>
+</td>
+<td>
+1..1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten</h5>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_identificatie" data-md-element="64ffbd4e-32e0-431d-ab1e-cb862562704f" data-md-kind="Attribuutsoort">
+<h6>identificatie</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>identificatie</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De unieke aanduiding van een pand.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_geometrie" data-md-element="74ef49f9-4e10-41e6-a6d5-9a063eda6a7e" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar" data-md-element="56ff89e0-d87e-4957-835d-933caa5f864a" data-md-kind="Attribuutsoort">
+<h6>oorspronkelijk bouwjaar</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>oorspronkelijk bouwjaar</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_status" data-md-element="5167cf01-55b4-4c4b-a52b-0077fbc66d46" data-md-kind="Attribuutsoort">
+<h6>status</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>status</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De fase van de levenscyclus van een pand, waarin het
+betreffende pand zich bevindt.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
+
+</section>
+
+### Primitieve datatypen
+
+<h4 id="informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-element="2102c5fa-bbbc-4708-913b-3a802d9e644c" data-md-kind="Primitief datatype">AN</h4>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>AN</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Datatype met een eigen naam, analoog aan CharacterString. De minimale lengte is tenminste een teken en de eerste positie mag geen spatie bevatten. Alle 335 tekens uit de gestandaardiseerde deelverzameling MES-1 van Unicode zijn toegestaan</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+### Enumeraties
+
+<h4 id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand" data-md-element="68e2add5-5683-498d-9967-cc7cda852411" data-md-kind="Enumeratie">StatusPand</h4>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>StatusPand</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Een codering van de verschillende waarden die de status
+van een pand kan aannemen.</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h5>Overzicht waarden</h5>    
+<table style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 75%"></colgroup>
+<tbody>
+<tr>
+  <th>Waarde</th>
+  <th>Definitie</th>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_bouwvergunning_verleend" data-md-element="8b4d9d7d-dccc-4ecc-83e0-39185dcbaaaa" data-md-kind="Enumeratiewaarde">
+<td>
+Bouwvergunning verleend</td>
+<td>
+Een nieuw pand dat nog niet is gebouwd maar waarvoor wel een bouwvergunning is verleend.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_niet_gerealiseerd_pand" data-md-element="1a197c43-ed26-4e87-9c30-ca77e26e4346" data-md-kind="Enumeratiewaarde">
+<td>
+Niet gerealiseerd pand</td>
+<td>
+Een pand waarvoor een bouwvergunning was verleend, maar waarvan in een schriftelijke verklaring van een daartoe bevoegd ambtenaar is vastgesteld dat wordt afgezien van de bouw of waarvan de bouwvergunning is ingetrokken.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_bouw_gestart" data-md-element="be19a466-421a-4be2-9afb-cca62c7d810e" data-md-kind="Enumeratiewaarde">
+<td>
+Bouw gestart</td>
+<td>
+Een pand waarvan de aanvrager van de bouwvergunning heeft gemeld dat de bouw is gestart of waarvan in een schriftelijke verklaring van een daartoe bevoegd ambtenaar is vastgesteld dat de feitelijke bouw is aangevangen door minimaal de aanleg van de fundering (waartoe niet het bouwrijp maken van een terrein wordt gerekend).</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_in_gebruik_niet_ingemeten_" data-md-element="cb82ec66-a1cb-4370-a1df-8f7d703dbee9" data-md-kind="Enumeratiewaarde">
+<td>
+Pand in gebruik (niet ingemeten)</td>
+<td>
+Een pand waarvan de aanvrager van de bouwvergunning heeft gemeld dat de bouw is voltooid of waarvan in een schriftelijke verklaring van een daartoe bevoegd ambtenaar is vastgesteld dat het pand feitelijk in gebruik is genomen voor bijvoorbeeld bewoning dan wel bedrijfsuitoefening of dat het weliswaar (nog) niet in gebruik is genomen maar naar het oordeel van de gemeente wel gebruiksgereed is.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_in_gebruik" data-md-element="43baa6f4-b51b-4b44-917d-37c83f8f95bd" data-md-kind="Enumeratiewaarde">
+<td>
+Pand in gebruik</td>
+<td>
+Een pand dat feitelijk de status Pand in gebruik (niet ingemeten) had en waarvan de definitieve geometrie is ingemeten.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_verbouwing_pand" data-md-element="0cd84e03-236d-475a-bdfd-d7cde2f88723" data-md-kind="Enumeratiewaarde">
+<td>
+Verbouwing pand</td>
+<td>
+Een pand dat verbouwd wordt of waarvoor een vergunning tot verbouw is verleend.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_sloopvergunning_verleend" data-md-element="f6cd910c-1044-4543-a8d1-9174943ac425" data-md-kind="Enumeratiewaarde">
+<td>
+Sloopvergunning verleend</td>
+<td>
+Een pand waarvoor een sloopvergunning is verleend.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_gesloopt" data-md-element="2c7dbbac-24ed-460d-84e0-13b5d93f5f3a" data-md-kind="Enumeratiewaarde">
+<td>
+Pand gesloopt</td>
+<td>
+Een pand waarvan de aanvrager van de sloopvergunning heeft gemeld dat de sloop is voltooid of in een schriftelijke verklaring van een daartoe bevoegd ambtenaar is vastgesteld dat het pand is gesloopt.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_buiten_gebruik" data-md-element="4f756ec8-aa5e-4e69-ace3-73dbf4136ccc" data-md-kind="Enumeratiewaarde">
+<td>
+Pand buiten gebruik</td>
+<td>
+Een pand dat in dusdanige bouwkundige staat is dat niet te verwachten is dat het pand zal worden hersteld en weer in gebruik zal worden genomen.</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_ten_onrechte_opgevoerd" data-md-element="e9f40314-6f4a-4257-9f68-b778bf3587d4" data-md-kind="Enumeratiewaarde">
+<td>
+Pand ten onrechte opgevoerd</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+
+</section>
+
+<h2 id="extern_nen3610" data-md-element="8be4ee34-f9d7-4468-806a-42f3d4467060" data-md-kind="Extern">Extern NEN3610</h2>
 
 <figure data-md-diagram="196ac023-7d64-3d99-a332-bf0683e58885">
 <div data-include="data/model/nen3610/package-view.svg" data-include-format="html"><img src="data/model/nen3610/package-view.png" alt="Extern NEN3610" loading="lazy"></div>
@@ -2980,39 +2996,23 @@ ongewapend beton</td>
 
 ### Objecttypen
 
-<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object">
+<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_geo_object" data-md-element="fb9d0a3e-d8da-4752-a44d-65f58c3f8fee" data-md-kind="Objecttype">
 <h4>GeoObject</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://modellen.geostandaarden.nl/def/nen3610#GeoObject</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>GeoObject</td>
 </tr>
-<tr>
+<tr data-md-field="alias">
 <th>Alias</th>
 <td>Geo-object</td>
 </tr>
-<tr>
-<th>Herkomst</th>
-<td>nen 3610</td>
-</tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>nen 3610</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>20220601</td>
 </tr>
 <tbody>
 </tbody>
@@ -3020,39 +3020,23 @@ ongewapend beton</td>
 
 </section>
 
-<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object">
+<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_reeel_object" data-md-element="a782b9cd-ec1d-4c74-82e6-b26ff4aa6c54" data-md-kind="Objecttype">
 <h4>ReeelObject</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://modellen.geostandaarden.nl/def/nen3610#ReeelObject</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>ReeelObject</td>
 </tr>
-<tr>
+<tr data-md-field="alias">
 <th>Alias</th>
 <td>Reëel object</td>
 </tr>
-<tr>
-<th>Herkomst</th>
-<td>nen 3610</td>
-</tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Geo-object dat zich geheel materieel manifesteert.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>nen 3610</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>20220601</td>
 </tr>
 <tbody>
 </tbody>
@@ -3060,35 +3044,19 @@ ongewapend beton</td>
 
 </section>
 
-<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie">
+<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie" data-md-element="50512610-75a0-4946-88ea-260ecf19cdd7" data-md-kind="Objecttype">
 <h4>Constructie</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://modellen.geostandaarden.nl/def/nen3610#Constructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Constructie</td>
 </tr>
-<tr>
-<th>Herkomst</th>
-<td>nen 3610</td>
-</tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om ter plaatse te functioneren.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>nen 3610</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>20220601</td>
 </tr>
 <tbody>
 </tbody>
@@ -3096,120 +3064,23 @@ ongewapend beton</td>
 
 </section>
 
-<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_gebouw">
+<section id="informatiemodel_nen3610_domein_semantisch_model_objecttype_gebouw" data-md-element="b62020d5-7481-437d-b09c-656ee55e2bd9" data-md-kind="Objecttype">
 <h4>Gebouw</h4>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://modellen.geostandaarden.nl/def/nen3610#Gebouw</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Gebouw</td>
 </tr>
-<tr>
+<tr data-md-field="alias">
 <th>Alias</th>
 <td>Gebouw</td>
 </tr>
-<tr>
-<th>Herkomst</th>
-<td>nen 3610</td>
-</tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Overdekte en geheel of gedeeltelijk met wanden omsloten constructie bedoeld voor het in een afgeschermde omgeving onderbrengen van mensen, dieren of voorwerpen of voor de productie van goederen.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>nen 3610</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>20220601</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-</section>
-
-## Extern IMBAG {#extern_imbag}
-
-<figure data-md-diagram="4cb2725c-6358-332e-affb-8622af8d50e8">
-<div data-include="data/model/imbag/package-view.svg" data-include-format="html"><img src="data/model/imbag/package-view.png" alt="Extern IMBAG" loading="lazy"></div>
-<figcaption>Extern IMBAG</figcaption>
-</figure>
-
-### Objecttypen
-
-<section id="informatiemodel_imbag_domein_objecten_objecttype_pand">
-<h4>Pand</h4>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://bag.basisregistraties.overheid.nl/def/bag#Pand</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Pand</td>
-</tr>
-<tr>
-<th>Herkomst</th>
-<td>BAG</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>Artikel 1 Wet basisregistratie adressen en gebouwen</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>Februari 2004</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-
-</section>
-
-<section id="informatiemodel_imbag_domein_objecten_objecttype_verblijfsobject">
-<h4>Verblijfsobject</h4>
-
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://bag.basisregistraties.overheid.nl/def/bag#Verblijfsobject</td>
-</tr>
-<tr>
-<th>Naam</th>
-<td>Verblijfsobject</td>
-</tr>
-<tr>
-<th>Herkomst</th>
-<td>BAG</td>
-</tr>
-<tr>
-<th>Definitie</th>
-<td>Een Verblijfsobject is de kleinste binnen één of meerdere panden gelegen en voor woon -, bedrijfsmatige - of recreatieve doeleinden geschikte eenheid van gebruik, die ontsloten wordt via een eigen toegang vanaf de openbare weg, een erf of een gedeelde verkeersruimte en die onderwerp kan zijn van rechtshandelingen.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>Artikel 1 Wet basisregistratie adressen en gebouwen</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>Februari 2004</td>
 </tr>
 <tbody>
 </tbody>

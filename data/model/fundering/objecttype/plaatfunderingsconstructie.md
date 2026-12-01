@@ -1,25 +1,25 @@
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie" data-md-element="1b38b99d-d76c-4f4d-a994-33dc17c4996b" data-md-kind="Objecttype">
 <h2>Plaatfunderingsconstructie</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Plaatfunderingsconstructie</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een plaatfundering bestaat uit een doorlopende gewapende betonplaat onder het gehele gebouw, waardoor het gewicht gelijkmatig over de ondergrond wordt verdeeld. Dit type kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
 </tr>
-<tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een plaatfunderingsconstructie kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
+</tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/Plaatfundering">https://definities.geostandaarden.nl/fundering/begrip/Plaatfundering</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/plaatfunderingsconstructie">https://definities.geostandaarden.nl/fundering/begrip/plaatfunderingsconstructie</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -27,26 +27,16 @@
 
 <section class="notoc">
 <h5>Overzicht generalisaties</h5>
-<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" style="width: 100%">
+<table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie.generalisatie-Ondiepe%20funderingsconstructie</td>
-</tr>
-<tr>
-<th>Subtype</th>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie">Plaatfunderingsconstructie</a>
-</td>
-</tr>
-<tr>
+<tr data-md-field="supertype">
 <th>Supertype</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">Ondiepe funderingsconstructie</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="mixin">
 <th>Mixin</th>
 <td>Nee</td>
 </tr>
@@ -57,7 +47,7 @@
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -71,7 +61,7 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand">vorstrand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="59b50315-27d2-485e-afc5-d61d7cd4cbaf">vorstrand</a>
 </td>
 <td>
 </td>
@@ -87,28 +77,28 @@
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="59b50315-27d2-485e-afc5-d61d7cd4cbaf" data-md-kind="Attribuutsoort">
 <h6>vorstrand</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Plaatfunderingsconstructie.vorstrand</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>vorstrand</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>

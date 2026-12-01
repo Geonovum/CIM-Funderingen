@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1261 883" width="1261" height="883" role="group" aria-label="Ondiepe funderingsconstructie (Detail)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="md-2c866688-99da-4065-9d20-95746d9901fb-triangle-filled" markerWidth="20" markerHeight="20" refX="20" refY="10" orient="auto" markerUnits="strokeWidth">
+      <line x1="16" y1="10" x2="20" y2="10" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 4 L 19 10 L 6 16 L 10 10 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+    <marker id="md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow" markerWidth="24" markerHeight="24" refX="24" refY="12" orient="auto" markerUnits="strokeWidth">
+      <line x1="20" y1="12" x2="24" y2="12" fill="none" stroke="white" stroke-width="2"/>
+      <path d="M 6 2 L 22 12 L 6 22 Z" fill="white" stroke="#4b5563" stroke-width="2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1261" height="883" fill="#ffffff"/>
+  <g data-md-element="0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie">
+      <title>⁨«Generalisatie»⁩ (⁨Ondiepe funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
+      <path d="M352.25 286L352.25 162" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M352.25 286L352.25 162" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨«Generalisatie»⁩ (⁨Plaatfunderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
+      <path d="M160.25 513L 160.25,493Q 160.25,488 165.25,488L 347.25,488Q 352.25,488 352.25,483L352.25 408" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M160.25 513L 160.25,493Q 160.25,488 165.25,488L 347.25,488Q 352.25,488 352.25,483L352.25 408" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="bbb4e6fc-a4c3-4734-adeb-161b1afeeb05">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨Poerenfunderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <path d="M160.25 690L 160.25,670Q 160.25,665 165.25,665L 347.25,665Q 352.25,665 352.25,660L352.25 408" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M160.25 690L 160.25,670Q 160.25,665 165.25,665L 347.25,665Q 352.25,665 352.25,660L352.25 408" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="81bc3b07-30fc-454f-9018-5777707a4136">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨Funderingsconstructie op slieten⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <path d="M558.25 690L 558.25,670Q 558.25,665 553.25,665L 357.25,665Q 352.25,665 352.25,660L352.25 408" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M558.25 690L 558.25,670Q 558.25,665 553.25,665L 357.25,665Q 352.25,665 352.25,660L352.25 408" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="be2f251f-c173-4e27-821f-af93009e5bab">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨Getrapte funderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <path d="M558.25 814L 558.25,794Q 558.25,789 553.25,789L 357.25,789Q 352.25,789 352.25,784L352.25 408" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M558.25 814L 558.25,794Q 558.25,789 553.25,789L 357.25,789Q 352.25,789 352.25,784L352.25 408" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="428eeeb0-772c-43c1-81f0-742921b05f08">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨Strokenfunderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <path d="M558.25 513L 558.25,493Q 558.25,488 553.25,488L 357.25,488Q 352.25,488 352.25,483L352.25 408" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M558.25 513L 558.25,493Q 558.25,488 553.25,488L 357.25,488Q 352.25,488 352.25,483L352.25 408" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="8337aa3c-7af6-483b-8a29-450e7138799d">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">
+      <title>⁨«Relatiesoort» is gekoppeld aan⁩ (⁨Funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
+      <desc>⁨Funderingsconstructie⁩: ⁨0..*⁩; ⁨Funderingsconstructie⁩: ⁨0..*⁩</desc>
+      <path d="M95.25 91L 71.25,91Q 66.25,91 66.25,96L 66.25,226Q 66.25,231 71.25,231L 175.25,231Q 180.25,231 180.25,226L180.25 162" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-filled)"/>
+      <path d="M95.25 91L 71.25,91Q 66.25,91 66.25,96L 66.25,226Q 66.25,231 71.25,231L 175.25,231Q 180.25,231 180.25,226L180.25 162" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie">
+      <title>⁨«Generalisatie»⁩ (⁨Ondiepe funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
+      <g>
+        <rect x="310.5" y="218.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="231.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨«Generalisatie»⁩ (⁨Plaatfunderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
+      <g>
+        <rect x="310.5" y="445.5" width="83.17" height="20.19" fill="#ffffff"/>
+        <text x="312.5" y="458.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="8337aa3c-7af6-483b-8a29-450e7138799d">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">
+      <title>⁨«Relatiesoort» is gekoppeld aan⁩ (⁨Funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
+      <g>
+        <rect x="76" y="212.5" width="90.72" height="36.38" fill="#ffffff"/>
+        <text x="84.75" y="225.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="78" y="241.69" font-size="10.8" fill="#000000" textLength="86.72" lengthAdjust="spacingAndGlyphs">is gekoppeld aan</text>
+      </g>
+      <g>
+        <text x="76.5" y="76" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+      <g>
+        <text x="152" y="174" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+      </g>
+    </a>
+  </g>
+  <g data-md-element="22eddc3a-cb2d-424e-96d8-57a2847be58f">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie">
+      <title>Ondiepe funderingsconstructie</title>
+      <rect x="166" y="286" width="372" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="166.5" y="286.5" width="371" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="167" y="287" width="370" height="47.5" fill="#4f73cc"/>
+      <line x1="167" y1="334" x2="537" y2="334" stroke="#4f73cc" stroke-width="1"/>
+      <text x="315.05" y="303" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="217.91" y="324" font-size="18" font-weight="500" fill="#ffffff" textLength="268.19" lengthAdjust="spacingAndGlyphs">Ondiepe funderingsconstructie</text>
+      <text x="175" y="354.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="8dc425e2-6743-4638-abc9-95450361948c">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype">
+        <title>betontype</title>
+        <text x="175" y="373.5" font-size="14" font-weight="600" fill="#000000" textLength="69.41" lengthAdjust="spacingAndGlyphs">betontype</text>
+        <text x="244.41" y="373.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="252.88" y="373.5" font-size="14" fill="#000000" textLength="67.89" lengthAdjust="spacingAndGlyphs">Betontype</text>
+      </a>
+    </g>
+    <g data-md-element="41ec9bda-820e-4666-800e-dba9b9f36a4b">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie">
+        <title>afmeting ondiepe funderingsconstructie</title>
+        <text x="175" y="393.5" font-size="14" font-weight="600" fill="#000000" textLength="273.11" lengthAdjust="spacingAndGlyphs">afmeting ondiepe funderingsconstructie</text>
+        <text x="448.11" y="393.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="456.58" y="393.5" font-size="14" fill="#000000" textLength="72.34" lengthAdjust="spacingAndGlyphs">GM_Object</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9c0db91c-3fd9-422c-ba0c-461e5758aefc">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie">
+      <title>Funderingsconstructie</title>
+      <rect x="95.5" y="20" width="341.3" height="142" rx="2" fill="#f5f7fd"/>
+      <rect x="96" y="20.5" width="340.3" height="141" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="96.5" y="21" width="339.3" height="47.5" fill="#4f73cc"/>
+      <line x1="96.5" y1="68" x2="435.8" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="229.19" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="169.14" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="194" lengthAdjust="spacingAndGlyphs">Funderingsconstructie</text>
+      <text x="104.5" y="88.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="55857344-cc9e-4442-b9d7-67733c53c127">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur">
+        <title>oorspronkelijke technische levensduur</title>
+        <text x="104.5" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="261.66" lengthAdjust="spacingAndGlyphs">oorspronkelijke technische levensduur</text>
+        <text x="366.16" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="374.63" y="107.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+      </a>
+    </g>
+    <g data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau">
+        <title>aanlegniveau</title>
+        <text x="104.5" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="90.56" lengthAdjust="spacingAndGlyphs">aanlegniveau</text>
+        <text x="195.06" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="203.53" y="127.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+      </a>
+    </g>
+    <g data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte">
+        <title>aanleghoogte</title>
+        <text x="104.5" y="147.5" font-size="14" font-weight="600" fill="#000000" textLength="92.81" lengthAdjust="spacingAndGlyphs">aanleghoogte</text>
+        <text x="197.31" y="147.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="205.78" y="147.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="1b3420e9-1a56-45e3-a779-233cf8a13bf3">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie">
+      <title>Getrapte funderingsconstructie</title>
+      <rect x="409.5" y="814" width="297" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="410" y="814.5" width="296" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="410.5" y="815" width="295" height="46.5" fill="#4f73cc"/>
+      <text x="521.05" y="831" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="422.73" y="852" font-size="18" font-weight="500" fill="#ffffff" textLength="270.53" lengthAdjust="spacingAndGlyphs">Getrapte funderingsconstructie</text>
+    </a>
+  </g>
+  <g data-md-element="3a81b4dd-440f-43a9-a191-8c3c7d0af3aa">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten">
+      <title>Funderingsconstructie op slieten</title>
+      <rect x="404" y="690" width="308.3" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="404.5" y="690.5" width="307.3" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="405" y="691" width="306.3" height="46.5" fill="#4f73cc"/>
+      <text x="521.19" y="707" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="417" y="728" font-size="18" font-weight="500" fill="#ffffff" textLength="282.3" lengthAdjust="spacingAndGlyphs">Funderingsconstructie op slieten</text>
+    </a>
+  </g>
+  <g data-md-element="460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie">
+      <title>Poerenfunderingsconstructie</title>
+      <rect x="20" y="690" width="280" height="49" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="690.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="691" width="278" height="46.5" fill="#4f73cc"/>
+      <text x="123.05" y="707" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="34.14" y="728" font-size="18" font-weight="500" fill="#ffffff" textLength="251.72" lengthAdjust="spacingAndGlyphs">Poerenfunderingsconstructie</text>
+    </a>
+  </g>
+  <g data-md-element="1b38b99d-d76c-4f4d-a994-33dc17c4996b">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie">
+      <title>Plaatfunderingsconstructie</title>
+      <rect x="20" y="513" width="280" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="513.5" width="279" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="514" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="21" y1="561" x2="299" y2="561" stroke="#4f73cc" stroke-width="1"/>
+      <text x="123.05" y="530" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="43.5" y="551" font-size="18" font-weight="500" fill="#ffffff" textLength="233" lengthAdjust="spacingAndGlyphs">Plaatfunderingsconstructie</text>
+      <text x="29" y="581.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="59b50315-27d2-485e-afc5-d61d7cd4cbaf">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand">
+        <title>vorstrand</title>
+        <text x="29" y="600.5" font-size="14" font-weight="600" fill="#000000" textLength="65.45" lengthAdjust="spacingAndGlyphs">vorstrand</text>
+        <text x="94.45" y="600.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="102.92" y="600.5" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="178c0149-cd6a-4007-9491-50d330e75a48">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie">
+      <title>Strokenfunderingsconstructie</title>
+      <rect x="416.5" y="513" width="283.13" height="102" rx="2" fill="#f5f7fd"/>
+      <rect x="417" y="513.5" width="282.13" height="101" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="417.5" y="514" width="281.13" height="47.5" fill="#4f73cc"/>
+      <line x1="417.5" y1="561" x2="698.63" y2="561" stroke="#4f73cc" stroke-width="1"/>
+      <text x="521.11" y="530" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="429.5" y="551" font-size="18" font-weight="500" fill="#ffffff" textLength="257.13" lengthAdjust="spacingAndGlyphs">Strokenfunderingsconstructie</text>
+      <text x="425.5" y="581.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+    </a>
+    <g data-md-element="05278eac-c471-45cc-8ef0-5c39c6b526f3">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand">
+        <title>vorstrand</title>
+        <text x="425.5" y="600.5" font-size="14" font-weight="600" fill="#000000" textLength="65.45" lengthAdjust="spacingAndGlyphs">vorstrand</text>
+        <text x="490.95" y="600.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="499.42" y="600.5" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype">
+      <title>Betontype</title>
+      <rect x="862" y="20" width="280" height="106" rx="2" fill="#f5f7fd"/>
+      <rect x="862.5" y="20.5" width="279" height="105" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="863" y="21" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="863" y1="68" x2="1141" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="964.11" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="957.7" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="88.59" lengthAdjust="spacingAndGlyphs">Betontype</text>
+    </a>
+    <g data-md-element="9b8dee35-e9c0-43ef-9cff-0a3bcf4a02eb">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_gewapend_beton">
+        <title>gewapend beton</title>
+        <text x="871" y="91.5" font-size="14" font-weight="600" fill="#000000" textLength="113.34" lengthAdjust="spacingAndGlyphs">gewapend beton</text>
+      </a>
+    </g>
+    <g data-md-element="89367a68-467b-4e65-98c3-2856b58d1a54">
+      <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton">
+        <title>ongewapend beton</title>
+        <text x="871" y="111.5" font-size="14" font-weight="600" fill="#000000" textLength="130.44" lengthAdjust="spacingAndGlyphs">ongewapend beton</text>
+      </a>
+    </g>
+  </g>
+  <g data-md-element="9d7a768a-2ebc-41ce-a426-35103ccf60d4">
+    <a href="#informatiemodel_informatiemodel_funderingen_view_imbag">
+      <title>IMBAG</title>
+      <path d="M 864 166 L 1191 166 A 2 2 0 0 1 1193 168 L 1193 194 L 862 194 L 862 168 A 2 2 0 0 1 864 166 Z" fill="#66718b"/>
+      <text x="874" y="186" font-size="12" font-weight="300" fill="#ffffff" textLength="40.23" lengthAdjust="spacingAndGlyphs">«View»</text>
+      <text x="920.27" y="186" font-size="16" font-weight="600" fill="#ffffff" textLength="52.73" lengthAdjust="spacingAndGlyphs">IMBAG</text>
+      <text x="979.03" y="186" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="201.97" lengthAdjust="spacingAndGlyphs">(from Informatiemodel Funderingen)</text>
+      <path d="M 862 194 L 1239 194 A 2 2 0 0 1 1241 196 L 1241 250 A 2 2 0 0 1 1239 252 L 864 252 A 2 2 0 0 1 862 250 L 862 194 Z" fill="#f5f7fd"/>
+      <path d="M 862.5 194.5 L 1239 194.5 A 1.5 1.5 0 0 1 1240.5 196 L 1240.5 250 A 1.5 1.5 0 0 1 1239 251.5 L 864 251.5 A 1.5 1.5 0 0 1 862.5 250 L 862.5 194.5 Z" fill="none" stroke="#66718b" stroke-width="1"/>
+      <text x="897" y="239" font-size="12" fill="#4a5565" textLength="95.44" lengthAdjust="spacingAndGlyphs">2 other elements</text>
+    </a>
+    <g data-md-element="e053648f-defa-4625-b090-f63609603f40">
+      <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand">
+        <title>Pand</title>
+        <g aria-hidden="true">
+          <path d="M877.33 207.75H886.67A1.17 1.17 0 0 1 887.83 208.92V217.08A1.17 1.17 0 0 1 886.67 218.25H877.33A1.17 1.17 0 0 1 876.17 217.08V208.92A1.17 1.17 0 0 1 877.33 207.75Z" fill="none" stroke="#30a696" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M876.17 211.25L887.83 211.25" fill="none" stroke="#30a696" stroke-width="1.17" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="897" y="218" font-size="14" fill="#000000" textLength="33.66" lengthAdjust="spacingAndGlyphs">Pand</text>
+      </a>
+    </g>
+  </g>
+</svg>

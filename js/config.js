@@ -105,5 +105,12 @@ let respecConfig = {
       publisher: "Geonovum",
       date: "2024-06-13"
     }
-  }
+  },
+  modeldesk: {
+    features: {
+      diagramBacklinks: true,
+      hoverCards: true,
+      layout: true,
+    },
+  },
 };

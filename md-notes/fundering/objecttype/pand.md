@@ -1,0 +1,1 @@
+[Hier komt een introductie over het objecttype pand.]

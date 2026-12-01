@@ -1,35 +1,223 @@
-<section id="informatiemodel_imbag_domein_objecten_objecttype_pand">
+<section id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-element="e053648f-defa-4625-b090-f63609603f40" data-md-kind="Objecttype">
 <h2>Pand</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>http://bag.basisregistraties.overheid.nl/def/bag#Pand</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Pand</td>
 </tr>
-<tr>
-<th>Herkomst</th>
-<td>BAG</td>
-</tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
-</tr>
-<tr>
-<th>Herkomst definitie</th>
-<td>Artikel 1 Wet basisregistratie adressen en gebouwen</td>
-</tr>
-<tr>
-<th>Datum opname</th>
-<td>Februari 2004</td>
 </tr>
 <tbody>
 </tbody>
 </table>
+
+<section class="notoc">
+<h5>Overzicht attribuutsoorten</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 18%"></colgroup>
+<colgroup style="width: 7%"></colgroup>
+<tbody>
+<tr>
+  <th>Naam</th>
+  <th>Definitie</th>
+  <th>Type</th>
+  <th>Kard</th>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_identificatie" data-md-ref="64ffbd4e-32e0-431d-ab1e-cb862562704f">identificatie</a>
+</td>
+<td>
+De unieke aanduiding van een pand.</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_geometrie" data-md-ref="74ef49f9-4e10-41e6-a6d5-9a063eda6a7e">geometrie</a>
+</td>
+<td>
+De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+<td>
+<a class="external-link" href="https://geonovum.github.io/uml-datatypen/#global_class_ISO191072003_GM_Surface"> GM_Surface</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar" data-md-ref="56ff89e0-d87e-4957-835d-933caa5f864a">oorspronkelijk bouwjaar</a>
+</td>
+<td>
+De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Year</a>
+</td>
+<td>
+1..1</td>
+</tr>
+<tr>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_status" data-md-ref="5167cf01-55b4-4c4b-a52b-0077fbc66d46">status</a>
+</td>
+<td>
+De fase van de levenscyclus van een pand, waarin het
+betreffende pand zich bevindt.</td>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand" data-md-ref="68e2add5-5683-498d-9967-cc7cda852411">StatusPand</a>
+</td>
+<td>
+1..1</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten</h5>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_identificatie" data-md-element="64ffbd4e-32e0-431d-ab1e-cb862562704f" data-md-kind="Attribuutsoort">
+<h6>identificatie</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>identificatie</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De unieke aanduiding van een pand.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_geometrie" data-md-element="74ef49f9-4e10-41e6-a6d5-9a063eda6a7e" data-md-kind="Attribuutsoort">
+<h6>geometrie</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>geometrie</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar" data-md-element="56ff89e0-d87e-4957-835d-933caa5f864a" data-md-kind="Attribuutsoort">
+<h6>oorspronkelijk bouwjaar</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>oorspronkelijk bouwjaar</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_status" data-md-element="5167cf01-55b4-4c4b-a52b-0077fbc66d46" data-md-kind="Attribuutsoort">
+<h6>status</h6>
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>status</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De fase van de levenscyclus van een pand, waarin het
+betreffende pand zich bevindt.</td>
+</tr>
+<tr data-md-field="identificerend">
+<th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="kardinaliteit">
+<th>Kardinaliteit</th>
+<td>1..1</td>
+</tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
+<th>Indicatie classificerend</th>
+<td>Nee</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+</section>
+</section>
 
 </section>

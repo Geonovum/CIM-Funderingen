@@ -49,7 +49,7 @@
       <rect x="20.5" y="20.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
       <rect x="21" y="21" width="312" height="62.5" fill="#00826b"/>
       <text x="140.05" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="131.27" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
+      <text x="131.27" y="58" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="91.45" lengthAdjust="spacingAndGlyphs">GeoObject</text>
       <text x="33.11" y="75.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
     </a>
   </g>
@@ -60,7 +60,7 @@
       <rect x="20.5" y="190.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
       <rect x="21" y="191" width="312" height="62.5" fill="#00826b"/>
       <text x="140.05" y="207" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="124.88" y="228" font-size="18" font-weight="500" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
+      <text x="124.88" y="228" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="104.23" lengthAdjust="spacingAndGlyphs">ReeelObject</text>
       <text x="33.11" y="245.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
     </a>
   </g>
@@ -71,7 +71,7 @@
       <rect x="20.5" y="360.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
       <rect x="21" y="361" width="312" height="62.5" fill="#00826b"/>
       <text x="140.05" y="377" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="126.92" y="398" font-size="18" font-weight="500" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
+      <text x="126.92" y="398" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="100.14" lengthAdjust="spacingAndGlyphs">Constructie</text>
       <text x="33.11" y="415.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
     </a>
   </g>
@@ -82,7 +82,7 @@
       <rect x="20.5" y="530.5" width="313" height="64" rx="1.5" fill="none" stroke="#00826b" stroke-width="1"/>
       <rect x="21" y="531" width="312" height="62.5" fill="#00826b"/>
       <text x="140.05" y="547" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="141.11" y="568" font-size="18" font-weight="500" fill="#ffffff" textLength="71.78" lengthAdjust="spacingAndGlyphs">Gebouw</text>
+      <text x="141.11" y="568" font-size="18" font-weight="500" font-style="italic" fill="#ffffff" textLength="71.78" lengthAdjust="spacingAndGlyphs">Gebouw</text>
       <text x="33.11" y="585.5" font-size="12" font-weight="300" font-style="italic" fill="#ffffff" textLength="287.78" lengthAdjust="spacingAndGlyphs">(from NEN 3610:2022 - Basismodel geo-informatie)</text>
     </a>
   </g>

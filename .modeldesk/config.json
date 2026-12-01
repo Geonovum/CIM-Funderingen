@@ -1,5 +1,12 @@
 {
     "model": "59ec2672-7127-4bb8-bca0-4b2b88e230cf",
     "stack": "respec",
-    "template": "conceptueel-toc"
+    "template": "conceptueel-toc",
+    "leaveOut": [
+        "datumOpname",
+        "herkomst",
+        "herkomstDefinitie",
+        "identificatie",
+        "subtype"
+    ]
 }

@@ -1,22 +1,18 @@
-<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">
+<section id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-element="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b" data-md-kind="Objecttype">
 <h2>Funderingseenheid</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Funderingseenheid</td>
 </tr>
-<tr>
+<tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een cluster van één of meer panden, waarbij voor een cluster dat meerdere panden omvat de belastingen van één of meer panden in het cluster geheel of gedeeltelijk via de fundering van één of meer andere panden in het cluster aan de ondergrond worden overgedragen.</td>
 </tr>
-<tr>
+<tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="https://definities.geostandaarden.nl/fundering/begrip/">https://definities.geostandaarden.nl/fundering/begrip/</a></td>
@@ -27,7 +23,7 @@
 
 <section class="notoc">
 <h5>Overzicht attribuutsoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -41,7 +37,7 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam">naam</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam" data-md-ref="42a5b199-06d6-40b2-8ee0-dcccd2a9abf2">naam</a>
 </td>
 <td>
 </td>
@@ -57,7 +53,7 @@
 
 <section class="notoc">
 <h5>Overzicht Relatiesoorten</h5>
-<table style="width: 100%">
+<table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
 <colgroup style="width: 18%"></colgroup>
@@ -71,12 +67,12 @@
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat">omvat</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-ref="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0">omvat</a>
 </td>
 <td>
 </td>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 <td>
 1..*</td>
@@ -87,28 +83,28 @@
 
 <section class="notoc">
 <h5>Details attribuutsoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam" data-md-element="42a5b199-06d6-40b2-8ee0-dcccd2a9abf2" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid.naam</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>naam</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieClassificerend">
 <th>Indicatie classificerend</th>
 <td>Nee</td>
 </tr>
@@ -120,49 +116,49 @@
 
 <section class="notoc">
 <h5>Details Relatiesoorten</h5>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat">
+<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-element="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0" data-md-kind="Relatiesoort">
 <h6>omvat</h6>
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Funderingseenheid.omvat</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>omvat</td>
 </tr>
-<tr>
+<tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..*</td>
 </tr>
-<tr>
+<tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
 </tr>
-<tr>
+<tr data-md-field="unidirectioneel">
 <th>Unidirectioneel</th>
 <td>Ja</td>
 </tr>
-<tr>
+<tr data-md-field="aggregatietype">
 <th>Aggregatietype</th>
 <td>Geen</td>
 </tr>
-<tr>
+<tr data-md-field="indicatieAfleidbaar">
+<th>Indicatie afleidbaar</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="bron">
 <th>Bron</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid">Funderingseenheid</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
 </td>
 </tr>
-<tr>
+<tr data-md-field="doel">
 <th>Doel</th>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand">Pand</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
 </tr>
 <tbody>

@@ -1,13 +1,9 @@
-## Houttype {#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype}
+<h2 id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype" data-md-element="b546aa73-c542-4620-809d-3b8a36c401a0" data-md-kind="Enumeratie">Houttype</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
-<tr>
-<th>Identificatie</th>
-<td>urn:modelelement:Informatiemodel%20Funderingen:Fundering:Houttype</td>
-</tr>
-<tr>
+<tr data-md-field="naam">
 <th>Naam</th>
 <td>Houttype</td>
 </tr>
@@ -25,13 +21,13 @@
   <th>Waarde</th>
   <th>Definitie</th>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_vuren">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_vuren" data-md-element="079e1ee3-6f61-42c8-abb0-30ca3dd98813" data-md-kind="Enumeratiewaarde">
 <td>
 vuren</td>
 <td>
 </td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_grenen">
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
 <td>
 grenen</td>
 <td>
