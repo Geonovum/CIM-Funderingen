@@ -308,7 +308,7 @@ Een pand waarvan de aanvrager van de bouwvergunning heeft gemeld dat de bouw is 
 <td>
 Pand in gebruik</td>
 <td>
-Een pand dat feitelijk de status Pand in gebruik (niet ingemeten) had en waarvan de definitieve geometrie is ingemeten.</td>
+Een pand dat feitelijk de status &quot;Pand in gebruik (niet ingemeten)&quot; had en waarvan de definitieve geometrie is ingemeten.</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_verbouwing_pand" data-md-element="0cd84e03-236d-475a-bdfd-d7cde2f88723" data-md-kind="Enumeratiewaarde">
 <td>
