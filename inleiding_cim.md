@@ -56,6 +56,8 @@ In het geval dat een aaneengesloten rij panden een aantal panden omvat die serie
 
 In onderstaande afbeelding zijn de verschillende pandtypen gevisualiseerd rondom een denkbeeldige straat. De toelichting staat onder de afbeelding.
 
+TODO: afbeelding nog invoegen.
+
 - De panden p1 en p2 zijn vrijstaande eengezinswoningen. Het pandtype van deze panden is **alleenstaand pand**.
 - De panden p3 t/m p6 zijn geschakelde twee-onder-één-kapwoningen. Het pandtype van deze panden is **seriematig rijtjespand**.
 - Pand p11 is een vrijstaand appartementsgebouw. Het pandtype van dit pand is **alleenstaand pand**.
