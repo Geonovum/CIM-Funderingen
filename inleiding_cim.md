@@ -100,7 +100,7 @@ In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd.
 
 ![Visualisatie panden met één of meerdere funderingsconstructies](media/funderingsconstructie_1.png)
 
-Een funderingsconstructie kan na de oorspronkelijke realisatie geheel of gedeeltelijk worden aangepast, bijvoorbeeld door funderingsherstel. Een dergelijke aanpassing tast de funderingsconstructie als één samenhangend geheel niet aan. De aangepaste onderdelen blijven deel uitmaken van diezelfde funderingsconstructie. Voorwaarde is wel dat de gehele funderingsconstructie nog steeds van één funderingstype is.
+Een funderingsconstructie kan na de oorspronkelijke realisatie geheel of gedeeltelijk worden aangepast, bijvoorbeeld door funderingsherstel. Een dergelijke aanpassing doet niet af aan de funderingsconstructie als één samenhangend geheel. De aangepaste onderdelen blijven deel uitmaken van diezelfde funderingsconstructie. Voorwaarde is wel dat de gehele funderingsconstructie nog steeds van één funderingstype is.
 
 Als bijvoorbeeld een aantal houten palen van een houten paalfunderingsconstructie wordt vervangen door betonnen palen, is het resultaat twee funderingsconstructies: een houten paalfunderingsconstructie en een betonnen paalfunderingsconstructie.
 
