@@ -13,7 +13,7 @@ Voor het modelleren van funderingsrisico’s worden panden geclassificeerd op bo
 
 Op basis van deze eigenschappen worden panden ingedeeld in een klasse. Deze klassen zijn van belang om het verwachte gedrag van funderingen te voorspellen. De klasse wordt de gebouwtypologie van het pand genoemd.
 
-### Pandtype
+### Pandtypen
 
 Pandtype is gedefinieerd als: de classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden. De definitie van het pandtype staat in de context van funderingsinformatie. Panden worden ook op andere manieren getypeerd, zoals bijvoorbeeld met de gebruiksfunctie in de Basisregistratie Adressen en Gebouwen (BAG). De pandtypen in het Informatiemodel Funderingen zijn gebaseerd op het rapport 'Gebouwtypologieën voor bodemdalings- en funderingsrisico’s‘ (TNO, Delft 2026).
 
@@ -94,7 +94,7 @@ Een funderingsconstructie draagt de belastingen over aan de ondergrond van:
 
 - (a) één pand;
 - (b) een deel van een pand (bijvoorbeeld bij een latere aanbouw met een eigen funderingsconstructie, of bij toepassing van verschillende funderingstypen in de fundering van een pand);
-- (c) (delen van) meerdere panden (bijvoorbeeld een rij aaneen gebouwde panden die rusten op één of meer gemeenschappelijke funderingsconstructies);
+- (c) (delen van) meerdere panden (bijvoorbeeld een rij aaneengebouwde panden die rusten op één of meer gemeenschappelijke funderingsconstructies);
 
 In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd.
 
@@ -148,6 +148,8 @@ Voor pandtypen geld het volgende:
 
 ## Funderingseenheid
 
+### Clustering panden
+
 Een funderingseenheid is een cluster van één of meer panden die als één samenhangend geheel belastingen afdragen. Als het cluster uit meerdere panden bestaat, worden belastingen van panden in het cluster via andere panden in het cluster afgedragen. Het clusteren van panden is relevant voor funderingsonderzoek, funderingsherstel en de communicatie daarover.
 
 Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. In dat geval worden de belastingen van het pand niet via de fundering van een ander pand aan de ondergrond overgedragen. In de volgende afbeelding vormen de drie panden elk op zich een funderingseenheid.
@@ -167,7 +169,7 @@ Bij een funderingseenheid van meerdere panden kan er samenhang bestaan doordat f
 
 ![Visualisatie funderingseenheid vanwege gezamenlijke funderingsconstructie](media/funderingseenheid_gezamenlijke_funderingsconstructie.png)
 
-### Gezamenlijke draagconstructies in de bovenbouw
+### Gezamenlijke draagconstructies in bovenbouw
 
 Samenhang kan bestaan doordat een pand gebruikmaakt van de (bovenbouw van de) draagconstructie van een ander pand. Een draagconstructie bestaat uit dragende onderdelen die belastingen van een pand afvoeren naar de fundering. Als een pand gebruikmaakt van de draagconstructie van een ander pand, kunnen belastingen daardoor gedeeltelijk via de fundering van dat andere pand aan de ondergrond worden overgedragen.
 
@@ -177,13 +179,13 @@ In onderstaande afbeelding vormen de panden p1 en p2 samen een funderingseenheid
 
 ![Visualisatie funderingseenheid vanwege gezamenlijke draagconstructies in bovenbouw](media/funderingseenheid_gezamenlijke_draagconstructies_bovenbouw.png)
 
-### Aaneen gebouwd zonder dilatatie
+### Aaneengebouwd zonder dilatatie
 
 Samenhang kan bestaan doordat panden zonder dilatatie tegen elkaar zijn aangebouwd. Ook als de funderingsconstructies of draagconstructies niet met elkaar zijn verbonden, kunnen door wrijvingscontact belastingen van het ene pand op het andere pand worden overgedragen. In hoeverre dit bijdraagt aan verzakkingen van naastgelegen panden, is in de praktijk onvoldoende aangetoond. Wrijvingscontact kan desondanks worden beschouwd als een indicatie van mogelijke onderlinge beïnvloeding en daarmee aanleiding zijn om panden tot dezelfde funderingseenheid te rekenen.
 
 In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat ze zonder dilatatie tegen elkaar aan zijn gebouwd. Pand p4 vormt op zichzelf een funderingseenheid vanwege de dilatatie tussen pand p4 en pand p3.
 
-![Visualisatie funderingseenheid vanwege aaneen gebouwd zonder dilatatie](media/funderingseenheid_aaneengebouwd_zonder_dilatatie.png)
+![Visualisatie funderingseenheid vanwege aaneengebouwd zonder dilatatie](media/funderingseenheid_aaneengebouwd_zonder_dilatatie.png)
 
 ### Aanbouwen
 
