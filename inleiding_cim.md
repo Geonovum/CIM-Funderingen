@@ -7,7 +7,7 @@
 Voor het modelleren van funderingsrisico’s worden panden geclassificeerd op bouwvorm en constructie. Hierbij zijn de volgende eigenschappen van belang:
 
 - het type van een pand;
-- de aan- of afwezigheid van kelders;
+- de aan- of afwezigheid van ondergrondse ruimten;
 - het aantal bouwlagen;
 - overige relevante bouwkundige kenmerken.
 
