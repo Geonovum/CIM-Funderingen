@@ -78,6 +78,121 @@ In onderstaande afbeelding zijn de verschillende pandtypen gevisualiseerd rondom
 
 ## Funderingsconstructie
 
+Dit informatiemodel maakt onderscheid tussen een funderingsconstructie en een fundering. Deze paragraaf beschrijft funderingsconstructie, de volgende paragraaf gaat in op fundering.
+
+Een funderingsconstructie is een constructie die de belastingen van één of meer panden of delen ervan overdraagt aan de ondergrond, van één funderingstype is en als één samenhangend geheel is gerealiseerd.
+
+Een funderingsconstructie wordt als één geheel beschouwd op basis van de wijze waarop deze is gerealiseerd. Bepalend is dat de constructie als één samenhangend geheel tot stand is gebracht. Dit hoeft niet op één tijdstip te zijn gebeurd.
+
+Een funderingsconstructie heeft één funderingstype. Een funderingstype is nooit een hybride oftewel gemengd type. Als een pand op verschillende manieren is gefundeerd, is er sprake van meerdere funderingsconstructies, elk van een homogeen type. Een paar voorbeelden:
+
+- het hoofdgebouw is op palen gefundeerd en de aangebouwde garage heeft een strokenfundering;
+- het pand is op palen gefundeerd maar onder de kelder ligt een plaatfundering;
+- een dijkhuis heeft aan de dijkzijde een getrapte fundering en is verder op palen gefundeerd.
+
+Een funderingsconstructie draagt de belastingen over aan de ondergrond van:
+
+- (a) één pand;
+- (b) een deel van een pand (bijvoorbeeld bij een latere aanbouw met een eigen funderingsconstructie, of bij toepassing van verschillende funderingstypen in de fundering van een pand);
+- (c) (delen van) meerdere panden (bijvoorbeeld een rij aaneen gebouwde panden die rusten op één of meer gemeenschappelijke funderingsconstructies);
+
+In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd.
+
+![Visualisatie panden met één of meerdere funderingsconstructies](media/funderingsconstructie_1.png)
+
+Een funderingsconstructie kan na de oorspronkelijke realisatie geheel of gedeeltelijk worden aangepast, bijvoorbeeld door funderingsherstel. Een dergelijke aanpassing tast de funderingsconstructie als één samenhangend geheel niet aan. De aangepaste onderdelen blijven deel uitmaken van diezelfde funderingsconstructie. Voorwaarde is wel dat de gehele funderingsconstructie nog steeds van één funderingstype is.
+
+Als bijvoorbeeld een aantal houten palen van een houten paalfunderingsconstructie wordt vervangen door betonnen palen, is het resultaat twee funderingsconstructies: een houten paalfunderingsconstructie en een betonnen paalfunderingsconstructie.
+
+Funderingsconstructies kunnen constructief aan elkaar gerelateerd zijn, bijvoorbeeld via inbalking. In de onderstaande afbeelding is één voorbeeld van een relatie tussen funderingsconstructies weergegeven. De toelichting staat onder de afbeelding.
+
+![Visualisatie relatie tussen funderingsconstructies door inbalking](media/funderingsconstructie_2.png)
+
+De funderingsconstructie fc5 van pand p5 is (via inbalking) verbonden aan de funderingsconstructie fc1 van pand p1 en aan de funderingsconstructie fc2-4 van de panden p2 t/m p4.
+
 ## Fundering
 
+Een fundering is het geheel van funderingsconstructies en delen van funderingsconstructies dat bij een pand hoort. Voor de afbakening van de fundering wordt uitgegaan van de horizontale begrenzing van het pand op maaiveldniveau.
+
+Het verschil tussen een fundering en een funderingsconstructie is dat een fundering per definitie bij één pand hoort en een funderingsconstructie bij meerdere panden kan horen.
+
+De afbakening van een fundering wordt niet strikt geometrisch bepaald op basis van het grondvlak van het pand. Onderdelen van een funderingsconstructie die constructief bij een pand horen, kunnen buiten de horizontale begrenzing van het pand op maaiveldniveau uitsteken. Dit is bijvoorbeeld het geval als een funderingsvoet of ander onderdeel breed uitloopt.
+
+**Pand met aanbouw**
+
+Als een pand een aanbouw heeft met een eigen funderingsconstructie, dan omvat de fundering van het pand:
+
+- de funderingsconstructie die onder het hoofdgedeelte van het pand ligt;
+- de funderingsconstructie van die aanbouw.
+
+**Pand op gemeenschappelijke funderingsconstructie**
+
+Als een pand samen met andere panden op een gemeenschappelijke funderingsconstructie is gebouwd, dan hoort alleen het deel van die constructie dat onder dat pand ligt tot de fundering van dat pand. De belastingen van dat pand worden desondanks ook via het overige deel van die funderingsconstructie aan de ondergrond overgedragen.
+
+In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd. De toelichting staat onder de afbeelding.
+
+![Visualisatie fundering bij panden met gemeenschappelijke funderingsconstructies](media/fundering.png)
+
+Als fundering per gevisualiseerd pand geldt:
+
+- Pand p1: de funderingsconstructies fc1a + fc1;
+- Pand p5: de funderingsconstructie fc5;
+- Panden p2 en p3: het deel van de funderingsconstructie fc2-4 dat onder p2 respectievelijk p3 ligt;
+- Pand p4: het deel van de funderingsconstructie fc2-4 dat onder p4 ligt + fc4a.
+
+Voor pandtypen geld het volgende:
+
+- De fundering van een alleenstaand pand bestaat uit de funderingsconstructie waarop het hoofdgedeelte van het pand rust, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen.
+- De fundering van een seriematig rijtjespand bestaat uit een gedeelte van de funderingsconstructie(s) die het pand gemeenschappelijk heeft met de andere panden in de rij, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen. Bij een twee-onder-een-kappand bestaat de fundering uit een gedeelte (meestal de helft) van de funderingsconstructie waarop de hoofdgedeelten van de twee panden rusten, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen.
+- De fundering van een niet-seriematig rijtjespand bestaat uit de gedeelten van de (één of meer) funderingsconstructies waarop het hoofdgedeelte van het pand rust, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen.
+
 ## Funderingseenheid
+
+Een funderingseenheid is een cluster van één of meer panden die als één samenhangend geheel belastingen afdragen. Als het cluster uit meerdere panden bestaat, worden belastingen van panden in het cluster via andere panden in het cluster afgedragen. Het clusteren van panden is relevant voor funderingsonderzoek, funderingsherstel en de communicatie daarover.
+
+Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. In dat geval worden de belastingen van het pand niet via de fundering van een ander pand aan de ondergrond overgedragen. In de volgende afbeelding vormen de drie panden elk op zich een funderingseenheid.
+
+![Visualisatie drie panden drie funderingseenheden](media/funderingseenheid_1.png)
+
+Daarnaast worden de volgende meer complexe situaties onderscheiden, die achtereenvolgens worden toegelicht:
+
+- gezamenlijke funderingsconstructie;
+- gezamenlijke draagconstructies in de bovenbouw;
+- aan elkaar gebouwd zonder dilatatie;
+- aanbouwen.
+
+### Gezamenlijke funderingsconstructie
+
+Bij een funderingseenheid van meerdere panden kan er samenhang bestaan doordat funderingsconstructies die bij verschillende panden horen, aan elkaar zijn verbonden. In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat de funderingsconstructie van pand p2 zowel aan die van pand p1 als aan die van pand p3 middels inbalking is verbonden.
+
+![Visualisatie funderingseenheid vanwege gezamenlijke funderingsconstructie](media/funderingseenheid_gezamenlijke_funderingsconstructie.png)
+
+### Gezamenlijke draagconstructies in de bovenbouw
+
+Samenhang kan bestaan doordat een pand gebruikmaakt van de (bovenbouw van de) draagconstructie van een ander pand. Een draagconstructie bestaat uit dragende onderdelen die belastingen van een pand afvoeren naar de fundering. Als een pand gebruikmaakt van de draagconstructie van een ander pand, kunnen belastingen daardoor gedeeltelijk via de fundering van dat andere pand aan de ondergrond worden overgedragen.
+
+Wanneer een pand is ingebalkt in de draagconstructie van een ander pand, is het in veel gevallen ook ingebalkt in de funderingsconstructie.
+
+In onderstaande afbeelding vormen de panden p1 en p2 samen een funderingseenheid omdat balken van de draagconstructie van pand p2 ingebalkt zijn in de draagconstructie van pand p1, waardoor pand p2 gedeeltelijk rust op de fundering van pand p1.
+
+![Visualisatie funderingseenheid vanwege gezamenlijke draagconstructies in bovenbouw](media/funderingseenheid_gezamenlijke_draagconstructies_bovenbouw.png)
+
+### Aaneen gebouwd zonder dilatatie
+
+Samenhang kan bestaan doordat panden zonder dilatatie tegen elkaar zijn aangebouwd. Ook als de funderingsconstructies of draagconstructies niet met elkaar zijn verbonden, kunnen door wrijvingscontact belastingen van het ene pand op het andere pand worden overgedragen. In hoeverre dit bijdraagt aan verzakkingen van naastgelegen panden, is in de praktijk onvoldoende aangetoond. Wrijvingscontact kan desondanks worden beschouwd als een indicatie van mogelijke onderlinge beïnvloeding en daarmee aanleiding zijn om panden tot dezelfde funderingseenheid te rekenen.
+
+In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat ze zonder dilatatie tegen elkaar aan zijn gebouwd. Pand p4 vormt op zichzelf een funderingseenheid vanwege de dilatatie tussen pand p4 en pand p3.
+
+![Visualisatie funderingseenheid vanwege aaneen gebouwd zonder dilatatie](media/funderingseenheid_aaneengebouwd_zonder_dilatatie.png)
+
+### Aanbouwen
+
+Als een funderingseenheid uit meerdere panden bestaat en bij één van deze panden wordt een aanbouw gerealiseerd, dan heeft dat geen invloed op de funderingseenheid. Een aanbouw is namelijk onderdeel van een pand en een pand is als geheel onderdeel van een funderingseenheid. Dit sluit ook aan op de praktijk, waarin het niet uitgesloten kan worden dat de aanbouw van een pand invloed heeft op fundering van een ander pand.
+
+Voor de indeling van meerdere panden in één funderingseenheid is geen 100% zekerheid vereist dat belastingen tussen de panden worden overgedragen. Een vermoeden van belastingoverdracht is voldoende. De indeling van panden in funderingseenheden kan voorlopig zijn bepaald op basis van beschikbare informatie. Nader onderzoek kan meer inzicht geven in de daadwerkelijke samenhang en aanleiding geven om een funderingseenheid aan te passen.
+
+Voor pandtypen geldt het volgende:
+
+- Een alleenstaand pand vormt altijd en alleen op zichzelf een funderingseenheid.
+- Een seriematig rijtjespand vormt altijd een funderingseenheid met daarin minimaal één ander seriematig rijtjespand.
+- Een niet-seriematig rijtjespand vormt altijd een funderingseenheid met andere niet-seriematige rijtjespanden.
