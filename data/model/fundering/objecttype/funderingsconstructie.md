@@ -701,6 +701,7 @@ De houtsoort van de houten funderingspalen die deel uitmaken van de houten paalf
 <td>
 Opzetstuk op een houten funderingspaal.</td>
 <td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
 </td>
 <td>
 1</td>
@@ -715,7 +716,7 @@ Opzetstuk op een houten funderingspaal.</td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
 </td>
 <td>
-1</td>
+0..1</td>
 </tr>
 <tr>
 <td>
@@ -727,7 +728,7 @@ Opzetstuk op een houten funderingspaal.</td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
 <td>
-1</td>
+0..1</td>
 </tr>
 <tr>
 <td>
@@ -739,7 +740,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
-1</td>
+0..1</td>
 </tr>
 <tr>
 <td>
@@ -751,7 +752,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
-1</td>
+0..1</td>
 </tr>
 <tr>
 <td>
@@ -763,7 +764,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
 <td>
-1</td>
+0..1</td>
 </tr>
 </tbody>
 </table>
@@ -903,7 +904,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
-<td>1</td>
+<td>0..1</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -932,7 +933,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
-<td>1</td>
+<td>0..1</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -969,7 +970,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
-<td>1</td>
+<td>0..1</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -998,7 +999,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
-<td>1</td>
+<td>0..1</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -1027,7 +1028,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
-<td>1</td>
+<td>0..1</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>

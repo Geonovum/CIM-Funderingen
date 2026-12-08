@@ -1,6 +1,6 @@
 {
   "convention": "1",
-  "generatedFrom": "5feb3c0a-0a2b-47f1-972e-6dda513f4f98",
+  "generatedFrom": "b577dcb9-db02-4601-8802-28460990bdee",
   "elements": [
     {
       "id": "5aa4923a-6258-4e7b-8bba-ae7192501e3a",
@@ -999,6 +999,341 @@
       ]
     },
     {
+      "id": "641c5804-6a95-4525-9187-d3ffcf4a6e08",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats",
+      "path": "data/model/imbag/objecttype/woonplaats.md",
+      "title": "Woonplaats",
+      "kind": "Objecttype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "8ac84ea5-b21f-466d-bcbb-0479896cffba",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_identificatie",
+      "path": "data/model/imbag/objecttype/woonplaats.md",
+      "title": "identificatie",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "0d2fc339-3fcc-4c86-8600-e4228c35df07",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_naam",
+      "path": "data/model/imbag/objecttype/woonplaats.md",
+      "title": "naam",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "d2be4838-67d8-41ca-a92e-4948d0593865",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "Openbare ruimte",
+      "kind": "Objecttype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "28cd01fa-bc88-4479-8a4a-5c912ce81edf",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_identificatie",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "identificatie",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "3c031247-55be-43dd-903d-92a74f050f0c",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_naam",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "naam",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "0094ea86-9f7b-45fa-90b0-8ea4eadaac3e",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "ligt in",
+      "kind": "Relatiesoort",
+      "refs": [
+        "641c5804-6a95-4525-9187-d3ffcf4a6e08",
+        "d2be4838-67d8-41ca-a92e-4948d0593865"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "550f37ae-1426-4fd1-8b2c-76b30ed26cc6",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in_constraint_c1",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "C1",
+      "kind": "Constraint",
+      "refs": [
+        "0094ea86-9f7b-45fa-90b0-8ea4eadaac3e"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "c4767ae3-cd16-46ee-9235-a318d0b8c357",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in_relatierol_doel_gerelateerde_woonplaats",
+      "path": "data/model/imbag/objecttype/openbare-ruimte.md",
+      "title": "gerelateerde woonplaats",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "622791f0-309f-4757-bd97-57d1331f0d44",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "Nummeraanduiding",
+      "kind": "Objecttype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "ec6d248c-68bb-45e6-a99f-9b750a591874",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_identificatie",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "identificatie",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "081cb806-502f-4906-9788-329c808b8ba2",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisnummer",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "huisnummer",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "4c9ac52c-a255-4be8-b208-8716aa6070d6",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisletter",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "huisletter",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "06fe007e-6385-4b58-8d07-ad60d00fd0d5",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisnummertoevoeging",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "huisnummertoevoeging",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "e0d305ec-cdd2-4990-bf5e-f55a9c2bd707",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_postcode",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "postcode",
+      "kind": "Attribuutsoort",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "2c9614f3-8caf-42f0-8411-a70b56cbbab3",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_status",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "status",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "eac4d24b-3a17-4f78-bbfd-88586bb149fb"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "9501cede-8066-40fb-87ca-2e727da3e12a",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "ligt in",
+      "kind": "Relatiesoort",
+      "refs": [
+        "622791f0-309f-4757-bd97-57d1331f0d44",
+        "641c5804-6a95-4525-9187-d3ffcf4a6e08"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "cd618d98-e2ed-4d97-8bca-c53c363e8c40",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in_constraint_c1",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "C1",
+      "kind": "Constraint",
+      "refs": [
+        "9501cede-8066-40fb-87ca-2e727da3e12a"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "953d2af1-8217-46ca-9a97-5760b6bee8af",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in_relatierol_doel_gerelateerde_woonplaats",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "gerelateerde woonplaats",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "13c0a10f-4afb-42df-8d37-6a048065763b",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_aan",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "ligt aan",
+      "kind": "Relatiesoort",
+      "refs": [
+        "622791f0-309f-4757-bd97-57d1331f0d44",
+        "d2be4838-67d8-41ca-a92e-4948d0593865"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "602d9e30-6675-4035-bdd1-29880cc48eca",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_aan_relatierol_doel_gerelateerde_openbare_ruimte",
+      "path": "data/model/imbag/objecttype/nummeraanduiding.md",
+      "title": "gerelateerde openbare ruimte",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "639d8900-ff45-42fa-8af3-36e3a3076156",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object",
+      "path": "data/model/imbag/objecttype/adresseerbaar-object.md",
+      "title": "Adresseerbaar object",
+      "kind": "Objecttype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "2ec8c6b4-02cf-4aa3-9774-ce0fd48b2f18",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_nevenadres",
+      "path": "data/model/imbag/objecttype/adresseerbaar-object.md",
+      "title": "heeft als nevenadres",
+      "kind": "Relatiesoort",
+      "refs": [
+        "622791f0-309f-4757-bd97-57d1331f0d44",
+        "639d8900-ff45-42fa-8af3-36e3a3076156"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "6ec42a7c-fc49-4a15-9a12-2ccd3980a9d6",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_nevenadres_relatierol_doel_nevenadres",
+      "path": "data/model/imbag/objecttype/adresseerbaar-object.md",
+      "title": "nevenadres",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "a4aae8c2-e195-420f-9042-a95f811ca773",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_hoofdadres",
+      "path": "data/model/imbag/objecttype/adresseerbaar-object.md",
+      "title": "heeft als hoofdadres",
+      "kind": "Relatiesoort",
+      "refs": [
+        "622791f0-309f-4757-bd97-57d1331f0d44",
+        "639d8900-ff45-42fa-8af3-36e3a3076156"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "b639081e-f040-4d7f-9fb1-1b51715091ca",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_hoofdadres_relatierol_doel_hoofdadres",
+      "path": "data/model/imbag/objecttype/adresseerbaar-object.md",
+      "title": "hoofdadres",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "e12cd374-487f-4560-aa1a-a010d3b59345",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "Verblijfsobject",
+      "kind": "Objecttype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "a594cef4-dd50-4b99-8175-420b3f2f302d",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_identificatie",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "identificatie",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "9a0937ef-ed99-4eb7-82bf-8f04e35c4db1",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_gebruiksdoel",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "gebruiksdoel",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "e19e70f1-a800-4d32-ac21-062c0d5c8b2a"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "e9071796-da8f-4573-b354-15fd3e8873ca",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_status",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "status",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "f9f1e64f-3e3b-4c86-9302-85bba51231d5"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "6af1d944-176e-47e9-a78d-a8b1568253ff",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_relatiesoort_maakt_deel_uit_van",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "maakt deel uit van",
+      "kind": "Relatiesoort",
+      "refs": [
+        "e053648f-defa-4625-b090-f63609603f40",
+        "e12cd374-487f-4560-aa1a-a010d3b59345"
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "5d71deeb-9433-40d5-a227-ae8214bd61ac",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_relatiesoort_maakt_deel_uit_van_relatierol_doel_gerelateerd_pand",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "gerelateerd pand",
+      "kind": "Relatierol doel",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "4ff4c0b2-24b5-431a-8ab3-da36eb4cf612",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_generalisatie_adresseerbaar_object",
+      "path": "data/model/imbag/objecttype/verblijfsobject.md",
+      "title": "Generalisatie",
+      "kind": "Generalisatie",
+      "refs": [
+        "639d8900-ff45-42fa-8af3-36e3a3076156"
+      ],
+      "diagrams": []
+    },
+    {
       "id": "68e2add5-5683-498d-9967-cc7cda852411",
       "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand",
       "path": "data/model/imbag/enumeratie/statuspand.md",
@@ -1136,6 +1471,240 @@
       "path": "data/model/imbag/primitief-datatype/an.md",
       "title": "AN",
       "kind": "Primitief datatype",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "e19e70f1-a800-4d32-ac21-062c0d5c8b2a",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "Gebruiksdoel",
+      "kind": "Enumeratie",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "bb2d387e-546b-4c44-81db-fd769b70c172",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_woonfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "woonfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "f6115da7-ca7e-4d1a-8f20-5314962390c3",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_bijeenkomstfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "bijeenkomstfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "70851f13-6f33-41c9-8a60-edcf93bbe66d",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_celfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "celfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "bb488e8d-29f2-4e6b-8da1-a129b537b16f",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_gezondheidszorgfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "gezondheidszorgfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "6b918832-b7ee-4da5-8566-140a7dd985db",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_industriefunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "industriefunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "53924edb-1dfb-4fec-b0ff-f0729966015e",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_kantoorfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "kantoorfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "543f60b9-28de-427b-a192-46c4a547b401",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_logiesfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "logiesfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "52b079da-07df-404a-a662-d57f7806096a",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_onderwijsfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "onderwijsfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "f0a0d954-ea76-4b3e-a1ec-90d0dd32f0ee",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_sportfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "sportfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "e0d4b487-9f29-4c1e-a708-24a032c862da",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_winkelfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "winkelfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "bb17bb30-2280-4344-96b7-3fcd6cbaa689",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel_enumeratiewaarde_overige_gebruiksfunctie",
+      "path": "data/model/imbag/enumeratie/gebruiksdoel.md",
+      "title": "overige gebruiksfunctie",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "eac4d24b-3a17-4f78-bbfd-88586bb149fb",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving",
+      "path": "data/model/imbag/enumeratie/statusnaamgeving.md",
+      "title": "StatusNaamgeving",
+      "kind": "Enumeratie",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "8af669fa-eb30-4785-ba7f-66579a101218",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_uitgegeven",
+      "path": "data/model/imbag/enumeratie/statusnaamgeving.md",
+      "title": "Naamgeving uitgegeven",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "92be1f51-a039-44b4-bfaa-7fe69fd7f1c3",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_ingetrokken",
+      "path": "data/model/imbag/enumeratie/statusnaamgeving.md",
+      "title": "Naamgeving ingetrokken",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "f9f1e64f-3e3b-4c86-9302-85bba51231d5",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "StatusVerblijfsobject",
+      "kind": "Enumeratie",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "5fba815e-e5c2-4485-be76-59c485103a51",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_gevormd",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject gevormd",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "49812709-cb7e-4e3f-a747-015e36bd7e03",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_niet_gerealiseerd_verblijfsobject",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Niet gerealiseerd verblijfsobject",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "e9a47bf2-a43a-4f0e-b82d-2dfa70c9566e",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_in_gebruik_niet_ingemeten_",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject in gebruik (niet ingemeten)",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "a470afba-cd6a-40b7-978a-fe9118854c13",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_in_gebruik",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject in gebruik",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "813fde56-ce67-46e1-b51e-dc0b049dd5c7",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verbouwing_verblijfsobject",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verbouwing verblijfsobject",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "b5f774de-8751-4884-ad75-78cab48437f4",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_ingetrokken",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject ingetrokken",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "0551fc83-8141-4beb-9155-378fa7a9aaff",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_buiten_gebruik",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject buiten gebruik",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "d55f68d1-c0d6-4ec2-aab3-8b6149c07ef5",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verblijfsobject_ten_onrechte_opgevoerd",
+      "path": "data/model/imbag/enumeratie/statusverblijfsobject.md",
+      "title": "Verblijfsobject ten onrechte opgevoerd",
+      "kind": "Enumeratiewaarde",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "bb057c38-ac72-424a-a245-d58318c7a187",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_keuze_datatype__punt_of_vlak",
+      "path": "data/model/imbag/keuze-datatype/puntofvlak.md",
+      "title": "PuntOfVlak",
+      "kind": "Keuze[Datatype]",
+      "refs": [],
+      "diagrams": []
+    },
+    {
+      "id": "cb48c522-315a-4abf-953d-8c4ec25b338a",
+      "anchor": "informatiemodel_informatiemodel_funderingen_view_imbag_keuze_datatype__vlak_of_multivlak",
+      "path": "data/model/imbag/keuze-datatype/vlakofmultivlak.md",
+      "title": "VlakOfMultivlak",
+      "kind": "Keuze[Datatype]",
       "refs": [],
       "diagrams": []
     },

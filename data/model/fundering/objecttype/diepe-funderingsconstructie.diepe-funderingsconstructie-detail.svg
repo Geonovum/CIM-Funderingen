@@ -240,6 +240,8 @@
       <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_oplanger">
         <title>oplanger</title>
         <text x="263.5" y="634" font-size="14" font-weight="600" fill="#000000" textLength="60.13" lengthAdjust="spacingAndGlyphs">oplanger</text>
+        <text x="323.63" y="634" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="332.09" y="634" font-size="14" fill="#000000" textLength="53.78" lengthAdjust="spacingAndGlyphs">Boolean</text>
       </a>
     </g>
     <g data-md-element="35a22d39-7ff0-4067-8524-ec2d441402c0">
@@ -248,6 +250,7 @@
         <text x="263.5" y="654" font-size="14" font-weight="600" fill="#000000" textLength="126.44" lengthAdjust="spacingAndGlyphs">materiaal oplanger</text>
         <text x="389.94" y="654" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
         <text x="398.41" y="654" font-size="14" fill="#000000" textLength="67.89" lengthAdjust="spacingAndGlyphs">Betontype</text>
+        <text x="470.3" y="654" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
       </a>
     </g>
     <g data-md-element="44ecd98f-ad96-46b3-b5a2-1daa81894630">
@@ -256,6 +259,7 @@
         <text x="263.5" y="674" font-size="14" font-weight="600" fill="#000000" textLength="106" lengthAdjust="spacingAndGlyphs">lengte oplanger</text>
         <text x="369.5" y="674" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
         <text x="377.97" y="674" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+        <text x="435.14" y="674" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
       </a>
     </g>
     <g data-md-element="4d926ba9-273c-48f8-8391-5b9352f65ec0">
@@ -264,6 +268,7 @@
         <text x="263.5" y="694" font-size="14" font-weight="600" fill="#000000" textLength="98.67" lengthAdjust="spacingAndGlyphs">materiaal kesp</text>
         <text x="362.17" y="694" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
         <text x="370.64" y="694" font-size="14" fill="#000000" textLength="61.03" lengthAdjust="spacingAndGlyphs">Materiaal</text>
+        <text x="435.67" y="694" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
       </a>
     </g>
     <g data-md-element="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7">
@@ -272,6 +277,7 @@
         <text x="263.5" y="714" font-size="14" font-weight="600" fill="#000000" textLength="139.02" lengthAdjust="spacingAndGlyphs">materiaal schuifhout</text>
         <text x="402.52" y="714" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
         <text x="410.98" y="714" font-size="14" fill="#000000" textLength="61.03" lengthAdjust="spacingAndGlyphs">Materiaal</text>
+        <text x="476.02" y="714" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
       </a>
     </g>
     <g data-md-element="23ff14fe-3fab-46de-a521-27dabc4ad8d2">
@@ -280,6 +286,7 @@
         <text x="263.5" y="734" font-size="14" font-weight="600" fill="#000000" textLength="133.64" lengthAdjust="spacingAndGlyphs">materiaal langshout</text>
         <text x="397.14" y="734" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
         <text x="405.61" y="734" font-size="14" fill="#000000" textLength="61.03" lengthAdjust="spacingAndGlyphs">Materiaal</text>
+        <text x="470.64" y="734" font-size="14" fill="#000000" textLength="31.25" lengthAdjust="spacingAndGlyphs">[0..1]</text>
       </a>
     </g>
   </g>
