@@ -13,7 +13,8 @@
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Voorbeelden zijn alleenstaand pand, twee-onder-een-kappand, seriematig rijtjespand, niet-seriematig rijtjespand en appartementspand.</td>
+<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Ieder pand wordt geclassificeerd in één pandtype. Voorbeelden zijn alleenstaand pand, seriematig rijtjespand, niet-seriematig rijtjespand.
+De classificatie van een pand als seriematig of niet-seriematig rijtjespand geeft een indicatie van de mogelijke onderlinge beïnvloeding van funderingen. Uit deze classificatie kan niet worden afgeleid of en in welke mate panden daadwerkelijk elkaars fundering beïnvloeden.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>

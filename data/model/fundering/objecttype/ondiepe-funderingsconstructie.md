@@ -65,21 +65,9 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype" data-md-ref="8dc425e2-6743-4638-abc9-95450361948c">betontype</a>
 </td>
 <td>
-</td>
+Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 <td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
-</td>
-<td>
-1</td>
-</tr>
-<tr>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie" data-md-ref="41ec9bda-820e-4666-800e-dba9b9f36a4b">afmeting ondiepe funderingsconstructie</a>
-</td>
-<td>
-</td>
-<td>
-<a class="external-link" href="https://geonovum.github.io/uml-datatypen/#global_class_ISO191072003_GM_Object"> GM_Object</a>
 </td>
 <td>
 1</td>
@@ -99,34 +87,14 @@
 <th>Naam</th>
 <td>betontype</td>
 </tr>
-<tr data-md-field="identificerend">
-<th>Identificerend</th>
-<td>Nee</td>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </tr>
-<tr data-md-field="kardinaliteit">
-<th>Kardinaliteit</th>
-<td>1</td>
-</tr>
-<tr data-md-field="indicatieAfleidbaar">
-<th>Indicatie afleidbaar</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieClassificerend">
-<th>Indicatie classificerend</th>
-<td>Nee</td>
-</tr>
-<tbody>
-</tbody>
-</table>
-</section>
-<section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie" data-md-element="41ec9bda-820e-4666-800e-dba9b9f36a4b" data-md-kind="Attribuutsoort">
-<h6>afmeting ondiepe funderingsconstructie</h6>
-<table style="width: 100%">
-<colgroup style="width: 30%"></colgroup>
-<colgroup style="width: 70%"></colgroup>
-<tr data-md-field="naam">
-<th>Naam</th>
-<td>afmeting ondiepe funderingsconstructie</td>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betontype">https://definities.geostandaarden.nl/fundering/begrip/betontype</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -216,7 +184,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="59b50315-27d2-485e-afc5-d61d7cd4cbaf">vorstrand</a>
 </td>
 <td>
-</td>
+Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
 </td>
@@ -237,6 +205,15 @@
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>vorstrand</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/vorstrand">https://definities.geostandaarden.nl/fundering/begrip/vorstrand</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -324,7 +301,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="05278eac-c471-45cc-8ef0-5c39c6b526f3">vorstrand</a>
 </td>
 <td>
-</td>
+Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
 </td>
@@ -345,6 +322,15 @@
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>vorstrand</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/vorstrand">https://definities.geostandaarden.nl/fundering/begrip/vorstrand</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

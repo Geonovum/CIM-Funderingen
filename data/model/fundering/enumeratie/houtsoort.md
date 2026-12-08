@@ -1,0 +1,39 @@
+<h2 id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort" data-md-element="b546aa73-c542-4620-809d-3b8a36c401a0" data-md-kind="Enumeratie">Houtsoort</h2>
+
+<table style="width: 100%">
+<colgroup style="width: 30%"></colgroup>
+<colgroup style="width: 70%"></colgroup>
+<tr data-md-field="naam">
+<th>Naam</th>
+<td>Houtsoort</td>
+</tr>
+<tbody>
+</tbody>
+</table>
+
+<section class="notoc">
+<h3>Overzicht waarden</h3>    
+<table style="width: 100%">
+<colgroup style="width: 25%"></colgroup>
+<colgroup style="width: 75%"></colgroup>
+<tbody>
+<tr>
+  <th>Waarde</th>
+  <th>Definitie</th>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_vuren" data-md-element="079e1ee3-6f61-42c8-abb0-30ca3dd98813" data-md-kind="Enumeratiewaarde">
+<td>
+vuren</td>
+<td>
+</td>
+</tr>
+<tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
+<td>
+grenen</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+
+</section>

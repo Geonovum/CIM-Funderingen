@@ -1,8 +1,8 @@
 <h2 id="informatiemodel_informatiemodel_funderingen_view_imbag" data-md-element="9d7a768a-2ebc-41ce-a426-35103ccf60d4" data-md-kind="View">View IMBAG</h2>
 
-<figure data-md-diagram="3cfef967-56ec-343b-b38a-4e196caa12c1">
-<div data-include="data/model/imbag/package-view.svg" data-include-format="html"><img src="data/model/imbag/package-view.png" alt="View IMBAG" loading="lazy"></div>
-<figcaption>View IMBAG</figcaption>
+<figure data-md-diagram="eaf91135-75ba-4878-bca7-b717b4fedac7">
+<div data-include="data/model/imbag/imbag.svg" data-include-format="html"><img src="data/model/imbag/imbag.png" alt="IMBAG" loading="lazy"></div>
+<figcaption>IMBAG</figcaption>
 </figure>
 
 ### Objecttypen

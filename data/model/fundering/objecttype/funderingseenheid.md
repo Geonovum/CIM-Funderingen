@@ -10,12 +10,16 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een cluster van één of meer panden, waarbij voor een cluster dat meerdere panden omvat de belastingen van één of meer panden in het cluster geheel of gedeeltelijk via de fundering van één of meer andere panden in het cluster aan de ondergrond worden overgedragen.</td>
+<td>Cluster van één of meer panden die voor hun belastingafdracht als één samenhangend geheel functioneren, waarbij belastingen via andere panden in het cluster worden afgedragen als het cluster uit meerdere panden bestaat.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Daarnaast zijn er meer complexe situaties, zoals een gezamenlijke funderingsconstructie, een gezamenlijke draagconstructie, tegen elkaar gebouwde panden zonder dilatatie, aanbouwen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/begrip/">https://definities.geostandaarden.nl/fundering/begrip/</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/funderingseenheid">https://definities.geostandaarden.nl/fundering/begrip/funderingseenheid</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -70,7 +74,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-ref="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0">omvat</a>
 </td>
 <td>
-</td>
+De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid voor belastingafdracht naar de ondergrond.</td>
 <td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
 </td>
@@ -124,6 +128,10 @@
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>omvat</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid voor belastingafdracht naar de ondergrond.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

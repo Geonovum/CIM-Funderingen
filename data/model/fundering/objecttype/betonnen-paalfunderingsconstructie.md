@@ -64,7 +64,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype" data-md-ref="496f1f91-fabb-42f2-8e75-74da1c14660d">betontype</a>
 </td>
 <td>
-</td>
+Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 <td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
 </td>
@@ -85,6 +85,15 @@
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>betontype</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Classificatie van beton op basis van de aanwezigheid van wapening.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betontype">https://definities.geostandaarden.nl/fundering/begrip/betontype</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

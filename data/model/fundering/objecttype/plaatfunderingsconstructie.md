@@ -64,7 +64,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-ref="59b50315-27d2-485e-afc5-d61d7cd4cbaf">vorstrand</a>
 </td>
 <td>
-</td>
+Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
 </td>
@@ -85,6 +85,15 @@
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>vorstrand</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanlegniveau wordt bereikt.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/vorstrand">https://definities.geostandaarden.nl/fundering/begrip/vorstrand</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

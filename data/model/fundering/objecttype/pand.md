@@ -67,7 +67,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand_attribuutsoort_bouwtekening" data-md-ref="52eedaba-ac63-40a4-a53b-5645b5a591e3">bouwtekening</a>
 </td>
 <td>
-</td>
+Tekening waarop is vastgelegd hoe een bouwwerk of een onderdeel daarvan is of wordt uitgevoerd.</td>
 <td>
 <a class="external-link" href="https://geonovum.github.io/uml-datatypen/#global_class_datatypenoverig_URL"> URL</a>
 </td>
@@ -100,6 +100,15 @@ Classificatie van een pand op basis van de bouwkundige verschijningsvorm en de c
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>bouwtekening</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Tekening waarop is vastgelegd hoe een bouwwerk of een onderdeel daarvan is of wordt uitgevoerd.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/bouwtekening">https://definities.geostandaarden.nl/fundering/begrip/bouwtekening</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

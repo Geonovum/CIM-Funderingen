@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 597" width="320" height="597" role="group" aria-label="Package View (IMBAG)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
-  <rect x="0" y="0" width="320" height="597" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 508" width="320" height="508" role="group" aria-label="IMBAG" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="320" height="508" fill="#ffffff"/>
   <g data-md-element="e053648f-defa-4625-b090-f63609603f40">
     <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand">
       <title>Pand</title>
@@ -45,84 +45,74 @@
       </a>
     </g>
   </g>
-  <g data-md-element="2102c5fa-bbbc-4708-913b-3a802d9e644c">
-    <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an">
-      <title>AN</title>
-      <rect x="20" y="222" width="280" height="49" rx="2" fill="#f5f7fd"/>
-      <rect x="20.5" y="222.5" width="279" height="48" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
-      <rect x="21" y="223" width="278" height="46.5" fill="#4f73cc"/>
-      <text x="104.78" y="239" font-size="12" font-weight="300" fill="#ffffff" textLength="110.44" lengthAdjust="spacingAndGlyphs">«Primitief datatype»</text>
-      <text x="146.8" y="260" font-size="18" font-weight="500" fill="#ffffff" textLength="26.39" lengthAdjust="spacingAndGlyphs">AN</text>
-    </a>
-  </g>
   <g data-md-element="68e2add5-5683-498d-9967-cc7cda852411">
     <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand">
       <title>StatusPand</title>
-      <rect x="20" y="311" width="280" height="266" rx="2" fill="#f5f7fd"/>
-      <rect x="20.5" y="311.5" width="279" height="265" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
-      <rect x="21" y="312" width="278" height="47.5" fill="#4f73cc"/>
-      <line x1="21" y1="359" x2="299" y2="359" stroke="#4f73cc" stroke-width="1"/>
-      <text x="122.11" y="328" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
-      <text x="110.81" y="349" font-size="18" font-weight="500" fill="#ffffff" textLength="98.38" lengthAdjust="spacingAndGlyphs">StatusPand</text>
+      <rect x="20" y="222" width="280" height="266" rx="2" fill="#f5f7fd"/>
+      <rect x="20.5" y="222.5" width="279" height="265" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="21" y="223" width="278" height="47.5" fill="#4f73cc"/>
+      <line x1="21" y1="270" x2="299" y2="270" stroke="#4f73cc" stroke-width="1"/>
+      <text x="122.11" y="239" font-size="12" font-weight="300" fill="#ffffff" textLength="75.78" lengthAdjust="spacingAndGlyphs">«Enumeratie»</text>
+      <text x="110.81" y="260" font-size="18" font-weight="500" fill="#ffffff" textLength="98.38" lengthAdjust="spacingAndGlyphs">StatusPand</text>
     </a>
     <g data-md-element="8b4d9d7d-dccc-4ecc-83e0-39185dcbaaaa">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_bouwvergunning_verleend">
         <title>Bouwvergunning verleend</title>
-        <text x="29" y="382.5" font-size="14" font-weight="600" fill="#000000" textLength="178.08" lengthAdjust="spacingAndGlyphs">Bouwvergunning verleend</text>
+        <text x="29" y="293.5" font-size="14" font-weight="600" fill="#000000" textLength="178.08" lengthAdjust="spacingAndGlyphs">Bouwvergunning verleend</text>
       </a>
     </g>
     <g data-md-element="1a197c43-ed26-4e87-9c30-ca77e26e4346">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_niet_gerealiseerd_pand">
         <title>Niet gerealiseerd pand</title>
-        <text x="29" y="402.5" font-size="14" font-weight="600" fill="#000000" textLength="153.09" lengthAdjust="spacingAndGlyphs">Niet gerealiseerd pand</text>
+        <text x="29" y="313.5" font-size="14" font-weight="600" fill="#000000" textLength="153.09" lengthAdjust="spacingAndGlyphs">Niet gerealiseerd pand</text>
       </a>
     </g>
     <g data-md-element="be19a466-421a-4be2-9afb-cca62c7d810e">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_bouw_gestart">
         <title>Bouw gestart</title>
-        <text x="29" y="422.5" font-size="14" font-weight="600" fill="#000000" textLength="90.14" lengthAdjust="spacingAndGlyphs">Bouw gestart</text>
+        <text x="29" y="333.5" font-size="14" font-weight="600" fill="#000000" textLength="90.14" lengthAdjust="spacingAndGlyphs">Bouw gestart</text>
       </a>
     </g>
     <g data-md-element="cb82ec66-a1cb-4370-a1df-8f7d703dbee9">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_in_gebruik_niet_ingemeten_">
         <title>Pand in gebruik (niet ingemeten)</title>
-        <text x="29" y="442.5" font-size="14" font-weight="600" fill="#000000" textLength="220" lengthAdjust="spacingAndGlyphs">Pand in gebruik (niet ingemeten)</text>
+        <text x="29" y="353.5" font-size="14" font-weight="600" fill="#000000" textLength="220" lengthAdjust="spacingAndGlyphs">Pand in gebruik (niet ingemeten)</text>
       </a>
     </g>
     <g data-md-element="43baa6f4-b51b-4b44-917d-37c83f8f95bd">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_in_gebruik">
         <title>Pand in gebruik</title>
-        <text x="29" y="462.5" font-size="14" font-weight="600" fill="#000000" textLength="105.08" lengthAdjust="spacingAndGlyphs">Pand in gebruik</text>
+        <text x="29" y="373.5" font-size="14" font-weight="600" fill="#000000" textLength="105.08" lengthAdjust="spacingAndGlyphs">Pand in gebruik</text>
       </a>
     </g>
     <g data-md-element="0cd84e03-236d-475a-bdfd-d7cde2f88723">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_verbouwing_pand">
         <title>Verbouwing pand</title>
-        <text x="29" y="482.5" font-size="14" font-weight="600" fill="#000000" textLength="119.75" lengthAdjust="spacingAndGlyphs">Verbouwing pand</text>
+        <text x="29" y="393.5" font-size="14" font-weight="600" fill="#000000" textLength="119.75" lengthAdjust="spacingAndGlyphs">Verbouwing pand</text>
       </a>
     </g>
     <g data-md-element="f6cd910c-1044-4543-a8d1-9174943ac425">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_sloopvergunning_verleend">
         <title>Sloopvergunning verleend</title>
-        <text x="29" y="502.5" font-size="14" font-weight="600" fill="#000000" textLength="178.3" lengthAdjust="spacingAndGlyphs">Sloopvergunning verleend</text>
+        <text x="29" y="413.5" font-size="14" font-weight="600" fill="#000000" textLength="178.3" lengthAdjust="spacingAndGlyphs">Sloopvergunning verleend</text>
       </a>
     </g>
     <g data-md-element="2c7dbbac-24ed-460d-84e0-13b5d93f5f3a">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_gesloopt">
         <title>Pand gesloopt</title>
-        <text x="29" y="522.5" font-size="14" font-weight="600" fill="#000000" textLength="96.91" lengthAdjust="spacingAndGlyphs">Pand gesloopt</text>
+        <text x="29" y="433.5" font-size="14" font-weight="600" fill="#000000" textLength="96.91" lengthAdjust="spacingAndGlyphs">Pand gesloopt</text>
       </a>
     </g>
     <g data-md-element="4f756ec8-aa5e-4e69-ace3-73dbf4136ccc">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_buiten_gebruik">
         <title>Pand buiten gebruik</title>
-        <text x="29" y="542.5" font-size="14" font-weight="600" fill="#000000" textLength="135.47" lengthAdjust="spacingAndGlyphs">Pand buiten gebruik</text>
+        <text x="29" y="453.5" font-size="14" font-weight="600" fill="#000000" textLength="135.47" lengthAdjust="spacingAndGlyphs">Pand buiten gebruik</text>
       </a>
     </g>
     <g data-md-element="e9f40314-6f4a-4257-9f68-b778bf3587d4">
       <a href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_pand_enumeratiewaarde_pand_ten_onrechte_opgevoerd">
         <title>Pand ten onrechte opgevoerd</title>
-        <text x="29" y="562.5" font-size="14" font-weight="600" fill="#000000" textLength="199.7" lengthAdjust="spacingAndGlyphs">Pand ten onrechte opgevoerd</text>
+        <text x="29" y="473.5" font-size="14" font-weight="600" fill="#000000" textLength="199.7" lengthAdjust="spacingAndGlyphs">Pand ten onrechte opgevoerd</text>
       </a>
     </g>
   </g>

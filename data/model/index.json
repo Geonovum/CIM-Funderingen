@@ -1,6 +1,6 @@
 {
   "convention": "1",
-  "generatedFrom": "daba1b74-c0ee-4b0b-a759-423693ff4168",
+  "generatedFrom": "5feb3c0a-0a2b-47f1-972e-6dda513f4f98",
   "elements": [
     {
       "id": "5aa4923a-6258-4e7b-8bba-ae7192501e3a",
@@ -91,21 +91,6 @@
       ]
     },
     {
-      "id": "55857344-cc9e-4442-b9d7-67733c53c127",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_oorspronkelijke_technische_levensduur",
-      "path": "data/model/fundering/objecttype/funderingsconstructie.md",
-      "title": "oorspronkelijke technische levensduur",
-      "kind": "Attribuutsoort",
-      "refs": [],
-      "diagrams": [
-        "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "1855f934-4721-46c4-9e90-53eeeca6b81e",
-        "2c866688-99da-4065-9d20-95746d9901fb",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
       "id": "191af0b0-d133-42b6-b9a8-2b87089098bd",
       "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau",
       "path": "data/model/fundering/objecttype/funderingsconstructie.md",
@@ -122,9 +107,9 @@
     },
     {
       "id": "8affa587-5add-4e7c-b1b8-9cd2a78f0052",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanleghoogte",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering",
       "path": "data/model/fundering/objecttype/funderingsconstructie.md",
-      "title": "aanleghoogte",
+      "title": "bovenkant fundering",
       "kind": "Attribuutsoort",
       "refs": [],
       "diagrams": [
@@ -210,9 +195,9 @@
     },
     {
       "id": "a2eb2076-2e19-483e-a47a-457e7eb14c8b",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoet",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoeten",
       "path": "data/model/fundering/objecttype/diepe-funderingsconstructie.md",
-      "title": "diepte paalvoet",
+      "title": "diepte paalvoeten",
       "kind": "Attribuutsoort",
       "refs": [],
       "diagrams": [
@@ -236,9 +221,9 @@
     },
     {
       "id": "6a8016ac-c89a-4d18-b45e-ee6401872849",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalkop",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_bovenkant_paalkoppen",
       "path": "data/model/fundering/objecttype/diepe-funderingsconstructie.md",
-      "title": "diepte paalkop",
+      "title": "bovenkant paalkoppen",
       "kind": "Attribuutsoort",
       "refs": [],
       "diagrams": [
@@ -291,19 +276,6 @@
       ]
     },
     {
-      "id": "41ec9bda-820e-4666-800e-dba9b9f36a4b",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_afmeting_ondiepe_funderingsconstructie",
-      "path": "data/model/fundering/objecttype/ondiepe-funderingsconstructie.md",
-      "title": "afmeting ondiepe funderingsconstructie",
-      "kind": "Attribuutsoort",
-      "refs": [],
-      "diagrams": [
-        "1855f934-4721-46c4-9e90-53eeeca6b81e",
-        "2c866688-99da-4065-9d20-95746d9901fb",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
-      ]
-    },
-    {
       "id": "0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d",
       "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie",
       "path": "data/model/fundering/objecttype/ondiepe-funderingsconstructie.md",
@@ -343,22 +315,10 @@
       ]
     },
     {
-      "id": "4b716a83-1ce9-4c10-95f2-f71a367a95a0",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_aanleghoogte_funderingshout",
-      "path": "data/model/fundering/objecttype/houten-paalfunderingsconstructie.md",
-      "title": "aanleghoogte funderingshout",
-      "kind": "Attribuutsoort",
-      "refs": [],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
       "id": "77610092-cb30-4026-86e9-eb6fd7d6cbe2",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houttype",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houtsoort",
       "path": "data/model/fundering/objecttype/houten-paalfunderingsconstructie.md",
-      "title": "houttype",
+      "title": "houtsoort",
       "kind": "Attribuutsoort",
       "refs": [
         "b546aa73-c542-4620-809d-3b8a36c401a0"
@@ -401,6 +361,48 @@
       "title": "lengte oplanger",
       "kind": "Attribuutsoort",
       "refs": [],
+      "diagrams": [
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
+      ]
+    },
+    {
+      "id": "4d926ba9-273c-48f8-8391-5b9352f65ec0",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_kesp",
+      "path": "data/model/fundering/objecttype/houten-paalfunderingsconstructie.md",
+      "title": "materiaal kesp",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
+      ],
+      "diagrams": [
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
+      ]
+    },
+    {
+      "id": "f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout",
+      "path": "data/model/fundering/objecttype/houten-paalfunderingsconstructie.md",
+      "title": "materiaal schuifhout",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
+      ],
+      "diagrams": [
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
+      ]
+    },
+    {
+      "id": "23ff14fe-3fab-46de-a521-27dabc4ad8d2",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_langshout",
+      "path": "data/model/fundering/objecttype/houten-paalfunderingsconstructie.md",
+      "title": "materiaal langshout",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
+      ],
       "diagrams": [
         "d6c37e50-97dc-4e50-9450-ba879b5191f6",
         "ff0403b6-f55c-47ad-8a72-86dba97b029d"
@@ -499,48 +501,6 @@
       ]
     },
     {
-      "id": "4d926ba9-273c-48f8-8391-5b9352f65ec0",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp",
-      "path": "data/model/fundering/objecttype/amsterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal kesp",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
-      "id": "f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout",
-      "path": "data/model/fundering/objecttype/amsterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal schuifhout",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
-      "id": "23ff14fe-3fab-46de-a521-27dabc4ad8d2",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout",
-      "path": "data/model/fundering/objecttype/amsterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal langshout",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
       "id": "6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac",
       "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie",
       "path": "data/model/fundering/objecttype/amsterdamse-paalfunderingsconstructie.md",
@@ -561,48 +521,6 @@
       "title": "Rotterdamse paalfunderingsconstructie",
       "kind": "Objecttype",
       "refs": [],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
-      "id": "cdd7bb80-816a-41b8-b463-ffe0e19e0796",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout",
-      "path": "data/model/fundering/objecttype/rotterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal schuifhout",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
-      "id": "e78fa87d-af36-4a09-bccf-929ee8de82c3",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_langshout",
-      "path": "data/model/fundering/objecttype/rotterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal langshout",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
-      "diagrams": [
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
-        "ff0403b6-f55c-47ad-8a72-86dba97b029d"
-      ]
-    },
-    {
-      "id": "82a72a8d-5ee6-44a5-9ea4-3aeefe8f9c6a",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_attribuutsoort_materiaal_kesp",
-      "path": "data/model/fundering/objecttype/rotterdamse-paalfunderingsconstructie.md",
-      "title": "materiaal kesp",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "188b116d-ac8a-4d0f-afc4-cfb1ec5df051"
-      ],
       "diagrams": [
         "d6c37e50-97dc-4e50-9450-ba879b5191f6",
         "ff0403b6-f55c-47ad-8a72-86dba97b029d"
@@ -914,9 +832,9 @@
     },
     {
       "id": "b546aa73-c542-4620-809d-3b8a36c401a0",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype",
-      "path": "data/model/fundering/enumeratie/houttype.md",
-      "title": "Houttype",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort",
+      "path": "data/model/fundering/enumeratie/houtsoort.md",
+      "title": "Houtsoort",
       "kind": "Enumeratie",
       "refs": [],
       "diagrams": [
@@ -926,8 +844,8 @@
     },
     {
       "id": "079e1ee3-6f61-42c8-abb0-30ca3dd98813",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_vuren",
-      "path": "data/model/fundering/enumeratie/houttype.md",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_vuren",
+      "path": "data/model/fundering/enumeratie/houtsoort.md",
       "title": "vuren",
       "kind": "Enumeratiewaarde",
       "refs": [],
@@ -938,8 +856,8 @@
     },
     {
       "id": "e9473f82-022f-48df-9046-225b2e0f731e",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houttype_enumeratiewaarde_grenen",
-      "path": "data/model/fundering/enumeratie/houttype.md",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_grenen",
+      "path": "data/model/fundering/enumeratie/houtsoort.md",
       "title": "grenen",
       "kind": "Enumeratiewaarde",
       "refs": [],
@@ -1009,9 +927,7 @@
       "title": "View IMBAG",
       "kind": "View",
       "refs": [],
-      "diagrams": [
-        "2c866688-99da-4065-9d20-95746d9901fb"
-      ]
+      "diagrams": []
     },
     {
       "id": "e053648f-defa-4625-b090-f63609603f40",
@@ -1022,9 +938,8 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "2c866688-99da-4065-9d20-95746d9901fb",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1038,8 +953,8 @@
       ],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1051,8 +966,8 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1064,8 +979,8 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1079,8 +994,8 @@
       ],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6",
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1092,7 +1007,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1104,7 +1019,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1116,7 +1031,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1128,7 +1043,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1140,7 +1055,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1152,7 +1067,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1164,7 +1079,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1176,7 +1091,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1188,7 +1103,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1200,7 +1115,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1212,7 +1127,7 @@
       "refs": [],
       "diagrams": [
         "0bdf254d-bdc6-4063-8167-15c9d0e4b174",
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
+        "eaf91135-75ba-4878-bca7-b717b4fedac7"
       ]
     },
     {
@@ -1222,9 +1137,7 @@
       "title": "AN",
       "kind": "Primitief datatype",
       "refs": [],
-      "diagrams": [
-        "3cfef967-56ec-343b-b38a-4e196caa12c1"
-      ]
+      "diagrams": []
     },
     {
       "id": "8be4ee34-f9d7-4468-806a-42f3d4467060",
@@ -1305,10 +1218,8 @@
         "3c98ec2b-97a3-4b6e-abe7-099da2fdcd29",
         "44ecd98f-ad96-46b3-b5a2-1daa81894630",
         "496f1f91-fabb-42f2-8e75-74da1c14660d",
-        "4b716a83-1ce9-4c10-95f2-f71a367a95a0",
         "4d926ba9-273c-48f8-8391-5b9352f65ec0",
         "55276de7-1afd-4c2c-a0b6-63340a7deb07",
-        "55857344-cc9e-4442-b9d7-67733c53c127",
         "604f13be-dc28-4c17-8a0b-7e6a3f9f2490",
         "6a8016ac-c89a-4d18-b45e-ee6401872849",
         "6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac",
@@ -1316,7 +1227,6 @@
         "78ddceac-f03b-4585-8ee6-11f7f921dcd2",
         "7a9c0014-6e06-4cf5-bfa6-a43a598148db",
         "7ef4c72a-2646-41c0-b412-5314e4f1fd67",
-        "82a72a8d-5ee6-44a5-9ea4-3aeefe8f9c6a",
         "8337aa3c-7af6-483b-8a29-450e7138799d",
         "89367a68-467b-4e65-98c3-2856b58d1a54",
         "8affa587-5add-4e7c-b1b8-9cd2a78f0052",
@@ -1328,9 +1238,7 @@
         "a9eda16e-9135-4f7c-8c17-d7953c3be04e",
         "af3c29dc-87e1-45a5-94fa-91fc5c06f61b",
         "b546aa73-c542-4620-809d-3b8a36c401a0",
-        "cdd7bb80-816a-41b8-b463-ffe0e19e0796",
         "d992911e-ca26-4939-baae-e4807b5e8256",
-        "e78fa87d-af36-4a09-bccf-929ee8de82c3",
         "e9473f82-022f-48df-9046-225b2e0f731e",
         "ef429346-835e-4af8-b41d-3e25545d7b3d",
         "f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7"
@@ -1351,11 +1259,9 @@
         "28fda92e-09de-48b4-a1de-34ed5311c98a",
         "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13",
         "3c98ec2b-97a3-4b6e-abe7-099da2fdcd29",
-        "41ec9bda-820e-4666-800e-dba9b9f36a4b",
         "42a5b199-06d6-40b2-8ee0-dcccd2a9abf2",
         "51e7d110-efec-4d50-b4f2-8b0c44e68c10",
         "52eedaba-ac63-40a4-a53b-5645b5a591e3",
-        "55857344-cc9e-4442-b9d7-67733c53c127",
         "604f13be-dc28-4c17-8a0b-7e6a3f9f2490",
         "694f096f-e4bd-43e0-84dc-e557170e086c",
         "6a8016ac-c89a-4d18-b45e-ee6401872849",
@@ -1390,10 +1296,8 @@
         "32bd0a5d-862e-4068-9615-206b460fb9b0",
         "3a81b4dd-440f-43a9-a191-8c3c7d0af3aa",
         "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13",
-        "41ec9bda-820e-4666-800e-dba9b9f36a4b",
         "428eeeb0-772c-43c1-81f0-742921b05f08",
         "460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39",
-        "55857344-cc9e-4442-b9d7-67733c53c127",
         "59b50315-27d2-485e-afc5-d61d7cd4cbaf",
         "81bc3b07-30fc-454f-9018-5777707a4136",
         "8337aa3c-7af6-483b-8a29-450e7138799d",
@@ -1402,10 +1306,8 @@
         "8dc425e2-6743-4638-abc9-95450361948c",
         "9b8dee35-e9c0-43ef-9cff-0a3bcf4a02eb",
         "9c0db91c-3fd9-422c-ba0c-461e5758aefc",
-        "9d7a768a-2ebc-41ce-a426-35103ccf60d4",
         "bbb4e6fc-a4c3-4734-adeb-161b1afeeb05",
-        "be2f251f-c173-4e27-821f-af93009e5bab",
-        "e053648f-defa-4625-b090-f63609603f40"
+        "be2f251f-c173-4e27-821f-af93009e5bab"
       ]
     },
     {
@@ -1428,7 +1330,6 @@
         "5167cf01-55b4-4c4b-a52b-0077fbc66d46",
         "51e7d110-efec-4d50-b4f2-8b0c44e68c10",
         "52eedaba-ac63-40a4-a53b-5645b5a591e3",
-        "55857344-cc9e-4442-b9d7-67733c53c127",
         "56ff89e0-d87e-4957-835d-933caa5f864a",
         "64ffbd4e-32e0-431d-ab1e-cb862562704f",
         "68e2add5-5683-498d-9967-cc7cda852411",
@@ -1479,20 +1380,17 @@
         "3a81b4dd-440f-43a9-a191-8c3c7d0af3aa",
         "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13",
         "3c98ec2b-97a3-4b6e-abe7-099da2fdcd29",
-        "41ec9bda-820e-4666-800e-dba9b9f36a4b",
         "428eeeb0-772c-43c1-81f0-742921b05f08",
         "42a5b199-06d6-40b2-8ee0-dcccd2a9abf2",
         "44ecd98f-ad96-46b3-b5a2-1daa81894630",
         "460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39",
         "496f1f91-fabb-42f2-8e75-74da1c14660d",
-        "4b716a83-1ce9-4c10-95f2-f71a367a95a0",
         "4d926ba9-273c-48f8-8391-5b9352f65ec0",
         "50512610-75a0-4946-88ea-260ecf19cdd7",
         "5167cf01-55b4-4c4b-a52b-0077fbc66d46",
         "51e7d110-efec-4d50-b4f2-8b0c44e68c10",
         "52eedaba-ac63-40a4-a53b-5645b5a591e3",
         "55276de7-1afd-4c2c-a0b6-63340a7deb07",
-        "55857344-cc9e-4442-b9d7-67733c53c127",
         "56ff89e0-d87e-4957-835d-933caa5f864a",
         "59b50315-27d2-485e-afc5-d61d7cd4cbaf",
         "604f13be-dc28-4c17-8a0b-7e6a3f9f2490",
@@ -1508,7 +1406,6 @@
         "7ef4c72a-2646-41c0-b412-5314e4f1fd67",
         "802e980e-6a2a-4165-b41d-3a743dc78ec4",
         "81bc3b07-30fc-454f-9018-5777707a4136",
-        "82a72a8d-5ee6-44a5-9ea4-3aeefe8f9c6a",
         "8337aa3c-7af6-483b-8a29-450e7138799d",
         "84b6f96e-a1ea-4f52-ac38-74f441299471",
         "89367a68-467b-4e65-98c3-2856b58d1a54",
@@ -1527,11 +1424,9 @@
         "b546aa73-c542-4620-809d-3b8a36c401a0",
         "bbb4e6fc-a4c3-4734-adeb-161b1afeeb05",
         "be2f251f-c173-4e27-821f-af93009e5bab",
-        "cdd7bb80-816a-41b8-b463-ffe0e19e0796",
         "d992911e-ca26-4939-baae-e4807b5e8256",
         "da3c36f2-619f-44b0-92e0-f6ba9cc9bc86",
         "e053648f-defa-4625-b090-f63609603f40",
-        "e78fa87d-af36-4a09-bccf-929ee8de82c3",
         "e9473f82-022f-48df-9046-225b2e0f731e",
         "ec348b98-1130-411f-a9fe-762b4da6656d",
         "ef429346-835e-4af8-b41d-3e25545d7b3d",
@@ -1541,13 +1436,12 @@
       ]
     },
     {
-      "id": "3cfef967-56ec-343b-b38a-4e196caa12c1",
-      "path": "data/model/imbag/package-view.svg",
-      "title": "View IMBAG",
+      "id": "eaf91135-75ba-4878-bca7-b717b4fedac7",
+      "path": "data/model/imbag/imbag.svg",
+      "title": "IMBAG",
       "elements": [
         "0cd84e03-236d-475a-bdfd-d7cde2f88723",
         "1a197c43-ed26-4e87-9c30-ca77e26e4346",
-        "2102c5fa-bbbc-4708-913b-3a802d9e644c",
         "2c7dbbac-24ed-460d-84e0-13b5d93f5f3a",
         "43baa6f4-b51b-4b44-917d-37c83f8f95bd",
         "4f756ec8-aa5e-4e69-ace3-73dbf4136ccc",
