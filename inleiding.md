@@ -25,11 +25,11 @@ De huidige kern van het informatiemodel is gericht op de benodigde informatie vo
 Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
 
 - Modellering volgens MIM en UML.
-   
+
 Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language). 
 
 
-- Richtlijnen volgen van NEN3610 
+- Richtlijnen volgen van NEN3610.
 
 Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt als referentiekader voor het modelleren van geo-informatie. Waar relevant worden de generieke concepten en modelleerprincipes uit NEN 3610 toegepast, zodat het informatiemodel aansluit op andere Nederlandse geo-informatiemodellen. 
 
