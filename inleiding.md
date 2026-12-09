@@ -24,9 +24,10 @@ De huidige kern van het informatiemodel is gericht op de benodigde informatie vo
 
 Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
 
-- Modellering volgens MIM en UML.  
-
+- Modellering volgens MIM en UML.
+   
 Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language). 
+
 
 - Richtlijnen volgen van NEN3610 
 
@@ -36,17 +37,21 @@ Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt 
 
 We maken gebruik van een generiek raamwerk voor het vastleggen van waarnemingen en metingen. Daarmee verhogen we de interoperabiliteit van de standaard. 
 
+
 - Begrippenkader volgens NL-SBB.  
 
 De begrippen en definities vormen de semantische basis van het informatiemodel. Deze beschrijven we volgens NL-SBB (Nederlandse Standaard voor het Beschrijven van Begrippen). Hiermee leggen we begrippen, definities en hun onderlinge relaties zoveel mogelijk onafhankelijk van de gegevensmodellering vast. 
+
 
 - Onderscheid tussen conceptueel en logisch model.  
 
 Het conceptuele informatiemodel beschrijft de voor het domein relevante concepten, kenmerken en relaties, zoveel mogelijk onafhankelijk van toepassing en techniek. In het logische informatiemodel werken we deze structuur verder uit tot een model dat als basis dient voor gegevensuitwisseling en technische implementaties. 
 
+
 - Hergebruik boven opnieuw modelleren.  
 
 Gegevens en concepten die al eenduidig zijn beschreven in bestaande registraties en standaarden worden waar mogelijk hergebruikt of via een verwijzing gekoppeld. 
+
 
 - Techniekonafhankelijk modelleren. 
 
