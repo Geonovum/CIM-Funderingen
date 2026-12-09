@@ -99,7 +99,7 @@ Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere k
  
 
  
-
+![Informatiemodel in de keten](media/informatiemodel_keten.png)
 *Figuur 2 – Informatiemodel in de keten* 
 
  
