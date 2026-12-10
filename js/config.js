@@ -68,8 +68,18 @@ let respecConfig = {
   //-- vul in: per auteur: name:, company:, companyURL: 
   authors:
     [
-      {
+  {
         name: "Jacob Vos",
+        company: "Geonovum",
+        companyURL: "https://www.geonovum.nl",
+      },
+  {
+        name: "Mats Braster",
+        company: "Geonovum",
+        companyURL: "https://www.geonovum.nl",
+      },
+   {
+        name: "Pano Maria",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       }
