@@ -1,7 +1,6 @@
-[h2 is vereist vanwege ReSpec]: #
-<h2>Opbouw van de gegevensdefinitie</h2>
-
 # De gegevensdefinitie
+
+## Gegevensdefinitie
 
 De gegevensdefinitie is de basis van de catalogus en geeft een beschrijving van alle gegevens van het registratieobject. Eerst wordt het domeinmodel grafisch weergegeven en vervolgens de definities van de entiteiten waaruit het domein is opgebouwd met de eigenschappen van die entiteiten, de attributen. De volgende aspecten van de gegevens worden vastgelegd.
 
@@ -37,7 +36,7 @@ De gegevensdefinitie is de basis van de catalogus en geeft een beschrijving van 
 
 
 
-# Het domeinmodel
+## Het domeinmodel
 
 Het domeinmodel geeft een overzicht van de gegevens van het registratieobject en laat de onderlinge samenhang zien. Modellering van informatie kent verschillende invalshoeken. In de catalogus is het inhoudelijke perspectief gekozen omdat dat de meeste waarde heeft voor de mensen die de informatie moeten begrijpen. Uit het domeinmodel wordt een technisch model afgeleid waarin meeweegt dat informatiesystemen efficiÃ«nt met elkaar moeten kunnen spreken. Voor het domeinmodel wordt de UML-notatie gebruikt. Met kennis van de gebruikte symbolen is het gemakkelijk te lezen.
 
@@ -56,7 +55,7 @@ Het domeinmodel laat daarnaast ook zien hoe entiteiten aan elkaar gerelateerd zi
 
 Bovenstaand voorbeeld is te lezen als: de entiteit Bepaling bevat Ã©Ã©n of meer metingen. Een meting bestaat uit een meetwaarde en meetconfiguratie-gegevens. De meetconfiguratie bestaat uit twee parameters.
 
-# Verplichte gegevens, verplichte waarden
+## Verplichte gegevens, verplichte waarden
 
 Kardinaliteit (of multipliciteit) geeft aan hoeveel voorkomens (instanties) van een objecttype, attribuut of gegevensgroep mogelijk of vereist zijn. Veelvoorkomende kardinaliteiten zijn:
 
