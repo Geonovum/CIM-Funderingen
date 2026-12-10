@@ -82,7 +82,12 @@ let respecConfig = {
         name: "Pano Maria",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
-      }
+      },
+	{
+        name: "Pano Maria",
+        company: "Geonovum",
+        companyURL: "https://www.geonovum.nl",
+	},
     ],
 
   // TODO: Vul de github URL in.
