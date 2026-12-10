@@ -58,7 +58,7 @@ let respecConfig = {
   editors:
     [
       {
-        name: "voornaam achternaam",
+        name: "Jan Wiersma",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       }
@@ -69,7 +69,7 @@ let respecConfig = {
   authors:
     [
       {
-        name: "voornaam achternaam",
+        name: "Jacob Vos",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       }
