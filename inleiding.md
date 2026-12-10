@@ -77,6 +77,7 @@ Dit alles leg je vast in een informatiemodel. Zo kunnen mensen én machines de i
 
  
 ![Figuur 1 - Wat beschrijft een informatiemodel](media/waarom_informatiemodel_2.png)
+
 *Figuur 1 – Wat beschrijft een informatiemodel (Geonovum, 2024)* 
 
  
@@ -102,7 +103,8 @@ Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere k
  
 
  
-![Informatiemodel in de keten](media/informatiemodel_keten.png)
+![Informatiemodel in de keten](media/informatiemodel_keten_2.png)
+
 *Figuur 2 – Informatiemodel in de keten* 
 
  
