@@ -58,7 +58,7 @@ Bij het modelleren van een domein werk je op verschillende niveaus. Van "wat bet
 
 1. **Technisch model** — Beschrijft de structuur van de technologie waarmee informatie wordt opgeslagen of uitgewisseld. Sterk afhankelijk van de gebruikte opslagtechnologie. 
 
-Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het begrippenkader Fundering is niveau 1. Dit document is de conceptueel informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening. 
+Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het begrippenkader Funderingen is niveau 1. Dit document is de conceptueel informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening. 
 
 ## Het informatiemodel in de keten 
 
@@ -75,7 +75,7 @@ Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere k
 
 **Wat moet het informatiemodel funderingen bevatten?** 
 
-Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het informatiemodel funderingen moet bevatten. Geonovum heeft een gedetailleerde inventarisatie gedaan van de informatiebehoefte van de betrokken belanghebbenden. Het Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0 (Geonovum 2026) bevat de resultaten en is de basis voor het informatiemodel Funderingen. 
+Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het informatiemodel Funderingen moet bevatten. Geonovum heeft een gedetailleerde inventarisatie gedaan van de informatiebehoefte van de betrokken belanghebbenden. Het Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0 (Geonovum 2026) bevat de resultaten en is de basis voor het informatiemodel Funderingen. 
 
 Het informatiemodel gaat 3 soorten informatie bevatten: 
 
@@ -85,9 +85,9 @@ Het informatiemodel gaat 3 soorten informatie bevatten: 
 
 - **Onderbouwende informatie** - Informatie waarmee de herkomst en totstandkoming van feitelijke gegevens en risico-inschattingen kan worden begrepen. Zoals de gebruikte bron, onderzoeksmethode, analyse, model en interpretatie. Deze informatie maakt resultaten herleidbaar en interpreteerbaar en maakt inzichtelijk waarop een risico-inschatting is gebaseerd.
 
-## Uitgangspunten 
+## Uitgangspunten en ontwerpprincipes
 
-Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
+Bij de ontwikkeling van het informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
 
 - Modellering volgens MIM en UML.
 
