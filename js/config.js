@@ -84,7 +84,7 @@ let respecConfig = {
         companyURL: "https://www.geonovum.nl",
       },
 	{
-        name: "Pano Maria",
+        name: "Jan Wiersma",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
 	},
