@@ -1,5 +1,7 @@
 # Inleiding op informatiemodel
 
+Dit hoofdstuk beschrijft de belangrijkste concepten en uitgangspunten van het Informatiemodel Funderingen en de onderlinge samenhang daartussen. Onderdelen zijn de typering van panden, het onderscheid tussen een fundering en een funderingsconstructie en het groeperen van panden in funderingseenheden. Aan de hand van voorbeelden wordt verduidelijkt hoe deze concepten worden toegepast bij het vastleggen en uitwisselen van funderingsinformatie.
+
 ## Typeren van panden
 
 ### Gebouwtypologie
