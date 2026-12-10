@@ -76,7 +76,7 @@ Een goede beschrijving geeft antwoord op deze vragen: 
 Dit alles leg je vast in een informatiemodel. Zo kunnen mensen én machines de informatie begrijpen, beheren en uitwisselen. 
 
  
-![Figuur 1 - Wat beschrijft een informatiemodel](media/waarom_informatiemodel.png)
+![Figuur 1 - Wat beschrijft een informatiemodel](media/waarom_informatiemodel_2.png)
 *Figuur 1 – Wat beschrijft een informatiemodel (Geonovum, 2024)* 
 
  
