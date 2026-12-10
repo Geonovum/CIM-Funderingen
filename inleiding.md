@@ -16,46 +16,10 @@ Het informatiemodel ondersteunt het combineren van gegevens uit verschillende br
 
 ## Scope 
 
-De scope van het informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader zijn de begrippen, definities en de relaties beschreven en vastgelegd. 
+De scope van het informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader [TO DO: Link maken] zijn de begrippen, definities en de relaties beschreven en vastgelegd. 
 
 De huidige kern van het informatiemodel is gericht op de benodigde informatie voor de risicomodellering. Het model wordt hierna uitgebreid met andere thema’s en domeinen, zoals informatie die voortkomt uit de risicomodellering, onderzoek, monitoring en herstelrapportages.
 
-## Uitgangspunten 
-
-Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
-
-- Modellering volgens MIM en UML.
-
-Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language). 
-
-
-- Richtlijnen volgen van NEN3610.
-
-Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt als referentiekader voor het modelleren van geo-informatie. Waar relevant worden de generieke concepten en modelleerprincipes uit NEN 3610 toegepast, zodat het informatiemodel aansluit op andere Nederlandse geo-informatiemodellen. 
-
-- Gebruik maken van Observations, Measurements and Samples (OMS) 
-
-We maken gebruik van een generiek raamwerk voor het vastleggen van waarnemingen en metingen. Daarmee verhogen we de interoperabiliteit van de standaard. 
-
-
-- Begrippenkader volgens NL-SBB.  
-
-De begrippen en definities vormen de semantische basis van het informatiemodel. Deze beschrijven we volgens NL-SBB (Nederlandse Standaard voor het Beschrijven van Begrippen). Hiermee leggen we begrippen, definities en hun onderlinge relaties zoveel mogelijk onafhankelijk van de gegevensmodellering vast. 
-
-
-- Onderscheid tussen conceptueel en logisch model.  
-
-Het conceptuele informatiemodel beschrijft de voor het domein relevante concepten, kenmerken en relaties, zoveel mogelijk onafhankelijk van toepassing en techniek. In het logische informatiemodel werken we deze structuur verder uit tot een model dat als basis dient voor gegevensuitwisseling en technische implementaties. 
-
-
-- Hergebruik boven opnieuw modelleren.  
-
-Gegevens en concepten die al eenduidig zijn beschreven in bestaande registraties en standaarden worden waar mogelijk hergebruikt of via een verwijzing gekoppeld. 
-
-
-- Techniekonafhankelijk modelleren. 
-
-Het informatiemodel beschrijft de betekenis en samenhang van gegevens en schrijft geen specifieke database-, API- of uitwisselingstechnologie voor. 
 
 ## Waarom een informatiemodel 
 
@@ -94,7 +58,7 @@ Bij het modelleren van een domein werk je op verschillende niveaus. Van "wat bet
 
 1. **Technisch model** — Beschrijft de structuur van de technologie waarmee informatie wordt opgeslagen of uitgewisseld. Sterk afhankelijk van de gebruikte opslagtechnologie. 
 
-Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening. 
+Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het begrippenkader Fundering is niveau 1. Dit document is de conceptueel informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening. 
 
 ## Het informatiemodel in de keten 
 
@@ -111,15 +75,47 @@ Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere k
 
 **Wat moet het informatiemodel funderingen bevatten?** 
 
-Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het informatiemodel funderingsgegevens moet bevatten. De inhoud sluit aan op de behoeften van de betrokken belanghebbenden (zie bijlage 1 Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0). 
+Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het informatiemodel funderingen moet bevatten. Geonovum heeft een gedetailleerde inventarisatie gedaan van de informatiebehoefte van de betrokken belanghebbenden. Het Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0 (Geonovum 2026) bevat de resultaten en is de basis voor het informatiemodel Funderingen. 
 
-Het model gaat 3 soorten informatie bevatten: 
+Het informatiemodel gaat 3 soorten informatie bevatten: 
 
 - **Feitelijke informatie** - Afkomstig uit bestaande registraties (BRO, BAG), bouwarchieven en van partijen die monitoring, funderingsonderzoek of -herstel hebben laten uitvoeren. 
 
 - **Risico-inschattingen** - Schattingen van het risico op funderingsproblemen. Meer feitelijke informatie betekent betrouwbaardere inschattingen. 
 
-- **Onderbouwende informatie** - Informatie waarmee de herkomst en totstandkoming van feitelijke gegevens en risico-inschattingen kan worden begrepen. Zoals de gebruikte bron, onderzoeksmethode, analyse, model en interpretatie. Deze informatie maakt resultaten herleidbaar en interpreteerbaar en maakt inzichtelijk waarop een risico-inschatting is gebaseerd. 
+- **Onderbouwende informatie** - Informatie waarmee de herkomst en totstandkoming van feitelijke gegevens en risico-inschattingen kan worden begrepen. Zoals de gebruikte bron, onderzoeksmethode, analyse, model en interpretatie. Deze informatie maakt resultaten herleidbaar en interpreteerbaar en maakt inzichtelijk waarop een risico-inschatting is gebaseerd.
+
+## Uitgangspunten 
+
+Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes: 
+
+- Modellering volgens MIM en UML.
+
+Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language). 
+
+- Richtlijnen volgen van NEN3610.
+
+Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt als referentiekader voor het modelleren van geo-informatie. Waar relevant worden de generieke concepten en modelleerprincipes uit NEN 3610 toegepast, zodat het informatiemodel aansluit op andere Nederlandse geo-informatiemodellen. 
+
+- Gebruik maken van Observations, Measurements and Samples (OMS) 
+
+We maken gebruik van een generiek raamwerk voor het vastleggen van waarnemingen en metingen. Daarmee verhogen we de interoperabiliteit van de standaard. 
+
+- Begrippenkader volgens NL-SBB.  
+
+De begrippen en definities vormen de semantische basis van het informatiemodel. Deze beschrijven we volgens NL-SBB (Nederlandse Standaard voor het Beschrijven van Begrippen). Hiermee leggen we begrippen, definities en hun onderlinge relaties zoveel mogelijk onafhankelijk van de gegevensmodellering vast. 
+
+- Onderscheid tussen conceptueel en logisch model.  
+
+Het conceptuele informatiemodel beschrijft de voor het domein relevante concepten, kenmerken en relaties, zoveel mogelijk onafhankelijk van toepassing en techniek. In het logische informatiemodel werken we deze structuur verder uit tot een model dat als basis dient voor gegevensuitwisseling en technische implementaties. 
+
+- Hergebruik boven opnieuw modelleren.  
+
+Gegevens en concepten die al eenduidig zijn beschreven in bestaande registraties en standaarden worden waar mogelijk hergebruikt of via een verwijzing gekoppeld. 
+
+- Techniekonafhankelijk modelleren. 
+
+Het informatiemodel beschrijft de betekenis en samenhang van gegevens en schrijft geen specifieke database-, API- of uitwisselingstechnologie voor. 
 
 ## Relatie met informatiemodel BAG 
 
