@@ -2,7 +2,7 @@
 
 ## Gegevensdefinitie
 
-De gegevensdefinitie is de basis van de catalogus en geeft een beschrijving van alle gegevens van het registratieobject. Eerst wordt het domeinmodel grafisch weergegeven en vervolgens de definities van de entiteiten waaruit het domein is opgebouwd met de eigenschappen van die entiteiten, de attributen. De volgende aspecten van de gegevens worden vastgelegd.
+De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens van het registratieobject. Eerst wordt het domeinmodel grafisch weergegeven. Daarna volgen de definities van de entiteiten waaruit het domein is opgebouwd, inclusief hun eigenschappen: de attributen. De volgende aspecten van de gegevens worden vastgelegd:
 
 * **Type gegeven** Of het gegeven een entiteit, een attribuut of een gegevensgroep is, met in de laatste twee gevallen van welke entiteit het een attribuut is.
 
@@ -38,15 +38,20 @@ De gegevensdefinitie is de basis van de catalogus en geeft een beschrijving van 
 
 ## Het domeinmodel
 
-Het domeinmodel geeft een overzicht van de gegevens van het registratieobject en laat de onderlinge samenhang zien. Modellering van informatie kent verschillende invalshoeken. In de catalogus is het inhoudelijke perspectief gekozen omdat dat de meeste waarde heeft voor de mensen die de informatie moeten begrijpen. Uit het domeinmodel wordt een technisch model afgeleid waarin meeweegt dat informatiesystemen efficiÃ«nt met elkaar moeten kunnen spreken. Voor het domeinmodel wordt de UML-notatie gebruikt. Met kennis van de gebruikte symbolen is het gemakkelijk te lezen.
+Het domeinmodel geeft een overzicht van de gegevens van het registratieobject en laat zien hoe die gegevens samenhangen. Informatie kan vanuit verschillende invalshoeken worden gemodelleerd. In de catalogus is gekozen voor het inhoudelijke perspectief, omdat dit de meeste waarde biedt aan mensen die de informatie moeten begrijpen. Vanuit het domeinmodel wordt een technisch model afgeleid. Daarbij wordt er rekening mee gehouden dat informatiesystemen gegevens efficiënt met elkaar moeten kunnen uitwisselen.
+
+Het domeinmodel is opgesteld in UML-notatie en bevat een aantal vaste elementen. Kennis van deze elementen maakt het domeinmodel en de catalogus beter leesbaar. De elementen zijn: entiteiten, attributen, gegevensgroepen en relaties.
 
 Het domeinmodel kent een aantal vaste elementen. Een begrip van deze elementen vergroot de leesbaarheid van het domeinmodel en de catalogus. De elementen zijn: entiteiten, attributen, gegevensgroepen en relaties. Een entiteit is een onderscheidend geheel van eigenschappen die gezamenlijk betekenis hebben. Een entiteit heeft altijd een naam en een definitie. In het domeinmodel zijn de entiteiten te herkennen aan het begrip Objecttype.
 
-In de entiteiten staan de namen opgesomd van de attributen, de eigenschappen van de entiteiten, met daarachter de naam van de bijbehorende waardeverzameling (domein) en de kardinaliteit. Bij attributen is de kardinaliteit alleen opgenomen wanneer die ongelijk is aan 1. Overigens moet de kardinaliteit altijd in samenhang met de regels die in de definitie van het gegeven zijn opgenomen worden begrepen. De kardinaliteit en de regels bepalen samen of een gegeven al dan niet aanwezig is. In het domeinmodel zijn de attributen te herkennen aan het begrip 'Attribuutsoort'.
+Een entiteit is een onderscheidend geheel van eigenschappen die samen betekenis hebben. Een entiteit heeft altijd een naam en een definitie. In het domeinmodel herken je entiteiten aan de aanduiding ‘Objecttype’.
 
-Soms is een aantal attributen gegroepeerd in een groep, aangeduid als gegevensgroep. Het blijven attributen van de entiteit, maar de inhoudelijke definiÃ«ring van de gegevensgroep staat elders. Gegevensgroepen kunnen bij meerdere entiteiten terugkomen.
+Bij de attributen staan de namen van de eigenschappen van een entiteit vermeld. Achter elk attribuut staan de naam van de bijbehorende waardeverzameling (het domein) en de kardinaliteit. De kardinaliteit wordt alleen vermeld als die afwijkt van 1. In het domeinmodel worden attributen aangeduid met het begrip ‘Attribuutsoort’.
 
-Het domeinmodel laat daarnaast ook zien hoe entiteiten aan elkaar gerelateerd zijn. Een beschrijving van deze relatie is opgenomen bij de bron-entiteit van de relatie. Een relatie heeft altijd een richting en in de meeste gevallen loopt deze van bron naar doel. In het plaatje van een domeinmodel heeft de relatie een naam en een kardinaliteit. Om de leesbaarheid te vergroten staat de kardinaliteit bij de doelentiteit.
+Soms zijn meerdere attributen gegroepeerd in een gegevensgroep. De attributen blijven onderdeel van de entiteit, maar de inhoudelijke definitie van de gegevensgroep staat elders. Een gegevensgroep kan bij meerdere entiteiten voorkomen.
+
+Het domeinmodel laat ook zien hoe entiteiten met elkaar verbonden zijn. De relatie wordt beschreven bij de bron-entiteit. Elke relatie heeft een richting en loopt meestal van de bron naar het doel. In de afbeelding heeft de relatie een naam en een kardinaliteit. Voor de leesbaarheid staat de kardinaliteit bij de doelentiteit.
+
 
 <figure>
     <img src="https://docs.geostandaarden.nl/bro/gen/media/domeinmodel-intro-class-model.png" alt="Voorbeeld class model">
