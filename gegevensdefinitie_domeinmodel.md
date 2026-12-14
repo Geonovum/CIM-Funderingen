@@ -32,7 +32,7 @@ De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens
 
 * **Bron** het objecttype van waaruit de relatie wordt gelegd.
  
-* **Doel** et objecttype waarnaar de relatie verwijst.
+* **Doel** het objecttype waarnaar de relatie verwijst.
 
 
 
@@ -48,7 +48,7 @@ Een entiteit is een onderscheidend geheel van eigenschappen die samen betekenis 
 
 Bij de attributen staan de namen van de eigenschappen van een entiteit vermeld. Achter elk attribuut staan de naam van de bijbehorende waardeverzameling (het domein) en de kardinaliteit. De kardinaliteit wordt alleen vermeld als die afwijkt van 1. In het domeinmodel worden attributen aangeduid met het begrip ‘Attribuutsoort’.
 
-Soms zijn meerdere attributen gegroepeerd in een gegevensgroep. De attributen blijven onderdeel van de entiteit, maar de inhoudelijke definitie van de gegevensgroep staat elders. Een gegevensgroep kan bij meerdere entiteiten voorkomen.
+Soms zijn meerdere attributen gegroepeerd in een gegevensgroep. De attributen blijven onderdeel van de entiteit, maar de inhoudelijke definitie van de gegevensgroep staat bij de beschrijving van de gegevensgroep. Een gegevensgroep kan bij meerdere entiteiten voorkomen.
 
 Het domeinmodel laat ook zien hoe entiteiten met elkaar verbonden zijn. De relatie wordt beschreven bij de bron-entiteit. Elke relatie heeft een richting en loopt meestal van de bron naar het doel. In de afbeelding heeft de relatie een naam en een kardinaliteit. Voor de leesbaarheid staat de kardinaliteit bij de doelentiteit.
 
@@ -58,7 +58,7 @@ Het domeinmodel laat ook zien hoe entiteiten met elkaar verbonden zijn. De relat
         <figcaption>Voorbeeld class model.</figcaption>
 </figure>
 
-Bovenstaand voorbeeld is te lezen als: de entiteit Bepaling bevat Ã©Ã©n of meer metingen. Een meting bestaat uit een meetwaarde en meetconfiguratie-gegevens. De meetconfiguratie bestaat uit twee parameters.
+Bovenstaand voorbeeld is te lezen als: de entiteit Bepaling bevat één of meer metingen. Een meting bestaat uit een meetwaarde en meetconfiguratie-gegevens. De meetconfiguratie bestaat uit twee parameters.
 
 ## Verplichte gegevens, verplichte waarden
 
