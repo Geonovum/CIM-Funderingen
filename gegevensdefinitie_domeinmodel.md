@@ -1,4 +1,4 @@
-# Toelichting informatiemodel
+# Toelichting op informatiemodel
 
 ## Informatiemodel
 
