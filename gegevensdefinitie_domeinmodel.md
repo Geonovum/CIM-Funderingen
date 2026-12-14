@@ -18,7 +18,7 @@ Het informatiemodel laat ook zien hoe entiteiten met elkaar verbonden zijn. De r
 
 
 <figure>
-    <img src="https://docs.geostandaarden.nl/bro/gen/media/informatiemodel-intro-class-model.png" alt="Voorbeeld class model">
+    <img src="https://docs.geostandaarden.nl/bro/gen/media/domeinmodel-intro-class-model.png" alt="Voorbeeld class model">
         <figcaption>Voorbeeld class model.</figcaption>
 </figure>
 
