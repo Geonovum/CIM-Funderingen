@@ -201,12 +201,12 @@ Voor pandtypen geldt het volgende:
 - Een seriematig rijtjespand vormt altijd een funderingseenheid met daarin minimaal één ander seriematig rijtjespand.
 - Een niet-seriematig rijtjespand vormt altijd een funderingseenheid met andere niet-seriematige rijtjespanden.
 
-## Relatie met informatiemodel BAG 
+## Relatie met informatiemodel BAG
 
 In het informatiemodel Funderingen staat het objecttype ‘Pand’ centraal. Dit objecttype is overgenomen uit het informatiemodel van de Basisregistratie Adressen en Gebouwen (IMBAG). Het begrip ‘Pand’ heeft in dit informatiemodel dan ook dezelfde betekenis als in het IMBAG. Het informatiemodel Funderingen heeft betrekking op panden met minstens één verblijfsobject met het gebruiksdoel ‘woonfunctie’. Zowel de verblijfsobjecten als de gebruiksdoelen worden geregistreerd in de BAG.
 
-Niet alle BAG-gegevens zijn relevant voor de funderingsaanpak. Daarom is alleen een selectie van gegevensdefinities uit het IMBAG opgenomen. Deze staan beschreven in paragraaf \[TODO\].
+Niet alle BAG-gegevens zijn relevant voor de funderingsaanpak. Daarom is alleen een selectie van gegevensdefinities uit het IMBAG opgenomen. Deze staan beschreven in paragraaf [View IMBAG](#informatiemodel_informatiemodel_funderingen_view_imbag).
 
-Het objecttype ‘Pand’ in dit informatiemodel is uitgebreid met kenmerken en relaties naar andere objecttypen die specifiek zijn voor het domein funderingen. Deze staan beschreven in paragraaf \[TODO\].
+Het objecttype ‘Pand’ in dit informatiemodel is uitgebreid met kenmerken en relaties naar andere objecttypen die specifiek zijn voor het domein funderingen. Deze staan beschreven in paragraaf [Pand](#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand).
 
 Voor de gegevens die geregistreerd staan in de BAG, blijft de BAG de bronregistratie.
