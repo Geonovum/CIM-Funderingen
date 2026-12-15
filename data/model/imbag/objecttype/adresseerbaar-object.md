@@ -73,6 +73,22 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..*</td>
@@ -124,6 +140,22 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -314,6 +346,28 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..1</td>
@@ -357,6 +411,28 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_gebruiksdoel" data-md-ref="e19e70f1-a800-4d32-ac21-062c0d5c8b2a">Gebruiksdoel</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..*</td>
@@ -389,6 +465,28 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject" data-md-ref="f9f1e64f-3e3b-4c86-9302-85bba51231d5">StatusVerblijfsobject</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -425,6 +523,22 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">

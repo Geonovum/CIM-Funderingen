@@ -83,6 +83,28 @@ aangewezen woonplaats.</td>
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1..1</td>
@@ -116,6 +138,28 @@ aangewezen woonplaats.</td>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>

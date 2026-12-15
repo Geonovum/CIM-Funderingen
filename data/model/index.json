@@ -1,6 +1,6 @@
 {
   "convention": "1",
-  "generatedFrom": "c7027c61-7103-4591-a2b5-3bcd7d344b06",
+  "generatedFrom": "5653a333-01c4-4735-b803-6679b2a832ae",
   "elements": [
     {
       "id": "5aa4923a-6258-4e7b-8bba-ae7192501e3a",
@@ -254,21 +254,6 @@
       "title": "Ondiepe funderingsconstructie",
       "kind": "Objecttype",
       "refs": [],
-      "diagrams": [
-        "1855f934-4721-46c4-9e90-53eeeca6b81e",
-        "2c866688-99da-4065-9d20-95746d9901fb",
-        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
-      ]
-    },
-    {
-      "id": "8dc425e2-6743-4638-abc9-95450361948c",
-      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype",
-      "path": "data/model/fundering/objecttype/ondiepe-funderingsconstructie.md",
-      "title": "betontype",
-      "kind": "Attribuutsoort",
-      "refs": [
-        "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13"
-      ],
       "diagrams": [
         "1855f934-4721-46c4-9e90-53eeeca6b81e",
         "2c866688-99da-4065-9d20-95746d9901fb",
@@ -553,6 +538,20 @@
       ]
     },
     {
+      "id": "8dc425e2-6743-4638-abc9-95450361948c",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_betontype",
+      "path": "data/model/fundering/objecttype/plaatfunderingsconstructie.md",
+      "title": "betontype",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13"
+      ],
+      "diagrams": [
+        "2c866688-99da-4065-9d20-95746d9901fb",
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+      ]
+    },
+    {
       "id": "59b50315-27d2-485e-afc5-d61d7cd4cbaf",
       "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand",
       "path": "data/model/fundering/objecttype/plaatfunderingsconstructie.md",
@@ -585,6 +584,20 @@
       "title": "Strokenfunderingsconstructie",
       "kind": "Objecttype",
       "refs": [],
+      "diagrams": [
+        "2c866688-99da-4065-9d20-95746d9901fb",
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+      ]
+    },
+    {
+      "id": "655d9d74-b329-4fd4-a31b-31ba350453e1",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_betontype",
+      "path": "data/model/fundering/objecttype/strokenfunderingsconstructie.md",
+      "title": "betontype",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13"
+      ],
       "diagrams": [
         "2c866688-99da-4065-9d20-95746d9901fb",
         "d6c37e50-97dc-4e50-9450-ba879b5191f6"
@@ -649,6 +662,20 @@
       "title": "Poerenfunderingsconstructie",
       "kind": "Objecttype",
       "refs": [],
+      "diagrams": [
+        "2c866688-99da-4065-9d20-95746d9901fb",
+        "d6c37e50-97dc-4e50-9450-ba879b5191f6"
+      ]
+    },
+    {
+      "id": "2c7fef21-6355-46c1-b2ea-76d3a197d31c",
+      "anchor": "informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_attribuutsoort_betontype",
+      "path": "data/model/fundering/objecttype/poerenfunderingsconstructie.md",
+      "title": "betontype",
+      "kind": "Attribuutsoort",
+      "refs": [
+        "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13"
+      ],
       "diagrams": [
         "2c866688-99da-4065-9d20-95746d9901fb",
         "d6c37e50-97dc-4e50-9450-ba879b5191f6"
@@ -1945,7 +1972,6 @@
         "89367a68-467b-4e65-98c3-2856b58d1a54",
         "89cc7d0e-6236-441e-940f-3eaf05030f7d",
         "8affa587-5add-4e7c-b1b8-9cd2a78f0052",
-        "8dc425e2-6743-4638-abc9-95450361948c",
         "9b8dee35-e9c0-43ef-9cff-0a3bcf4a02eb",
         "9c0db91c-3fd9-422c-ba0c-461e5758aefc",
         "a2eb2076-2e19-483e-a47a-457e7eb14c8b",
@@ -1966,12 +1992,14 @@
         "1b3420e9-1a56-45e3-a779-233cf8a13bf3",
         "1b38b99d-d76c-4f4d-a994-33dc17c4996b",
         "22eddc3a-cb2d-424e-96d8-57a2847be58f",
+        "2c7fef21-6355-46c1-b2ea-76d3a197d31c",
         "32bd0a5d-862e-4068-9615-206b460fb9b0",
         "3a81b4dd-440f-43a9-a191-8c3c7d0af3aa",
         "3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13",
         "428eeeb0-772c-43c1-81f0-742921b05f08",
         "460b2c6b-7aba-4ab2-bf6e-ea8ebd4f7a39",
         "59b50315-27d2-485e-afc5-d61d7cd4cbaf",
+        "655d9d74-b329-4fd4-a31b-31ba350453e1",
         "81bc3b07-30fc-454f-9018-5777707a4136",
         "8337aa3c-7af6-483b-8a29-450e7138799d",
         "89367a68-467b-4e65-98c3-2856b58d1a54",
@@ -2048,6 +2076,7 @@
         "27cd30aa-7d4f-4b87-8fd6-126d0a428fa0",
         "28fda92e-09de-48b4-a1de-34ed5311c98a",
         "2a7fdbf7-8a96-4e50-9004-d725cb116695",
+        "2c7fef21-6355-46c1-b2ea-76d3a197d31c",
         "32bd0a5d-862e-4068-9615-206b460fb9b0",
         "35a22d39-7ff0-4067-8524-ec2d441402c0",
         "3a81b4dd-440f-43a9-a191-8c3c7d0af3aa",
@@ -2068,6 +2097,7 @@
         "59b50315-27d2-485e-afc5-d61d7cd4cbaf",
         "604f13be-dc28-4c17-8a0b-7e6a3f9f2490",
         "64ffbd4e-32e0-431d-ab1e-cb862562704f",
+        "655d9d74-b329-4fd4-a31b-31ba350453e1",
         "694f096f-e4bd-43e0-84dc-e557170e086c",
         "6a8016ac-c89a-4d18-b45e-ee6401872849",
         "6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac",

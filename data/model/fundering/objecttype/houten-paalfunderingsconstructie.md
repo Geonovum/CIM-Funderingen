@@ -209,6 +209,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -245,6 +267,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort" data-md-ref="b546aa73-c542-4620-809d-3b8a36c401a0">Houtsoort</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -284,6 +328,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Boolean</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -313,6 +379,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype" data-md-ref="3b4e59b7-8a6e-4cbc-8b6e-4176b5600a13">Betontype</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -341,6 +429,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -378,6 +488,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Ja</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -421,6 +553,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>0..1</td>
@@ -462,6 +616,28 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="type">
+<th>Type</th>
+<td>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
+</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>

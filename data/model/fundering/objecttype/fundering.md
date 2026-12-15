@@ -76,6 +76,22 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
+<td>Nee</td>
+</tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
 <td>1</td>
@@ -133,6 +149,22 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieMaterieleHistorie">
+<th>Indicatie materiële historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="indicatieFormeleHistorie">
+<th>Indicatie formele historie</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnGeldigheid">
+<th>Heeft tijdlijn geldigheid</th>
+<td>Nee</td>
+</tr>
+<tr data-md-field="heeftTijdlijnRegistratie">
+<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
