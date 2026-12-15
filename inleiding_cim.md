@@ -114,7 +114,10 @@ Als bijvoorbeeld een aantal houten palen van een houten paalfunderingsconstructi
 
 Funderingsconstructies kunnen constructief aan elkaar gerelateerd zijn, bijvoorbeeld via inbalking. In de onderstaande afbeelding is één voorbeeld van een relatie tussen funderingsconstructies weergegeven. De toelichting staat onder de afbeelding.
 
-![Visualisatie relatie tussen funderingsconstructies door inbalking](media/funderingsconstructie_2.png)
+<figure>
+	<img src="./media/funderingsconstructie_2.png" alt="Visualisatie relatie tussen funderingsconstructies op basis van inbalking"/>
+	<figcaption>Gerelateerde funderingsconstructies op basis van inbalking.</figcaption>
+</figure>
 
 De funderingsconstructie fc5 van pand p5 is (via inbalking) verbonden aan de funderingsconstructie fc1 van pand p1 en aan de funderingsconstructie fc2-4 van de panden p2 t/m p4.
 
