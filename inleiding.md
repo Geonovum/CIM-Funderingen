@@ -45,13 +45,13 @@ Dit alles leg je vast in een informatiemodel. Zo kunnen mensen én machines de i
 
 Bij het modelleren van een domein werk je op verschillende niveaus. Van "wat betekent dit begrip?" tot "hoe sla ik dit op in een database?". Het Metamodel Informatie Modellering onderscheidt 4 niveaus:
 
-1. **Model van begrippen** — Beschrijft de begrippen binnen een domein en hun onderlinge relaties.
+1. **Model van begrippen** - Beschrijft de begrippen binnen een domein en hun onderlinge relaties.
 
-1. **Conceptueel model** — Beschrijft de informatie die een rol speelt in de werkelijkheid. Onafhankelijk van systemen, en in gewone taal geformuleerd.
+1. **Conceptueel model** - Beschrijft de informatie die een rol speelt in de werkelijkheid. Onafhankelijk van systemen, en in gewone taal geformuleerd.
 
-1. **Logisch model** — Beschrijft hoe systemen en gebruikers de informatie gebruiken. Het slaat de brug tussen werkelijkheid en systemen — beschreven in een formele taal. Het logisch model wordt afgeleid van het conceptueel model.
+1. **Logisch model** - Beschrijft hoe systemen en gebruikers de informatie gebruiken. Het slaat de brug tussen werkelijkheid en systemen — beschreven in een formele taal. Het logisch model wordt afgeleid van het conceptueel model.
 
-1. **Technisch model** — Beschrijft de structuur van de technologie waarmee informatie wordt opgeslagen of uitgewisseld. Sterk afhankelijk van de gebruikte opslagtechnologie.
+1. **Technisch model** - Beschrijft de structuur van de technologie waarmee informatie wordt opgeslagen of uitgewisseld. Sterk afhankelijk van de gebruikte opslagtechnologie.
 
 Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het begrippenkader Funderingen is niveau 1. Dit document is het conceptueel informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening.
 
@@ -80,30 +80,16 @@ Het informatiemodel gaat 3 soorten informatie bevatten:
 
 Bij de ontwikkeling van het informatiemodel Funderingen hanteren we de volgende ontwerpprincipes:
 
-- Modellering volgens MIM en UML.
+- **Modellering volgens MIM en UML** - Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language).
 
-Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language).
+- **Richtlijnen volgen van NEN 3610** - Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt als referentiekader voor het modelleren van geo-informatie. Waar relevant worden de generieke concepten en modelleerprincipes uit NEN 3610 toegepast, zodat het informatiemodel aansluit op andere Nederlandse geo-informatiemodellen.
 
-- Richtlijnen volgen van NEN 3610.
+- **Gebruikmaken van Observations, Measurements and Samples (OMS)** - We maken gebruik van een generiek raamwerk voor het vastleggen van waarnemingen en metingen. Daarmee verhogen we de interoperabiliteit van de standaard.
 
-Bij de ontwikkeling van het Informatiemodel Funderingen wordt NEN 3610 gebruikt als referentiekader voor het modelleren van geo-informatie. Waar relevant worden de generieke concepten en modelleerprincipes uit NEN 3610 toegepast, zodat het informatiemodel aansluit op andere Nederlandse geo-informatiemodellen.
+- **Begrippenkader volgens NL-SBB** - De begrippen en definities vormen de semantische basis van het informatiemodel. Deze beschrijven we volgens NL-SBB (Nederlandse Standaard voor het Beschrijven van Begrippen). Hiermee leggen we begrippen, definities en hun onderlinge relaties zoveel mogelijk onafhankelijk van de gegevensmodellering vast.
 
-- Gebruikmaken van Observations, Measurements and Samples (OMS).
+- **Onderscheid tussen conceptueel en logisch model** - Het conceptueel informatiemodel beschrijft de voor het domein relevante concepten, kenmerken en relaties, zoveel mogelijk onafhankelijk van toepassing en techniek. In het logische informatiemodel werken we deze structuur verder uit tot een model dat als basis dient voor gegevensuitwisseling en technische implementaties.
 
-We maken gebruik van een generiek raamwerk voor het vastleggen van waarnemingen en metingen. Daarmee verhogen we de interoperabiliteit van de standaard.
+- **Hergebruik boven opnieuw modelleren** - Gegevens en concepten die al eenduidig zijn beschreven in bestaande registraties en standaarden (BAG, BRO) worden waar mogelijk hergebruikt of via een verwijzing gekoppeld.
 
-- Begrippenkader volgens NL-SBB.  
-
-De begrippen en definities vormen de semantische basis van het informatiemodel. Deze beschrijven we volgens NL-SBB (Nederlandse Standaard voor het Beschrijven van Begrippen). Hiermee leggen we begrippen, definities en hun onderlinge relaties zoveel mogelijk onafhankelijk van de gegevensmodellering vast.
-
-- Onderscheid tussen conceptueel en logisch model.  
-
-Het conceptueel informatiemodel beschrijft de voor het domein relevante concepten, kenmerken en relaties, zoveel mogelijk onafhankelijk van toepassing en techniek. In het logische informatiemodel werken we deze structuur verder uit tot een model dat als basis dient voor gegevensuitwisseling en technische implementaties.
-
-- Hergebruik boven opnieuw modelleren.  
-
-Gegevens en concepten die al eenduidig zijn beschreven in bestaande registraties en standaarden worden waar mogelijk hergebruikt of via een verwijzing gekoppeld.
-
-- Techniekonafhankelijk modelleren.
-
-Het informatiemodel beschrijft de betekenis en samenhang van gegevens en schrijft geen specifieke database-, API- of uitwisselingstechnologie voor.
+- **Techniekonafhankelijk modelleren** - Het informatiemodel beschrijft de betekenis en samenhang van gegevens en schrijft geen specifieke database-, API- of uitwisselingstechnologie voor.
