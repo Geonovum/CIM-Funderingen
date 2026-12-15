@@ -178,20 +178,8 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -234,20 +222,8 @@ van een adresseerbaar object toegekende nummering.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -292,20 +268,8 @@ teken.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -350,20 +314,8 @@ huisnummer en huisletter.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -407,20 +359,8 @@ huisnummer.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -470,20 +410,8 @@ De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -541,20 +469,8 @@ Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verb
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -628,20 +544,8 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">

@@ -147,20 +147,8 @@ Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constru
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -212,21 +200,9 @@ De classificatie van een pand als seriematig of niet-seriematig rijtjespand geef
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -422,20 +398,8 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -482,20 +446,8 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -541,20 +493,8 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -610,20 +550,8 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -679,20 +607,8 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -876,21 +792,9 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -940,21 +844,9 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1000,21 +892,9 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1251,21 +1131,9 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1310,21 +1178,9 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1374,20 +1230,8 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -1425,20 +1269,8 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -1476,20 +1308,8 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -1535,21 +1355,9 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1599,20 +1407,8 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -1663,20 +1459,8 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -1965,21 +1749,9 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2292,21 +2064,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2356,20 +2116,8 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -2537,21 +2285,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2601,20 +2337,8 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -2833,21 +2557,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -3043,20 +2755,8 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -3102,20 +2802,8 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -3236,20 +2924,8 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -3311,20 +2987,8 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">

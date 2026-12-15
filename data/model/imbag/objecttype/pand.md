@@ -106,20 +106,8 @@ betreffende pand zich bevindt.</td>
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -161,20 +149,8 @@ betreffende pand zich bevindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -220,20 +196,8 @@ betreffende pand zich bevindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -280,20 +244,8 @@ betreffende pand zich bevindt.</td>
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Ja</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">

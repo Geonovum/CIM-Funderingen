@@ -49,7 +49,7 @@ dat de bouw is voltooid of waarvan in een schriftelijke verklaring van een daart
 <td>
 Verblijfsobject in gebruik</td>
 <td>
-Een verblijfsobject dat feitelijk de status Verblijfsobject in gebruik (niet ingemeten) had en
+Een verblijfsobject dat feitelijk de status &quot;Verblijfsobject in gebruik (niet ingemeten)&quot; had en
 waarvan de definitieve geometrie is ingemeten.</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_verblijfsobject_enumeratiewaarde_verbouwing_verblijfsobject" data-md-element="813fde56-ce67-46e1-b51e-dc0b049dd5c7" data-md-kind="Enumeratiewaarde">

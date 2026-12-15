@@ -93,20 +93,8 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -152,20 +140,8 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 <th>Identificerend</th>
 <td>Ja</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="kardinaliteit">

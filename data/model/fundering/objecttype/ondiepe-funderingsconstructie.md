@@ -211,21 +211,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -275,20 +263,8 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -456,21 +432,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -520,20 +484,8 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="type">
@@ -752,21 +704,9 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
-<tr data-md-field="indicatieMaterieleHistorie">
-<th>Indicatie materiële historie</th>
-<td>Nee</td>
-</tr>
-<tr data-md-field="indicatieFormeleHistorie">
-<th>Indicatie formele historie</th>
-<td>Nee</td>
-</tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
 <td>Ja</td>
-</tr>
-<tr data-md-field="heeftTijdlijnRegistratie">
-<th>Heeft tijdlijn registratie</th>
-<td>Nee</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
