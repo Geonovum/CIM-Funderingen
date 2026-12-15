@@ -10,11 +10,11 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De getrapte of gemetselde fundering is een traditionele vorm van funderen op staal, vaak bestaande uit een verbrede voet van baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. In ons werk komen we deze nog vaak tegen bij renovaties of verbouwingen, bijvoorbeeld wanneer een boerderij wordt omgebouwd tot woonhuis. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>Ondiepe funderingsconstructie van metselwerk waarvan de voet trapsgewijs is verbreed.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>De verbrede voet bestaat vaak uit baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -61,7 +61,7 @@ Getrapte funderingsconstructie <a class="link" href="#informatiemodel_informatie
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>

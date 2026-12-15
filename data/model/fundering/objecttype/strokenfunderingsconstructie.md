@@ -10,7 +10,11 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
+<td>Ondiepe funderingsconstructie in de vorm van strookvormige elementen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een strokenfundering bestaat uit brede, ongewapende of gewapende betonstroken onder de dragende muren van een gebouw. Deze volgen de contouren van de buitenmuren en vaak ook enkele binnenmuren. Strokenfunderingen worden toegepast op voldoende draagkrachtige ondergronden, zoals stabiel zand of stevige kleigrond, waar weinig zetting wordt verwacht.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -99,7 +103,7 @@ Strokenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>

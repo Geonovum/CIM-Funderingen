@@ -12,10 +12,18 @@
 <th>Definitie</th>
 <td>Een Woonplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.4 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Woonplaats.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats">http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats</a></td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig vastgestelde woonplaatsen op het Nederlandse grondgebied. Nieuwe woonplaatsen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de woonplaats als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde woonplaatsen in de zin van artikel 2, tweede lid, onderdeel b, sub 3 van de wet. De gegevens over woonplaatsen blijven in de basisregistratie aanwezig, ook indien de woonplaats als zodanig wordt opgeheven. De basisregistratie bevat in principe geen gegevens over woonplaatsen die voor 1 juli 2009 zijn opgeheven.</td>
 </tr>
 <tbody>
 </tbody>
@@ -55,7 +63,7 @@ De unieke aanduiding van een woonplaats, zoals opgenomen in de landelijke woonpl
 De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 1..1</td>
@@ -135,6 +143,10 @@ aangewezen woonplaats.</td>
 <td>De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Het maximale aantal te gebruiken tekens voor een benaming is tachtig. Het verdient aanbeveling te streven naar korte benamingen.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -158,7 +170,7 @@ aangewezen woonplaats.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">

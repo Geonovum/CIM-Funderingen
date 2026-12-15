@@ -136,6 +136,10 @@ Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constru
 <th>Definitie</th>
 <td>Tekening waarop is vastgelegd hoe een bouwwerk of een onderdeel daarvan is of wordt uitgevoerd.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een bouwtekening van een pand kan informatie bevatten over het type, de afmetingen en de diepte van de funderingsconstructie.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
@@ -198,7 +202,8 @@ Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constru
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Voorbeelden zijn alleenstaand pand, twee-onder-een-kappand, seriematig rijtjespand, niet-seriematig rijtjespand en appartementspand.</td>
+<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Ieder pand wordt geclassificeerd in één pandtype. Voorbeelden zijn alleenstaand pand, seriematig rijtjespand, niet-seriematig rijtjespand.
+De classificatie van een pand als seriematig of niet-seriematig rijtjespand geeft een indicatie van de mogelijke onderlinge beïnvloeding van funderingen. Uit deze classificatie kan niet worden afgeleid of en in welke mate panden daadwerkelijk elkaars fundering beïnvloeden.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -323,7 +328,7 @@ Een funderingsconstructie is van één funderingstype. Een funderingstype is noo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-ref="191af0b0-d133-42b6-b9a8-2b87089098bd">aanlegniveau</a>
 </td>
 <td>
-De hoogte of het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
+Het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
@@ -408,7 +413,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De hoogte of het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
+<td>Het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1049,7 +1054,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+<td>Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -1103,7 +1108,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-ref="d992911e-ca26-4939-baae-e4807b5e8256">bovenkant funderingshout</a>
 </td>
 <td>
-Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
@@ -1233,7 +1238,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+<td>Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -1357,6 +1362,10 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Opzetstuk op een houten funderingspaal.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Door de oplanger ligt de kop van de houten paal dieper onder de grondwaterstand. Een oplanger is doorgaans van beton en wordt dan betonoplanger genoemd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1708,7 +1717,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een Amsterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1755,7 +1764,7 @@ Amsterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>
@@ -1775,8 +1784,7 @@ Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten 
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>
-Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1823,7 +1831,7 @@ Rotterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>
@@ -2013,7 +2021,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Stalen buispalen worden gebruikt om bij gebleken funderingsproblemen  een nieuwe fundering onder een bestaande woning aan te brengen.</td>
+<td>Diepe funderingsconstructie waarbij stalen buispalen zijn toegepast.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -2090,7 +2098,11 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+<td>Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Volgens NEN 9997-1 is sprake van een fundering op staal als de gronddekking ten hoogste vijfmaal de kleinste afmeting in het horizontale vlak op het aanlegniveau bedraagt. Voorbeelden zijn plaat-, strook- en poerfunderingen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2155,7 +2167,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een plaatfundering bestaat uit een doorlopende gewapende betonplaat onder het gehele gebouw, waardoor het gewicht gelijkmatig over de ondergrond wordt verdeeld. Dit type kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
+<td>Ondiepe funderingsconstructie in de vorm van een doorlopende plaat van gewapend beton die het gehele bouwwerk draagt.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -2248,7 +2260,7 @@ Plaatfunderingsconstructie <a class="link" href="#informatiemodel_informatiemode
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2400,7 +2412,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
+<td>Ondiepe funderingsconstructie in de vorm van strookvormige elementen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een strokenfundering bestaat uit brede, ongewapende of gewapende betonstroken onder de dragende muren van een gebouw. Deze volgen de contouren van de buitenmuren en vaak ook enkele binnenmuren. Strokenfunderingen worden toegepast op voldoende draagkrachtige ondergronden, zoals stabiel zand of stevige kleigrond, waar weinig zetting wordt verwacht.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2489,7 +2505,7 @@ Strokenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2641,7 +2657,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een slietenfundering is een historische funderingswijze waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond werden geslagen om de draagkracht te vergroten</td>
+<td>Ondiepe funderingsconstructie waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond zijn geslagen om de draagkracht te vergroten.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2688,7 +2704,7 @@ Funderingsconstructie op slieten <a class="link" href="#informatiemodel_informat
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2708,7 +2724,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Het gebruik van betonnen blokken als fundering.</td>
+<td>Ondiepe funderingsconstructie waarbij poeren zijn toegepast.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2785,7 +2801,7 @@ Poerenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemod
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2873,11 +2889,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De getrapte of gemetselde fundering is een traditionele vorm van funderen op staal, vaak bestaande uit een verbrede voet van baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. In ons werk komen we deze nog vaak tegen bij renovaties of verbouwingen, bijvoorbeeld wanneer een boerderij wordt omgebouwd tot woonhuis. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>Ondiepe funderingsconstructie van metselwerk waarvan de voet trapsgewijs is verbreed.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>De verbrede voet bestaat vaak uit baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2924,7 +2940,7 @@ Getrapte funderingsconstructie <a class="link" href="#informatiemodel_informatie
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2946,11 +2962,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Cluster van één of meer panden die voor hun belastingafdracht als één samenhangend geheel functioneren, waarbij belastingen via andere panden in het cluster worden afgedragen als het cluster uit meerdere panden bestaat.</td>
+<td>Een cluster van één of meer panden die als één samenhangend geheel belastingen afdragen.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Daarnaast zijn er meer complexe situaties, zoals een gezamenlijke funderingsconstructie, een gezamenlijke draagconstructie, tegen elkaar gebouwde panden zonder dilatatie, aanbouwen.</td>
+<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Als het cluster uit meerdere panden bestaat, worden belastingen van panden in het cluster via andere panden in het cluster afgedragen. Panden kunnen tot hetzelfde cluster behoren doordat ze funderingsconstructies of draagconstructies delen, of doordat ze zonder dilatatie tegen elkaar zijn gebouwd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -3442,13 +3458,13 @@ Een pand dat deel uitmaakt van een aaneengesloten rij panden waarbij naastgelege
 <td>
 vuren</td>
 <td>
-</td>
+Hout dat afkomstig is van sparren (Picea).</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
 <td>
 grenen</td>
 <td>
-</td>
+Hout dat afkomstig is van pijnbomen (Pinus).</td>
 </tr>
 </tbody>
 </table>
@@ -3463,6 +3479,19 @@ grenen</td>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>Betontype</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Classificatie van beton op basis van de aanwezigheid van wapening.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn gewapend beton en ongewapend beton.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betontype">https://definities.geostandaarden.nl/fundering/begrip/betontype</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -3482,13 +3511,13 @@ grenen</td>
 <td>
 gewapend beton</td>
 <td>
-</td>
+Beton waarin een wapening is aangebracht om trekspanningen op te nemen.</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton" data-md-element="89367a68-467b-4e65-98c3-2856b58d1a54" data-md-kind="Enumeratiewaarde">
 <td>
 ongewapend beton</td>
 <td>
-</td>
+Beton zonder wapening.</td>
 </tr>
 </tbody>
 </table>
@@ -3505,6 +3534,19 @@ ongewapend beton</td>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>Materiaal</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Zuivere stof, chemische verbinding of mengsel waaruit reële objecten zijn gemaakt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn hout, beton en staal.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/materiaal">https://definities.geostandaarden.nl/fundering/begrip/materiaal</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -3532,6 +3574,10 @@ ongewapend beton</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.6 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Pand.</td>
 </tr>
 <tbody>
 </tbody>
@@ -3729,6 +3775,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Bij het initieel opvoeren van een PAND wordt door de gemeente een reële inschatting gemaakt van het waarschijnlijke bouwjaar van het PAND. Bij het bouwkundig gereed opleveren van het PAND wordt deze waarde in voorkomende gevallen aangepast. Indien in latere jaren wijzigingen aan een pand worden aangebracht, leidt dit niet tot wijziging van het bouwjaar.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -3784,6 +3834,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De fase van de levenscyclus van een pand, waarin het
 betreffende pand zich bevindt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel daadwerkelijk aanwezige panden, als nog tot stand te brengen en verdwenen panden. Om het onderscheid tussen de stadia in de levenscyclus van het pand te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -3845,10 +3899,18 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>Een Woonplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.4 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Woonplaats.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats">http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats</a></td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig vastgestelde woonplaatsen op het Nederlandse grondgebied. Nieuwe woonplaatsen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de woonplaats als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde woonplaatsen in de zin van artikel 2, tweede lid, onderdeel b, sub 3 van de wet. De gegevens over woonplaatsen blijven in de basisregistratie aanwezig, ook indien de woonplaats als zodanig wordt opgeheven. De basisregistratie bevat in principe geen gegevens over woonplaatsen die voor 1 juli 2009 zijn opgeheven.</td>
 </tr>
 <tbody>
 </tbody>
@@ -3888,7 +3950,7 @@ De unieke aanduiding van een woonplaats, zoals opgenomen in de landelijke woonpl
 De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 1..1</td>
@@ -3968,6 +4030,10 @@ aangewezen woonplaats.</td>
 <td>De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Het maximale aantal te gebruiken tekens voor een benaming is tachtig. Het verdient aanbeveling te streven naar korte benamingen.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -3991,7 +4057,7 @@ aangewezen woonplaats.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -4027,6 +4093,14 @@ aangewezen woonplaats.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Openbare ruimte is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Als openbare ruimte worden onder meer aangemerkt wegen, water, spoorbanen en landschappelijke gebieden. Zie paragraaf 10.3 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Openbare ruimte.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig aangewezen openbare ruimten op het Nederlands grondgebied. Nieuwe openbare ruimten worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de openbare ruimte als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde openbare ruimten in de zin van artikel 2, tweede lid, onderdeel b, sub 4 van de wet. De gegevens over openbare ruimten blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de openbare ruimte als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over openbare ruimten die voor 1 juli 2009 zijn ingetrokken.</td>
 </tr>
 <tbody>
 </tbody>
@@ -4065,7 +4139,7 @@ De unieke aanduiding van een openbare ruimte.</td>
 <td>
 Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend formeel gemeentelijk besluit.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 1..1</td>
@@ -4190,7 +4264,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -4318,6 +4392,14 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 <th>Definitie</th>
 <td>Een Nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Nummeraanduidingen kunnen alleen worden toegekend aan als zodanig aangewezen adresseerbare objecttypen. De thans aangewezen adresseerbare objecttypen zijn verblijfsobjecten, standplaatsen en ligplaatsen. Zie paragraaf 10.2 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Nummeraanduiding.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig toegekende nummeraanduidingen op het Nederlandse grondgebied. Nieuwe nummeraanduidingen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de nummeraanduiding als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde nummeraanduidingen in de zin van artikel 2, tweede lid, onderdeel b, sub 5 van de wet. De gegevens over nummeraanduidingen blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de nummeraanduiding als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over nummeraanduidingen die voor 1 juli 2009 zijn ingetrokken.</td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -4371,7 +4453,7 @@ van een adresseerbaar object toegekende toevoeging
 aan een huisnummer in de vorm van een alfanumeriek
 teken.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -4386,7 +4468,7 @@ van een adresseerbaar object toegekende nadere
 toevoeging aan een huisnummer of een combinatie van
 huisnummer en huisletter.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -4467,6 +4549,10 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De unieke aanduiding van een nummeraanduiding.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Elke nummeraanduiding waarvan gegevens zijn opgenomen in de basisregistratie adressen en gebouwen, wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4605,7 +4691,7 @@ teken.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -4663,7 +4749,7 @@ huisnummer en huisletter.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -4754,7 +4840,9 @@ huisnummer.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel bestaande nummeraanduidingen als ingetrokken nummeraanduidingen. Om het onderscheid tussen de stadia in de levenscyclus van de nummeraanduiding te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.
+
+Funderingspecifieke informatie:
 
 De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</td>
 </tr>
@@ -5190,11 +5278,17 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>Zie paragraaf 10.8 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Verblijfsobject.
+
+Funderingspecifieke informatie:
 
 In de BAG zijn adressen niet aan een pand gekoppeld, maar aan verblijfsobjecten die weer aan panden zijn gerelateerd. Een verblijfsobject is een zelfstandig bruikbare eenheid, met een eigen toegang.
 
 Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één woonhuis is, dan heeft het pand één verblijfsobject. Als bijvoorbeeld een pand op de begane grond een winkel heeft en twee appartementen erboven met elk een eigen toegang, dan heeft het pand drie verblijfsobjecten. Een verblijfsobject hoort meestal bij één pand maar kan deel uitmaken van meerdere panden.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen omvat gegevens over alle verblijfsobjecten op het Nederlands grondgebied die voldoen aan bovenstaande objectdefinitie. Gegevens over een nieuw verblijfsobject worden in de basisregistratie adressen en gebouwen opgenomen bij verlening van de voor het realiseren van het verblijfsobject benodigde toestemming of het opmaken van een in artikel 10, onderdeel b van de wet genoemd document van constatering. De gegevens over verblijfsobjecten blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien het verblijfsobject als zodanig niet meer aanwezig is. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over verblijfsobjecten die op 1 juli 2009 niet meer als zodanig aanwezig waren.</td>
 </tr>
 <tbody>
 </tbody>
@@ -5320,6 +5414,10 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 <th>Definitie</th>
 <td>De unieke aanduiding van een verblijfsobject.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Elk verblijfsobject waarvan gegevens zijn opgenomen in de basisregistratie gebouwen wordt uniek aangeduid door middel van een identificatiecode.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -5377,7 +5475,9 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>Het gebruiksdoel zal initieel worden afgeleid uit de bouwkundige gebruiksfunctie conform de categorisering van het Bouwbesluit 2012 zoals deze in de bouwvergunning als zodanig is aangemerkt. Het gebruiksdoel dient niet te worden verward met de planologische bestemming en het feitelijk gebruik.
+
+Funderingspecifieke informatie:
 
 Voorbeelden van gebruiksdoelen zijn woonfunctie, kantoorfunctie, winkelfunctie. Als bijvoorbeeld een pand een winkel en twee appartementen omvat, dan heeft één verblijfsobject een winkelfunctie en de andere twee een woonfunctie.
 
@@ -5439,6 +5539,10 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De fase van de levenscyclus van een verblijfsobject, waarin het betreffende verblijfsobject zich bevindt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>De BAG bevat gegevens over zowel daadwerkelijk aanwezige verblijfsobjecten, als nog tot stand te brengen en verdwenen verblijfsobjecten. Om het onderscheid tussen de stadia in de levenscyclus van het verblijfsobject te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

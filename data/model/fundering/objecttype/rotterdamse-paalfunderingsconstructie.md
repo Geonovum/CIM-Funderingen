@@ -10,8 +10,7 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>
-Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -58,7 +57,7 @@ Rotterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>

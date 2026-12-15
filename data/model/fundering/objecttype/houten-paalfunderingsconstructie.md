@@ -10,7 +10,7 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+<td>Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -64,7 +64,7 @@
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-ref="d992911e-ca26-4939-baae-e4807b5e8256">bovenkant funderingshout</a>
 </td>
 <td>
-Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
@@ -194,7 +194,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+<td>Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -318,6 +318,10 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Opzetstuk op een houten funderingspaal.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Door de oplanger ligt de kop van de houten paal dieper onder de grondwaterstand. Een oplanger is doorgaans van beton en wordt dan betonoplanger genoemd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -669,7 +673,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een Amsterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -716,7 +720,7 @@ Amsterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>
@@ -736,8 +740,7 @@ Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten 
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>
-Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -784,7 +787,7 @@ Rotterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>

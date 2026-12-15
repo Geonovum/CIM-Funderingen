@@ -10,11 +10,11 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Cluster van één of meer panden die voor hun belastingafdracht als één samenhangend geheel functioneren, waarbij belastingen via andere panden in het cluster worden afgedragen als het cluster uit meerdere panden bestaat.</td>
+<td>Een cluster van één of meer panden die als één samenhangend geheel belastingen afdragen.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Daarnaast zijn er meer complexe situaties, zoals een gezamenlijke funderingsconstructie, een gezamenlijke draagconstructie, tegen elkaar gebouwde panden zonder dilatatie, aanbouwen.</td>
+<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Als het cluster uit meerdere panden bestaat, worden belastingen van panden in het cluster via andere panden in het cluster afgedragen. Panden kunnen tot hetzelfde cluster behoren doordat ze funderingsconstructies of draagconstructies delen, of doordat ze zonder dilatatie tegen elkaar zijn gebouwd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>

@@ -12,6 +12,14 @@
 <th>Definitie</th>
 <td>Een Nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Nummeraanduidingen kunnen alleen worden toegekend aan als zodanig aangewezen adresseerbare objecttypen. De thans aangewezen adresseerbare objecttypen zijn verblijfsobjecten, standplaatsen en ligplaatsen. Zie paragraaf 10.2 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Nummeraanduiding.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig toegekende nummeraanduidingen op het Nederlandse grondgebied. Nieuwe nummeraanduidingen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de nummeraanduiding als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde nummeraanduidingen in de zin van artikel 2, tweede lid, onderdeel b, sub 5 van de wet. De gegevens over nummeraanduidingen blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de nummeraanduiding als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over nummeraanduidingen die voor 1 juli 2009 zijn ingetrokken.</td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -65,7 +73,7 @@ van een adresseerbaar object toegekende toevoeging
 aan een huisnummer in de vorm van een alfanumeriek
 teken.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -80,7 +88,7 @@ van een adresseerbaar object toegekende nadere
 toevoeging aan een huisnummer of een combinatie van
 huisnummer en huisletter.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -161,6 +169,10 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De unieke aanduiding van een nummeraanduiding.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Elke nummeraanduiding waarvan gegevens zijn opgenomen in de basisregistratie adressen en gebouwen, wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -299,7 +311,7 @@ teken.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -357,7 +369,7 @@ huisnummer en huisletter.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -448,7 +460,9 @@ huisnummer.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel bestaande nummeraanduidingen als ingetrokken nummeraanduidingen. Om het onderscheid tussen de stadia in de levenscyclus van de nummeraanduiding te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.
+
+Funderingspecifieke informatie:
 
 De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</td>
 </tr>

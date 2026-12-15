@@ -134,6 +134,10 @@ Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constru
 <th>Definitie</th>
 <td>Tekening waarop is vastgelegd hoe een bouwwerk of een onderdeel daarvan is of wordt uitgevoerd.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een bouwtekening van een pand kan informatie bevatten over het type, de afmetingen en de diepte van de funderingsconstructie.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
@@ -196,7 +200,8 @@ Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constru
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Voorbeelden zijn alleenstaand pand, twee-onder-een-kappand, seriematig rijtjespand, niet-seriematig rijtjespand en appartementspand.</td>
+<td>Een pandtype wordt gebruikt om panden in categorieën in te delen die relevant zijn voor funderingsonderzoek en risicomodellering. Ieder pand wordt geclassificeerd in één pandtype. Voorbeelden zijn alleenstaand pand, seriematig rijtjespand, niet-seriematig rijtjespand.
+De classificatie van een pand als seriematig of niet-seriematig rijtjespand geeft een indicatie van de mogelijke onderlinge beïnvloeding van funderingen. Uit deze classificatie kan niet worden afgeleid of en in welke mate panden daadwerkelijk elkaars fundering beïnvloeden.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -321,7 +326,7 @@ Een funderingsconstructie is van één funderingstype. Een funderingstype is noo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-ref="191af0b0-d133-42b6-b9a8-2b87089098bd">aanlegniveau</a>
 </td>
 <td>
-De hoogte of het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
+Het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
@@ -406,7 +411,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De hoogte of het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
+<td>Het niveau van de onderkant van het funderingselement ten opzichte van NAP.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1047,7 +1052,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+<td>Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -1101,7 +1106,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-ref="d992911e-ca26-4939-baae-e4807b5e8256">bovenkant funderingshout</a>
 </td>
 <td>
-Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 <td>
 <a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> Decimal</a>
 </td>
@@ -1231,7 +1236,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Hoogste punt van het funderingshout aangegeven ten opzichte van NAP.</td>
+<td>Hoogste punt van het funderingshout meestal aangegeven ten opzichte van NAP. Het bovenste funderingshout is bij de Amsterdamse en de Rotterdamse fundering bovenkant schuifhout. Het hoogste punt van het funderingshout bij houten palen waarop een betonbalk rust, een aantal cm boven onderkant balk. De paal steekt een aantal centimeters in het beton. Normaal 30 tot 50 mm.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -1355,6 +1360,10 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Opzetstuk op een houten funderingspaal.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Door de oplanger ligt de kop van de houten paal dieper onder de grondwaterstand. Een oplanger is doorgaans van beton en wordt dan betonoplanger genoemd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1706,7 +1715,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een Amsterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur met versnijdingen, waaronder langshout en kespen. Onder een kesp staan steeds twee houten palen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1753,7 +1762,7 @@ Amsterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>
@@ -1773,8 +1782,7 @@ Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten 
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>
-Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
+<td>Houten paalfunderingsconstructie bestaande uit een gemetselde muur, gewoonlijk zonder versnijdingen, waaronder langshout bestaande uit een plaat (hier ook wel kesp genoemd) met in het midden daarop een balkje (schuifhout) en een enkele rij houten palen er onder.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -1821,7 +1829,7 @@ Rotterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_inf
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
 </td>
 <td>
-Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+Diepe funderingsconstructie waarbij de funderingspalen van hout zijn.</td>
 </tr>
 </tbody>
 </table>
@@ -2011,7 +2019,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Stalen buispalen worden gebruikt om bij gebleken funderingsproblemen  een nieuwe fundering onder een bestaande woning aan te brengen.</td>
+<td>Diepe funderingsconstructie waarbij stalen buispalen zijn toegepast.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -2088,7 +2096,11 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+<td>Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Volgens NEN 9997-1 is sprake van een fundering op staal als de gronddekking ten hoogste vijfmaal de kleinste afmeting in het horizontale vlak op het aanlegniveau bedraagt. Voorbeelden zijn plaat-, strook- en poerfunderingen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2153,7 +2165,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een plaatfundering bestaat uit een doorlopende gewapende betonplaat onder het gehele gebouw, waardoor het gewicht gelijkmatig over de ondergrond wordt verdeeld. Dit type kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
+<td>Ondiepe funderingsconstructie in de vorm van een doorlopende plaat van gewapend beton die het gehele bouwwerk draagt.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -2246,7 +2258,7 @@ Plaatfunderingsconstructie <a class="link" href="#informatiemodel_informatiemode
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2398,7 +2410,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
+<td>Ondiepe funderingsconstructie in de vorm van strookvormige elementen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een strokenfundering bestaat uit brede, ongewapende of gewapende betonstroken onder de dragende muren van een gebouw. Deze volgen de contouren van de buitenmuren en vaak ook enkele binnenmuren. Strokenfunderingen worden toegepast op voldoende draagkrachtige ondergronden, zoals stabiel zand of stevige kleigrond, waar weinig zetting wordt verwacht.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2487,7 +2503,7 @@ Strokenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2639,7 +2655,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een slietenfundering is een historische funderingswijze waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond werden geslagen om de draagkracht te vergroten</td>
+<td>Ondiepe funderingsconstructie waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond zijn geslagen om de draagkracht te vergroten.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2686,7 +2702,7 @@ Funderingsconstructie op slieten <a class="link" href="#informatiemodel_informat
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2706,7 +2722,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Het gebruik van betonnen blokken als fundering.</td>
+<td>Ondiepe funderingsconstructie waarbij poeren zijn toegepast.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2783,7 +2799,7 @@ Poerenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemod
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2871,11 +2887,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De getrapte of gemetselde fundering is een traditionele vorm van funderen op staal, vaak bestaande uit een verbrede voet van baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. In ons werk komen we deze nog vaak tegen bij renovaties of verbouwingen, bijvoorbeeld wanneer een boerderij wordt omgebouwd tot woonhuis. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>Ondiepe funderingsconstructie van metselwerk waarvan de voet trapsgewijs is verbreed.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>De verbrede voet bestaat vaak uit baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -2922,7 +2938,7 @@ Getrapte funderingsconstructie <a class="link" href="#informatiemodel_informatie
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -2944,11 +2960,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Cluster van één of meer panden die voor hun belastingafdracht als één samenhangend geheel functioneren, waarbij belastingen via andere panden in het cluster worden afgedragen als het cluster uit meerdere panden bestaat.</td>
+<td>Een cluster van één of meer panden die als één samenhangend geheel belastingen afdragen.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Daarnaast zijn er meer complexe situaties, zoals een gezamenlijke funderingsconstructie, een gezamenlijke draagconstructie, tegen elkaar gebouwde panden zonder dilatatie, aanbouwen.</td>
+<td>Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. Als het cluster uit meerdere panden bestaat, worden belastingen van panden in het cluster via andere panden in het cluster afgedragen. Panden kunnen tot hetzelfde cluster behoren doordat ze funderingsconstructies of draagconstructies delen, of doordat ze zonder dilatatie tegen elkaar zijn gebouwd.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -3440,13 +3456,13 @@ Een pand dat deel uitmaakt van een aaneengesloten rij panden waarbij naastgelege
 <td>
 vuren</td>
 <td>
-</td>
+Hout dat afkomstig is van sparren (Picea).</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
 <td>
 grenen</td>
 <td>
-</td>
+Hout dat afkomstig is van pijnbomen (Pinus).</td>
 </tr>
 </tbody>
 </table>
@@ -3461,6 +3477,19 @@ grenen</td>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>Betontype</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Classificatie van beton op basis van de aanwezigheid van wapening.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn gewapend beton en ongewapend beton.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betontype">https://definities.geostandaarden.nl/fundering/begrip/betontype</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -3480,13 +3509,13 @@ grenen</td>
 <td>
 gewapend beton</td>
 <td>
-</td>
+Beton waarin een wapening is aangebracht om trekspanningen op te nemen.</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton" data-md-element="89367a68-467b-4e65-98c3-2856b58d1a54" data-md-kind="Enumeratiewaarde">
 <td>
 ongewapend beton</td>
 <td>
-</td>
+Beton zonder wapening.</td>
 </tr>
 </tbody>
 </table>
@@ -3503,6 +3532,19 @@ ongewapend beton</td>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>Materiaal</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Zuivere stof, chemische verbinding of mengsel waaruit reële objecten zijn gemaakt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn hout, beton en staal.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/materiaal">https://definities.geostandaarden.nl/fundering/begrip/materiaal</a></td>
 </tr>
 <tbody>
 </tbody>

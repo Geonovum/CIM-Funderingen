@@ -1,6 +1,6 @@
 {
   "convention": "1",
-  "generatedFrom": "5653a333-01c4-4735-b803-6679b2a832ae",
+  "generatedFrom": "1bf60f10-6431-4b91-a44b-4fba34c95814",
   "elements": [
     {
       "id": "5aa4923a-6258-4e7b-8bba-ae7192501e3a",
@@ -1055,7 +1055,9 @@
       "path": "data/model/imbag/objecttype/woonplaats.md",
       "title": "naam",
       "kind": "Attribuutsoort",
-      "refs": [],
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
       "diagrams": [
         "37c9a44d-7788-4647-9c99-d7181703279a"
       ]
@@ -1090,7 +1092,9 @@
       "path": "data/model/imbag/objecttype/openbare-ruimte.md",
       "title": "naam",
       "kind": "Attribuutsoort",
-      "refs": [],
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
       "diagrams": [
         "37c9a44d-7788-4647-9c99-d7181703279a"
       ]
@@ -1170,7 +1174,9 @@
       "path": "data/model/imbag/objecttype/nummeraanduiding.md",
       "title": "huisletter",
       "kind": "Attribuutsoort",
-      "refs": [],
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
       "diagrams": [
         "37c9a44d-7788-4647-9c99-d7181703279a"
       ]
@@ -1181,7 +1187,9 @@
       "path": "data/model/imbag/objecttype/nummeraanduiding.md",
       "title": "huisnummertoevoeging",
       "kind": "Attribuutsoort",
-      "refs": [],
+      "refs": [
+        "2102c5fa-bbbc-4708-913b-3a802d9e644c"
+      ],
       "diagrams": [
         "37c9a44d-7788-4647-9c99-d7181703279a"
       ]

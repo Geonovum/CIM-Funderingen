@@ -21,6 +21,10 @@
 <th>Definitie</th>
 <td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.6 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Pand.</td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -217,6 +221,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Bij het initieel opvoeren van een PAND wordt door de gemeente een reële inschatting gemaakt van het waarschijnlijke bouwjaar van het PAND. Bij het bouwkundig gereed opleveren van het PAND wordt deze waarde in voorkomende gevallen aangepast. Indien in latere jaren wijzigingen aan een pand worden aangebracht, leidt dit niet tot wijziging van het bouwjaar.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -272,6 +280,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De fase van de levenscyclus van een pand, waarin het
 betreffende pand zich bevindt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel daadwerkelijk aanwezige panden, als nog tot stand te brengen en verdwenen panden. Om het onderscheid tussen de stadia in de levenscyclus van het pand te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -333,10 +345,18 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>Een Woonplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.4 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Woonplaats.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
 <a href="http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats">http://bag.basisregistraties.overheid.nl/id/concept/Woonplaats</a></td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig vastgestelde woonplaatsen op het Nederlandse grondgebied. Nieuwe woonplaatsen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de woonplaats als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde woonplaatsen in de zin van artikel 2, tweede lid, onderdeel b, sub 3 van de wet. De gegevens over woonplaatsen blijven in de basisregistratie aanwezig, ook indien de woonplaats als zodanig wordt opgeheven. De basisregistratie bevat in principe geen gegevens over woonplaatsen die voor 1 juli 2009 zijn opgeheven.</td>
 </tr>
 <tbody>
 </tbody>
@@ -376,7 +396,7 @@ De unieke aanduiding van een woonplaats, zoals opgenomen in de landelijke woonpl
 De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 1..1</td>
@@ -456,6 +476,10 @@ aangewezen woonplaats.</td>
 <td>De benaming van een door het gemeentebestuur
 aangewezen woonplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Het maximale aantal te gebruiken tekens voor een benaming is tachtig. Het verdient aanbeveling te streven naar korte benamingen.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -479,7 +503,7 @@ aangewezen woonplaats.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -515,6 +539,14 @@ aangewezen woonplaats.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een Openbare ruimte is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Als openbare ruimte worden onder meer aangemerkt wegen, water, spoorbanen en landschappelijke gebieden. Zie paragraaf 10.3 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Openbare ruimte.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig aangewezen openbare ruimten op het Nederlands grondgebied. Nieuwe openbare ruimten worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de openbare ruimte als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde openbare ruimten in de zin van artikel 2, tweede lid, onderdeel b, sub 4 van de wet. De gegevens over openbare ruimten blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de openbare ruimte als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over openbare ruimten die voor 1 juli 2009 zijn ingetrokken.</td>
 </tr>
 <tbody>
 </tbody>
@@ -553,7 +585,7 @@ De unieke aanduiding van een openbare ruimte.</td>
 <td>
 Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend formeel gemeentelijk besluit.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 1..1</td>
@@ -678,7 +710,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -806,6 +838,14 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 <th>Definitie</th>
 <td>Een Nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Nummeraanduidingen kunnen alleen worden toegekend aan als zodanig aangewezen adresseerbare objecttypen. De thans aangewezen adresseerbare objecttypen zijn verblijfsobjecten, standplaatsen en ligplaatsen. Zie paragraaf 10.2 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Nummeraanduiding.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig toegekende nummeraanduidingen op het Nederlandse grondgebied. Nieuwe nummeraanduidingen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de nummeraanduiding als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde nummeraanduidingen in de zin van artikel 2, tweede lid, onderdeel b, sub 5 van de wet. De gegevens over nummeraanduidingen blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de nummeraanduiding als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over nummeraanduidingen die voor 1 juli 2009 zijn ingetrokken.</td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -859,7 +899,7 @@ van een adresseerbaar object toegekende toevoeging
 aan een huisnummer in de vorm van een alfanumeriek
 teken.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -874,7 +914,7 @@ van een adresseerbaar object toegekende nadere
 toevoeging aan een huisnummer of een combinatie van
 huisnummer en huisletter.</td>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 <td>
 0..1</td>
@@ -955,6 +995,10 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De unieke aanduiding van een nummeraanduiding.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Elke nummeraanduiding waarvan gegevens zijn opgenomen in de basisregistratie adressen en gebouwen, wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -1093,7 +1137,7 @@ teken.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -1151,7 +1195,7 @@ huisnummer en huisletter.</td>
 <tr data-md-field="type">
 <th>Type</th>
 <td>
-<a class="external-link" href="https://docs.geostandaarden.nl/mim/mim/#primitief-datatype-1"> CharacterString</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-ref="2102c5fa-bbbc-4708-913b-3a802d9e644c">AN</a>
 </td>
 </tr>
 <tr data-md-field="kardinaliteit">
@@ -1242,7 +1286,9 @@ huisnummer.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel bestaande nummeraanduidingen als ingetrokken nummeraanduidingen. Om het onderscheid tussen de stadia in de levenscyclus van de nummeraanduiding te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.
+
+Funderingspecifieke informatie:
 
 De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</td>
 </tr>
@@ -1678,11 +1724,17 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>Zie paragraaf 10.8 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Verblijfsobject.
+
+Funderingspecifieke informatie:
 
 In de BAG zijn adressen niet aan een pand gekoppeld, maar aan verblijfsobjecten die weer aan panden zijn gerelateerd. Een verblijfsobject is een zelfstandig bruikbare eenheid, met een eigen toegang.
 
 Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één woonhuis is, dan heeft het pand één verblijfsobject. Als bijvoorbeeld een pand op de begane grond een winkel heeft en twee appartementen erboven met elk een eigen toegang, dan heeft het pand drie verblijfsobjecten. Een verblijfsobject hoort meestal bij één pand maar kan deel uitmaken van meerdere panden.</td>
+</tr>
+<tr data-md-field="populatie">
+<th>Populatie</th>
+<td>De basisregistratie adressen en gebouwen omvat gegevens over alle verblijfsobjecten op het Nederlands grondgebied die voldoen aan bovenstaande objectdefinitie. Gegevens over een nieuw verblijfsobject worden in de basisregistratie adressen en gebouwen opgenomen bij verlening van de voor het realiseren van het verblijfsobject benodigde toestemming of het opmaken van een in artikel 10, onderdeel b van de wet genoemd document van constatering. De gegevens over verblijfsobjecten blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien het verblijfsobject als zodanig niet meer aanwezig is. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over verblijfsobjecten die op 1 juli 2009 niet meer als zodanig aanwezig waren.</td>
 </tr>
 <tbody>
 </tbody>
@@ -1808,6 +1860,10 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 <th>Definitie</th>
 <td>De unieke aanduiding van een verblijfsobject.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Elk verblijfsobject waarvan gegevens zijn opgenomen in de basisregistratie gebouwen wordt uniek aangeduid door middel van een identificatiecode.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -1865,7 +1921,9 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Funderingspecifieke informatie:
+<td>Het gebruiksdoel zal initieel worden afgeleid uit de bouwkundige gebruiksfunctie conform de categorisering van het Bouwbesluit 2012 zoals deze in de bouwvergunning als zodanig is aangemerkt. Het gebruiksdoel dient niet te worden verward met de planologische bestemming en het feitelijk gebruik.
+
+Funderingspecifieke informatie:
 
 Voorbeelden van gebruiksdoelen zijn woonfunctie, kantoorfunctie, winkelfunctie. Als bijvoorbeeld een pand een winkel en twee appartementen omvat, dan heeft één verblijfsobject een winkelfunctie en de andere twee een woonfunctie.
 
@@ -1927,6 +1985,10 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De fase van de levenscyclus van een verblijfsobject, waarin het betreffende verblijfsobject zich bevindt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>De BAG bevat gegevens over zowel daadwerkelijk aanwezige verblijfsobjecten, als nog tot stand te brengen en verdwenen verblijfsobjecten. Om het onderscheid tussen de stadia in de levenscyclus van het verblijfsobject te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

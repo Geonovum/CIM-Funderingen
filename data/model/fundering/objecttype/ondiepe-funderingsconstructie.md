@@ -15,7 +15,11 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+<td>Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Volgens NEN 9997-1 is sprake van een fundering op staal als de gronddekking ten hoogste vijfmaal de kleinste afmeting in het horizontale vlak op het aanlegniveau bedraagt. Voorbeelden zijn plaat-, strook- en poerfunderingen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -80,7 +84,7 @@ Constructie die de belastingen van één of meer panden of delen ervan overdraag
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een plaatfundering bestaat uit een doorlopende gewapende betonplaat onder het gehele gebouw, waardoor het gewicht gelijkmatig over de ondergrond wordt verdeeld. Dit type kan geschikt zijn voor zowel lichte als zwaardere gebouwen, mits de bodem voldoende draagkracht heeft. Op matig draagkrachtige grond kan het een alternatief zijn voor strokenfunderingen. Voor zeer slappe grond is echter meestal een paalfundering nodig.</td>
+<td>Ondiepe funderingsconstructie in de vorm van een doorlopende plaat van gewapend beton die het gehele bouwwerk draagt.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
@@ -173,7 +177,7 @@ Plaatfunderingsconstructie <a class="link" href="#informatiemodel_informatiemode
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -325,7 +329,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een strokenfundering is een fundering op staal in de vorm van strookvormige elementen.</td>
+<td>Ondiepe funderingsconstructie in de vorm van strookvormige elementen.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Een strokenfundering bestaat uit brede, ongewapende of gewapende betonstroken onder de dragende muren van een gebouw. Deze volgen de contouren van de buitenmuren en vaak ook enkele binnenmuren. Strokenfunderingen worden toegepast op voldoende draagkrachtige ondergronden, zoals stabiel zand of stevige kleigrond, waar weinig zetting wordt verwacht.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -414,7 +422,7 @@ Strokenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemo
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -566,7 +574,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Een slietenfundering is een historische funderingswijze waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond werden geslagen om de draagkracht te vergroten</td>
+<td>Ondiepe funderingsconstructie waarbij dunne houten stammetjes (slieten) dicht tegen elkaar verticaal in een zachte of drassige grond zijn geslagen om de draagkracht te vergroten.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -613,7 +621,7 @@ Funderingsconstructie op slieten <a class="link" href="#informatiemodel_informat
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -633,7 +641,7 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Het gebruik van betonnen blokken als fundering.</td>
+<td>Ondiepe funderingsconstructie waarbij poeren zijn toegepast.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -710,7 +718,7 @@ Poerenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemod
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>
@@ -798,11 +806,11 @@ Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieb
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>De getrapte of gemetselde fundering is een traditionele vorm van funderen op staal, vaak bestaande uit een verbrede voet van baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. In ons werk komen we deze nog vaak tegen bij renovaties of verbouwingen, bijvoorbeeld wanneer een boerderij wordt omgebouwd tot woonhuis. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>Ondiepe funderingsconstructie van metselwerk waarvan de voet trapsgewijs is verbreed.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
+<td>De verbrede voet bestaat vaak uit baksteen of natuursteen, gemetseld in kalk- of cementmortel. Dit type fundering werd veel toegepast bij oude boerderijen en andere gebouwen van vóór de twintigste eeuw. Door inklinking van de grond of uitspoeling kan verzakking bij dit type fundering relatief vaak voorkomen.</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
@@ -849,7 +857,7 @@ Getrapte funderingsconstructie <a class="link" href="#informatiemodel_informatie
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
 </td>
 <td>
-Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder tussenkomst van palen, overdragen op de ondergrond.</td>
 </tr>
 </tbody>
 </table>

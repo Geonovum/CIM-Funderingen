@@ -10,7 +10,7 @@
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
-<td>Stalen buispalen worden gebruikt om bij gebleken funderingsproblemen  een nieuwe fundering onder een bestaande woning aan te brengen.</td>
+<td>Diepe funderingsconstructie waarbij stalen buispalen zijn toegepast.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>

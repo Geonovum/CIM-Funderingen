@@ -12,6 +12,10 @@
 <th>Definitie</th>
 <td>Een Pand is de kleinste, bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Zie paragraaf 10.6 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Pand.</td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -208,6 +212,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De aanduiding van het jaar waarin een pand oorspronkelijk als bouwkundig gereed is of zal worden opgeleverd.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Bij het initieel opvoeren van een PAND wordt door de gemeente een reële inschatting gemaakt van het waarschijnlijke bouwjaar van het PAND. Bij het bouwkundig gereed opleveren van het PAND wordt deze waarde in voorkomende gevallen aangepast. Indien in latere jaren wijzigingen aan een pand worden aangebracht, leidt dit niet tot wijziging van het bouwjaar.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -263,6 +271,10 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De fase van de levenscyclus van een pand, waarin het
 betreffende pand zich bevindt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel daadwerkelijk aanwezige panden, als nog tot stand te brengen en verdwenen panden. Om het onderscheid tussen de stadia in de levenscyclus van het pand te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

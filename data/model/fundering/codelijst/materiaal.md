@@ -7,6 +7,19 @@
 <th>Naam</th>
 <td>Materiaal</td>
 </tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Zuivere stof, chemische verbinding of mengsel waaruit reële objecten zijn gemaakt.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn hout, beton en staal.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/materiaal">https://definities.geostandaarden.nl/fundering/begrip/materiaal</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>

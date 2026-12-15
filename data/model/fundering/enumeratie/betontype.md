@@ -7,6 +7,19 @@
 <th>Naam</th>
 <td>Betontype</td>
 </tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Classificatie van beton op basis van de aanwezigheid van wapening.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Voorbeelden zijn gewapend beton en ongewapend beton.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/betontype">https://definities.geostandaarden.nl/fundering/begrip/betontype</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -25,13 +38,13 @@
 <td>
 gewapend beton</td>
 <td>
-</td>
+Beton waarin een wapening is aangebracht om trekspanningen op te nemen.</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_betontype_enumeratiewaarde_ongewapend_beton" data-md-element="89367a68-467b-4e65-98c3-2856b58d1a54" data-md-kind="Enumeratiewaarde">
 <td>
 ongewapend beton</td>
 <td>
-</td>
+Beton zonder wapening.</td>
 </tr>
 </tbody>
 </table>

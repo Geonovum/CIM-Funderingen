@@ -25,13 +25,13 @@
 <td>
 vuren</td>
 <td>
-</td>
+Hout dat afkomstig is van sparren (Picea).</td>
 </tr>
 <tr id="informatiemodel_informatiemodel_funderingen_domein_fundering_enumeratie_houtsoort_enumeratiewaarde_grenen" data-md-element="e9473f82-022f-48df-9046-225b2e0f731e" data-md-kind="Enumeratiewaarde">
 <td>
 grenen</td>
 <td>
-</td>
+Hout dat afkomstig is van pijnbomen (Pinus).</td>
 </tr>
 </tbody>
 </table>
