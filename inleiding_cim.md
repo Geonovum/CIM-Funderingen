@@ -103,7 +103,10 @@ Een funderingsconstructie draagt de belastingen over aan de ondergrond van:
 
 In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd.
 
-![Visualisatie panden met één of meerdere funderingsconstructies](media/funderingsconstructie_1.png)
+<figure>
+	<img src="./media/funderingsconstructie_1.png" alt="Visualisatie panden met één of meerdere funderingsconstructies"/>
+	<figcaption>Panden met één of meerdere funderingsconstructies.</figcaption>
+</figure>
 
 Een funderingsconstructie kan na de oorspronkelijke realisatie geheel of gedeeltelijk worden aangepast, bijvoorbeeld door funderingsherstel. Een dergelijke aanpassing doet niet af aan de funderingsconstructie als één samenhangend geheel. De aangepaste onderdelen blijven deel uitmaken van diezelfde funderingsconstructie. Voorwaarde is wel dat de gehele funderingsconstructie nog steeds van één funderingstype is.
 
@@ -136,7 +139,10 @@ Als een pand samen met andere panden op een gemeenschappelijke funderingsconstru
 
 In de onderstaande afbeelding zijn verschillende situaties gevisualiseerd. De toelichting staat onder de afbeelding.
 
-![Visualisatie fundering bij panden met gemeenschappelijke funderingsconstructies](media/fundering.png)
+<figure>
+	<img src="./media/fundering.png" alt="Visualisatie fundering bij panden met gemeenschappelijke funderingsconstructies"/>
+	<figcaption>Fundering bij panden met gemeenschappelijke funderingsconstructies.</figcaption>
+</figure>
 
 Als fundering per gevisualiseerd pand geldt:
 
@@ -159,7 +165,10 @@ Een funderingseenheid is een cluster van één of meer panden die als één same
 
 Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. In dat geval worden de belastingen van het pand niet via de fundering van een ander pand aan de ondergrond overgedragen. In de volgende afbeelding vormen de drie panden elk op zich een funderingseenheid.
 
-![Visualisatie drie panden drie funderingseenheden](media/funderingseenheid_1.png)
+<figure>
+	<img src="./media/funderingseenheid_1.png" alt="Visualisatie drie panden drie funderingseenheden"/>
+	<figcaption>Panden als afzonderlijke funderingseenheid.</figcaption>
+</figure>
 
 Daarnaast worden de volgende meer complexe situaties onderscheiden, die achtereenvolgens worden toegelicht:
 
@@ -172,7 +181,10 @@ Daarnaast worden de volgende meer complexe situaties onderscheiden, die achteree
 
 Bij een funderingseenheid van meerdere panden kan er samenhang bestaan doordat funderingsconstructies die bij verschillende panden horen, aan elkaar zijn verbonden. In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat de funderingsconstructie van pand p2 zowel aan die van pand p1 als aan die van pand p3 middels inbalking is verbonden.
 
-![Visualisatie funderingseenheid vanwege gezamenlijke funderingsconstructie](media/funderingseenheid_gezamenlijke_funderingsconstructie.png)
+<figure>
+	<img src="./media/funderingseenheid_gezamenlijke_funderingsconstructie.png" alt="Visualisatie funderingseenheid op basis van gezamenlijke funderingsconstructie"/>
+	<figcaption>Funderingseenheid op basis van gezamenlijke funderingsconstructie.</figcaption>
+</figure>
 
 ### Gezamenlijke draagconstructies in bovenbouw
 
@@ -182,7 +194,10 @@ Wanneer een pand is ingebalkt in de draagconstructie van een ander pand, is het 
 
 In onderstaande afbeelding vormen de panden p1 en p2 samen een funderingseenheid omdat balken van de draagconstructie van pand p2 ingebalkt zijn in de draagconstructie van pand p1, waardoor pand p2 gedeeltelijk rust op de fundering van pand p1.
 
-![Visualisatie funderingseenheid vanwege gezamenlijke draagconstructies in bovenbouw](media/funderingseenheid_gezamenlijke_draagconstructies_bovenbouw.png)
+<figure>
+	<img src="./media/funderingseenheid_gezamenlijke_draagconstructies_bovenbouw.png" alt="Visualisatie funderingseenheid op basis van gezamenlijke draagconstructies in bovenbouw"/>
+	<figcaption>Funderingseenheid op basis van gezamenlijke draagconstructies in bovenbouw.</figcaption>
+</figure>
 
 ### Aaneengebouwd zonder dilatatie
 
@@ -190,7 +205,10 @@ Samenhang kan bestaan doordat panden zonder dilatatie tegen elkaar zijn aangebou
 
 In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat ze zonder dilatatie tegen elkaar aan zijn gebouwd. Pand p4 vormt op zichzelf een funderingseenheid vanwege de dilatatie tussen pand p4 en pand p3.
 
-![Visualisatie funderingseenheid vanwege aaneengebouwd zonder dilatatie](media/funderingseenheid_aaneengebouwd_zonder_dilatatie.png)
+<figure>
+	<img src="./media/funderingseenheid_aaneengebouwd_zonder_dilatatie.png" alt="Visualisatie funderingseenheid op basis van aaneengebouwd zonder dilatatie"/>
+	<figcaption>Funderingseenheid op basis van aaneengebouwde panden zonder dilatatie.</figcaption>
+</figure>
 
 ### Aanbouwen
 
