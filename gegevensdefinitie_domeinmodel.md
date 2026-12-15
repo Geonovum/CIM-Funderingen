@@ -4,18 +4,13 @@
 
 Het informatiemodel geeft een overzicht van de gegevens van het registratieobject en laat zien hoe die gegevens samenhangen. Informatie kan vanuit verschillende invalshoeken worden gemodelleerd. In de catalogus is gekozen voor het inhoudelijke perspectief, omdat dit de meeste waarde biedt aan mensen die de informatie moeten begrijpen. Vanuit het informatiemodel wordt een technisch model afgeleid. Daarbij wordt er rekening mee gehouden dat informatiesystemen gegevens efficiënt met elkaar moeten kunnen uitwisselen.
 
-Het informatiemodel is opgesteld in UML-notatie en bevat een aantal vaste elementen. Kennis van deze elementen maakt het informatiemodel en de catalogus beter leesbaar. De elementen zijn: entiteiten, attributen, gegevensgroepen en relaties.
-
-Het informatiemodel kent een aantal vaste elementen. Een begrip van deze elementen vergroot de leesbaarheid van het informatiemodel en de catalogus. De elementen zijn: entiteiten, attributen, gegevensgroepen en relaties. Een entiteit is een onderscheidend geheel van eigenschappen die gezamenlijk betekenis hebben. Een entiteit heeft altijd een naam en een definitie. In het informatiemodel zijn de entiteiten te herkennen aan het begrip Objecttype.
+Het informatiemodel is opgesteld in UML-notatie en bevat een aantal vaste elementen. Kennis van deze elementen maakt het informatiemodel en de catalogus beter leesbaar. De elementen zijn: entiteiten, attributen, gegevensgroepen en relaties. 
 
 Een entiteit is een onderscheidend geheel van eigenschappen die samen betekenis hebben. Een entiteit heeft altijd een naam en een definitie. In het informatiemodel herken je entiteiten aan de aanduiding ‘Objecttype’.
 
 Bij de attributen staan de namen van de eigenschappen van een entiteit vermeld. Achter elk attribuut staan de naam van de bijbehorende waardeverzameling (het datatype) en de kardinaliteit. De kardinaliteit wordt alleen vermeld als die afwijkt van 1. In het informatiemodel worden attributen aangeduid met het begrip ‘Attribuutsoort’.
 
-Soms zijn meerdere attributen gegroepeerd in een gegevensgroep. De attributen blijven onderdeel van de entiteit, maar de inhoudelijke definitie van de gegevensgroep staat bij de beschrijving van de gegevensgroep. Een gegevensgroep kan bij meerdere entiteiten voorkomen.
-
 Het informatiemodel laat ook zien hoe entiteiten met elkaar verbonden zijn. De relatie wordt beschreven bij de bron-entiteit. Elke relatie heeft een richting en loopt meestal van de bron naar het doel. In de afbeelding heeft de relatie een naam en een kardinaliteit. Voor de leesbaarheid staat de kardinaliteit bij de doelentiteit.
-
 
 <figure>
     <img src="./media/domeinmodel-intro-class-model.png" alt="Voorbeeld class model">
