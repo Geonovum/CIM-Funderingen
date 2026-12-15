@@ -26,7 +26,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Plaatfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -46,7 +46,7 @@
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Plaatfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -76,10 +76,32 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Plaatfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Plaatfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-ref="32bd0a5d-862e-4068-9615-206b460fb9b0">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Plaatfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="59b50315-27d2-485e-afc5-d61d7cd4cbaf" data-md-kind="Attribuutsoort">
 <h6>vorstrand</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort vorstrand van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie" data-md-ref="1b38b99d-d76c-4f4d-a994-33dc17c4996b">Plaatfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">

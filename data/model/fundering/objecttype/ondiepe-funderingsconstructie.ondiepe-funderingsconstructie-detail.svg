@@ -17,16 +17,9 @@
       <path d="M380.25 266L380.25 142" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
-  <g data-md-element="be2f251f-c173-4e27-821f-af93009e5bab">
-    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
-      <title>⁨«Generalisatie»⁩ (⁨Getrapte funderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
-      <path d="M573.25 774L 573.25,754Q 573.25,749 568.25,749L 385.25,749Q 380.25,749 380.25,744L380.25 368" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
-      <path d="M573.25 774L 573.25,754Q 573.25,749 568.25,749L 385.25,749Q 380.25,749 380.25,744L380.25 368" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
-    </a>
-  </g>
   <g data-md-element="81bc3b07-30fc-454f-9018-5777707a4136">
     <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie">
-      <title>⁨Funderingsconstructie op slieten⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <title>⁨«Generalisatie»⁩ (⁨Funderingsconstructie op slieten⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
       <path d="M174.25 650L 174.25,630Q 174.25,625 179.25,625L 375.25,625Q 380.25,625 380.25,620L380.25 368" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
       <path d="M174.25 650L 174.25,630Q 174.25,625 179.25,625L 375.25,625Q 380.25,625 380.25,620L380.25 368" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
@@ -36,6 +29,13 @@
       <title>⁨Poerenfunderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
       <path d="M573.25 650L 573.25,630Q 573.25,625 568.25,625L 385.25,625Q 380.25,625 380.25,620L380.25 368" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
       <path d="M573.25 650L 573.25,630Q 573.25,625 568.25,625L 385.25,625Q 380.25,625 380.25,620L380.25 368" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+    </a>
+  </g>
+  <g data-md-element="be2f251f-c173-4e27-821f-af93009e5bab">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨Getrapte funderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩</title>
+      <path d="M573.25 774L 573.25,754Q 573.25,749 568.25,749L 385.25,749Q 380.25,749 380.25,744L380.25 368" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-2c866688-99da-4065-9d20-95746d9901fb-triangle-hollow)"/>
+      <path d="M573.25 774L 573.25,754Q 573.25,749 568.25,749L 385.25,749Q 380.25,749 380.25,744L380.25 368" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0">
@@ -69,9 +69,9 @@
       </g>
     </a>
   </g>
-  <g data-md-element="be2f251f-c173-4e27-821f-af93009e5bab">
-    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie">
-      <title>⁨«Generalisatie»⁩ (⁨Getrapte funderingsconstructie⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
+  <g data-md-element="81bc3b07-30fc-454f-9018-5777707a4136">
+    <a href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie">
+      <title>⁨«Generalisatie»⁩ (⁨Funderingsconstructie op slieten⁩ → ⁨Ondiepe funderingsconstructie⁩)</title>
       <g>
         <rect x="338.5" y="405.5" width="83.17" height="20.19" fill="#ffffff"/>
         <text x="340.5" y="418.5" font-size="10.8" fill="#000000" textLength="79.17" lengthAdjust="spacingAndGlyphs">«Generalisatie»</text>

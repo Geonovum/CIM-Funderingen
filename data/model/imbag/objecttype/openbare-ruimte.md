@@ -17,7 +17,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Openbare ruimte</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -59,40 +59,33 @@ Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend forme
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Openbare ruimte</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-ref="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e">ligt in</a>
+Openbare ruimte <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-ref="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e">ligt in</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
+[ 1 ]
 </td>
 <td>
 Een openbare ruimte ligt in een woonplaats.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
-</td>
-<td>
-1</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Openbare ruimte</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_identificatie" data-md-element="28cd01fa-bc88-4479-8a4a-5c912ce81edf" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -125,7 +118,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_naam" data-md-element="3c031247-55be-43dd-903d-92a74f050f0c" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort naam van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -159,10 +152,10 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Openbare ruimte</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-element="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e" data-md-kind="Relatiesoort">
 <h6>ligt in</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort ligt in van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">

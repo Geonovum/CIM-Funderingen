@@ -22,7 +22,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Woonplaats</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -65,10 +65,10 @@ aangewezen woonplaats.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Woonplaats</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_identificatie" data-md-element="8ac84ea5-b21f-466d-bcbb-0479896cffba" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -101,7 +101,7 @@ aangewezen woonplaats.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_naam" data-md-element="0d2fc339-3fcc-4c86-8600-e4228c35df07" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort naam van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">

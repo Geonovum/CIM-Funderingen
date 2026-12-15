@@ -32,7 +32,7 @@ Een funderingsconstructie is van één funderingstype. Een funderingstype is noo
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Funderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_generalisatie_constructie" data-md-element="ec348b98-1130-411f-a9fe-762b4da6656d" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -52,7 +52,7 @@ Een funderingsconstructie is van één funderingstype. Een funderingstype is noo
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Funderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -94,64 +94,59 @@ De hoogte of het niveau ten opzichte van NAP van het hoogste punt of gedeelte va
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Funderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt" data-md-ref="28fda92e-09de-48b4-a1de-34ed5311c98a">draagt</a>
+Funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt" data-md-ref="28fda92e-09de-48b4-a1de-34ed5311c98a">draagt</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
+[ 1..* ]
 </td>
 <td>
 De funderingsconstructie draagt de belastingen van het gerelateerde pand over aan de ondergrond.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
-</td>
-<td>
-1..*</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van" data-md-ref="84b6f96e-a1ea-4f52-ac38-74f441299471">draagt panden van</a>
+Funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van" data-md-ref="84b6f96e-a1ea-4f52-ac38-74f441299471">draagt panden van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
+[ 1 ]
 </td>
 <td>
 De funderingsconstructie draagt de belastingen van panden van de gerelateerde funderingseenheid over aan de ondergrond.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a>
-</td>
-<td>
-1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan" data-md-ref="8337aa3c-7af6-483b-8a29-450e7138799d">is gekoppeld aan</a>
+Funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan" data-md-ref="8337aa3c-7af6-483b-8a29-450e7138799d">is gekoppeld aan</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
+[ 0..* ]
 </td>
 <td>
 De funderingsconstructie is constructief verbonden met de gerelateerde funderingsconstructie, waardoor onderling belastingen kunnen worden overgedragen.</td>
+</tr>
+<tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
+Funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_generalisatie_constructie" data-md-ref="ec348b98-1130-411f-a9fe-762b4da6656d">is specialisatie van</a>
+<a class="link" href="#informatiemodel_nen3610_domein_semantisch_model_objecttype_constructie" data-md-ref="50512610-75a0-4946-88ea-260ecf19cdd7">Constructie (NEN 3610:2022 - Basismodel geo-informatie)</a>
 </td>
 <td>
-0..*</td>
+Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om ter plaatse te functioneren.</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Funderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd" data-md-kind="Attribuutsoort">
 <h6>aanlegniveau</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort aanlegniveau van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -189,7 +184,7 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering" data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052" data-md-kind="Attribuutsoort">
 <h6>bovenkant fundering</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort bovenkant fundering van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -228,10 +223,10 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Funderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt" data-md-element="28fda92e-09de-48b4-a1de-34ed5311c98a" data-md-kind="Relatiesoort">
 <h6>draagt</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort draagt van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -284,7 +279,7 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_draagt_panden_van" data-md-element="84b6f96e-a1ea-4f52-ac38-74f441299471" data-md-kind="Relatiesoort">
 <h6>draagt panden van</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort draagt panden van van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -337,7 +332,7 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan" data-md-element="8337aa3c-7af6-483b-8a29-450e7138799d" data-md-kind="Relatiesoort">
 <h6>is gekoppeld aan</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort is gekoppeld aan van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -423,7 +418,7 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Diepe funderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-element="604f13be-dc28-4c17-8a0b-7e6a3f9f2490" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -443,7 +438,7 @@ De funderingsconstructie is constructief verbonden met de gerelateerde fundering
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Diepe funderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -497,10 +492,32 @@ Niveau van de paalkop ten opzichte van NAP.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Diepe funderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Diepe funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-ref="604f13be-dc28-4c17-8a0b-7e6a3f9f2490">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
+</td>
+<td>
+Constructie die de belastingen van één of meer panden of delen ervan overdraagt aan de ondergrond, van één funderingstype is en als één samenhangend geheel is gerealiseerd.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Diepe funderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_diepte_paalvoeten" data-md-element="a2eb2076-2e19-483e-a47a-457e7eb14c8b" data-md-kind="Attribuutsoort">
 <h6>diepte paalvoeten</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort diepte paalvoeten van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -529,7 +546,7 @@ Niveau van de paalkop ten opzichte van NAP.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_aantal_palen" data-md-element="ef429346-835e-4af8-b41d-3e25545d7b3d" data-md-kind="Attribuutsoort">
 <h6>aantal palen</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort aantal palen van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -571,7 +588,7 @@ Niveau van de paalkop ten opzichte van NAP.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie_attribuutsoort_bovenkant_paalkoppen" data-md-element="6a8016ac-c89a-4d18-b45e-ee6401872849" data-md-kind="Attribuutsoort">
 <h6>bovenkant paalkoppen</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort bovenkant paalkoppen van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -637,7 +654,7 @@ Niveau van de paalkop ten opzichte van NAP.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Houten paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="78ddceac-f03b-4585-8ee6-11f7f921dcd2" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -657,7 +674,7 @@ Niveau van de paalkop ten opzichte van NAP.</td>
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Houten paalfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -747,7 +764,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-ref="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7">materiaal schuifhout</a>
 </td>
 <td>
-</td>
+Het materiaal van het balkje op het langshout bij een Amsterdamse of Rotterdamse houten paalfundering. Bedoeld om het metselwerk op zijn plaats te houden.</td>
 <td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
@@ -759,7 +776,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-ref="23ff14fe-3fab-46de-a521-27dabc4ad8d2">materiaal langshout</a>
 </td>
 <td>
-</td>
+Het materiaal van de balk, veelal gelegen onder een draagmuur, welke het gewicht van de constructie (het bouwwerk) overbrengt op de palen of paaljukken. Langshout komt voor bij de Amsterdamse en de Rotterdamse fundering.</td>
 <td>
 <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_codelijst_materiaal" data-md-ref="188b116d-ac8a-4d0f-afc4-cfb1ec5df051">Materiaal</a>
 </td>
@@ -771,10 +788,32 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Houten paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Houten paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-ref="78ddceac-f03b-4585-8ee6-11f7f921dcd2">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
+</td>
+<td>
+Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Houten paalfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_bovenkant_funderingshout" data-md-element="d992911e-ca26-4939-baae-e4807b5e8256" data-md-kind="Attribuutsoort">
 <h6>bovenkant funderingshout</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort bovenkant funderingshout van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -816,7 +855,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_houtsoort" data-md-element="77610092-cb30-4026-86e9-eb6fd7d6cbe2" data-md-kind="Attribuutsoort">
 <h6>houtsoort</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort houtsoort van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -853,7 +892,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_oplanger" data-md-element="7ef4c72a-2646-41c0-b412-5314e4f1fd67" data-md-kind="Attribuutsoort">
 <h6>oplanger</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort oplanger van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -891,7 +930,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_oplanger" data-md-element="35a22d39-7ff0-4067-8524-ec2d441402c0" data-md-kind="Attribuutsoort">
 <h6>materiaal oplanger</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort materiaal oplanger van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -920,7 +959,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_lengte_oplanger" data-md-element="44ecd98f-ad96-46b3-b5a2-1daa81894630" data-md-kind="Attribuutsoort">
 <h6>lengte oplanger</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort lengte oplanger van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -949,7 +988,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_kesp" data-md-element="4d926ba9-273c-48f8-8391-5b9352f65ec0" data-md-kind="Attribuutsoort">
 <h6>materiaal kesp</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort materiaal kesp van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -986,12 +1025,25 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_schuifhout" data-md-element="f1e0bc00-d2c1-4cdc-b491-0bc915a9cbb7" data-md-kind="Attribuutsoort">
 <h6>materiaal schuifhout</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort materiaal schuifhout van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal schuifhout</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Het materiaal van het balkje op het langshout bij een Amsterdamse of Rotterdamse houten paalfundering. Bedoeld om het metselwerk op zijn plaats te houden.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Schuifhout is over het algemeen van hout, maar bij herstel kan het voorkomen dat het schuifhout van een ander materiaal is.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/schuifhout">https://definities.geostandaarden.nl/fundering/begrip/schuifhout</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -1015,12 +1067,25 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie_attribuutsoort_materiaal_langshout" data-md-element="23ff14fe-3fab-46de-a521-27dabc4ad8d2" data-md-kind="Attribuutsoort">
 <h6>materiaal langshout</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort materiaal langshout van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
 <th>Naam</th>
 <td>materiaal langshout</td>
+</tr>
+<tr data-md-field="definitie" data-md-definition>
+<th>Definitie</th>
+<td>Het materiaal van de balk, veelal gelegen onder een draagmuur, welke het gewicht van de constructie (het bouwwerk) overbrengt op de palen of paaljukken. Langshout komt voor bij de Amsterdamse en de Rotterdamse fundering.</td>
+</tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Langshout is over het algemeen van hout, door funderingsherstel kan het voorkomen dat er een ander materiaal gebruikt is.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="https://definities.geostandaarden.nl/fundering/begrip/langshout">https://definities.geostandaarden.nl/fundering/begrip/langshout</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -1068,7 +1133,7 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Amsterdamse paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-element="6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1083,6 +1148,28 @@ Het materiaal waaruit de kesp van de paalfunderingsconstructie bestaat. </td>
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Amsterdamse paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Amsterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_amsterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-ref="6d75b4cf-713c-46ee-8fa8-5d61ad9f1bac">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
+</td>
+<td>
+Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1114,7 +1201,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Rotterdamse paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-element="55276de7-1afd-4c2c-a0b6-63340a7deb07" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1129,6 +1216,28 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Rotterdamse paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Rotterdamse paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_rotterdamse_paalfunderingsconstructie_generalisatie_houten_paalfunderingsconstructie" data-md-ref="55276de7-1afd-4c2c-a0b6-63340a7deb07">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_houten_paalfunderingsconstructie" data-md-ref="9081da8e-8784-4b3f-9c5e-e158f51ce8cf">Houten paalfunderingsconstructie</a>
+</td>
+<td>
+Houten funderingspalen zijn in de woningbouw gebruikt tot ongeveer 1970. Houten palen zijn gevoelig voor aantasting onder meer door een te lage grondwaterstand.</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1164,7 +1273,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Betonnen paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="a9eda16e-9135-4f7c-8c17-d7953c3be04e" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1184,7 +1293,7 @@ Een Rotterdamse fundering is een type houten paalfundering bestaande uit een gem
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Betonnen paalfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -1214,10 +1323,32 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Betonnen paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Betonnen paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-ref="a9eda16e-9135-4f7c-8c17-d7953c3be04e">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
+</td>
+<td>
+Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Betonnen paalfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype" data-md-element="496f1f91-fabb-42f2-8e75-74da1c14660d" data-md-kind="Attribuutsoort">
 <h6>betontype</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort betontype van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie" data-md-ref="8f012a75-b461-44c0-afd4-63ce4d2de6f1">Betonnen paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1285,7 +1416,7 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Stalen paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="7a9c0014-6e06-4cf5-bfa6-a43a598148db" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1300,6 +1431,28 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Stalen paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Stalen paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-ref="7a9c0014-6e06-4cf5-bfa6-a43a598148db">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
+</td>
+<td>
+Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1336,7 +1489,7 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Ondiepe funderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-element="0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1356,7 +1509,7 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Ondiepe funderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -1386,10 +1539,32 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Ondiepe funderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Ondiepe funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_generalisatie_funderingsconstructie" data-md-ref="0dcb59ab-3e07-4ab9-aa72-cd95ca8ed86d">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a>
+</td>
+<td>
+Constructie die de belastingen van één of meer panden of delen ervan overdraagt aan de ondergrond, van één funderingstype is en als één samenhangend geheel is gerealiseerd.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Ondiepe funderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie_attribuutsoort_betontype" data-md-element="8dc425e2-6743-4638-abc9-95450361948c" data-md-kind="Attribuutsoort">
 <h6>betontype</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort betontype van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1455,7 +1630,7 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Plaatfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="32bd0a5d-862e-4068-9615-206b460fb9b0" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1475,7 +1650,7 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Plaatfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -1505,10 +1680,32 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Plaatfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Plaatfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-ref="32bd0a5d-862e-4068-9615-206b460fb9b0">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Plaatfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="59b50315-27d2-485e-afc5-d61d7cd4cbaf" data-md-kind="Attribuutsoort">
 <h6>vorstrand</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort vorstrand van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_plaatfunderingsconstructie" data-md-ref="1b38b99d-d76c-4f4d-a994-33dc17c4996b">Plaatfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1572,7 +1769,7 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Strokenfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="428eeeb0-772c-43c1-81f0-742921b05f08" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1592,7 +1789,7 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Strokenfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -1622,10 +1819,32 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Strokenfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Strokenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-ref="428eeeb0-772c-43c1-81f0-742921b05f08">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Strokenfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie_attribuutsoort_vorstrand" data-md-element="05278eac-c471-45cc-8ef0-5c39c6b526f3" data-md-kind="Attribuutsoort">
 <h6>vorstrand</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort vorstrand van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_strokenfunderingsconstructie" data-md-ref="178c0149-cd6a-4007-9491-50d330e75a48">Strokenfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1689,7 +1908,7 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Funderingsconstructie op slieten</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie" data-md-element="81bc3b07-30fc-454f-9018-5777707a4136" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1704,6 +1923,28 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Funderingsconstructie op slieten</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Funderingsconstructie op slieten <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingsconstructie_op_slieten_generalisatie_ondiepe_funderingsconstructie" data-md-ref="81bc3b07-30fc-454f-9018-5777707a4136">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1734,7 +1975,7 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Poerenfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="bbb4e6fc-a4c3-4734-adeb-161b1afeeb05" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1749,6 +1990,28 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Poerenfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Poerenfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_poerenfunderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-ref="bbb4e6fc-a4c3-4734-adeb-161b1afeeb05">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -1783,7 +2046,7 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Getrapte funderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-element="be2f251f-c173-4e27-821f-af93009e5bab" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1798,6 +2061,28 @@ Verdiepte rand van een ondiepe funderingsconstructie waarmee een vorstvrij aanle
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Getrapte funderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Getrapte funderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_getrapte_funderingsconstructie_generalisatie_ondiepe_funderingsconstructie" data-md-ref="be2f251f-c173-4e27-821f-af93009e5bab">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_ondiepe_funderingsconstructie" data-md-ref="22eddc3a-cb2d-424e-96d8-57a2847be58f">Ondiepe funderingsconstructie</a>
+</td>
+<td>
+Ondiepe fundering is de wijze van funderen waarbij de krachten uit een fundatieblok of -sloof direct worden overgedragen op de draagkrachtige ondergrond.</td>
+</tr>
 </tbody>
 </table>
 </section>

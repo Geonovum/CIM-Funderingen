@@ -26,7 +26,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Stalen paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="7a9c0014-6e06-4cf5-bfa6-a43a598148db" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -41,6 +41,28 @@
 <td>Nee</td>
 </tr>
 <tbody>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Overzicht relaties van Stalen paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Stalen paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_stalen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-ref="7a9c0014-6e06-4cf5-bfa6-a43a598148db">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
+</td>
+<td>
+Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
+</tr>
 </tbody>
 </table>
 </section>

@@ -26,7 +26,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Betonnen paalfunderingsconstructie</h5>
 <table id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-element="a9eda16e-9135-4f7c-8c17-d7953c3be04e" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -46,7 +46,7 @@
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Betonnen paalfunderingsconstructie</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -76,10 +76,32 @@ Classificatie van beton op basis van de aanwezigheid van wapening.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Overzicht relaties van Betonnen paalfunderingsconstructie</h5>
+<table data-md-summary style="width: 100%">
+<colgroup style="width: 50%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
+<tbody>
+<tr>
+  <th>Relatie</th>
+  <th>Definitie</th>
+</tr>
+<tr>
+<td>
+Betonnen paalfunderingsconstructie <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_generalisatie_diepe_funderingsconstructie" data-md-ref="a9eda16e-9135-4f7c-8c17-d7953c3be04e">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_diepe_funderingsconstructie" data-md-ref="3c98ec2b-97a3-4b6e-abe7-099da2fdcd29">Diepe funderingsconstructie</a>
+</td>
+<td>
+Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section class="notoc">
+<h5>Details attribuutsoorten van Betonnen paalfunderingsconstructie</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie_attribuutsoort_betontype" data-md-element="496f1f91-fabb-42f2-8e75-74da1c14660d" data-md-kind="Attribuutsoort">
 <h6>betontype</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort betontype van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_betonnen_paalfunderingsconstructie" data-md-ref="8f012a75-b461-44c0-afd4-63ce4d2de6f1">Betonnen paalfunderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">

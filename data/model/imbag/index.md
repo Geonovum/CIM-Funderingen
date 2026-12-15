@@ -26,7 +26,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Pand</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -58,7 +58,7 @@ De unieke aanduiding van een pand.</td>
 <td>
 De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
 <td>
-<a class="external-link" href="https://geonovum.github.io/uml-datatypen/#global_class_ISO191072003_GM_Surface"> GM_Surface</a>
+<a class="external-link" href="https://geonovum.github.io/iso-19107-datatypen/#global_class_ISO191072003Spatialschema_GM_Surface"> GM_Surface</a>
 </td>
 <td>
 1..1</td>
@@ -93,10 +93,10 @@ betreffende pand zich bevindt.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Pand</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_identificatie" data-md-element="64ffbd4e-32e0-431d-ab1e-cb862562704f" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -129,7 +129,7 @@ betreffende pand zich bevindt.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_geometrie" data-md-element="74ef49f9-4e10-41e6-a6d5-9a063eda6a7e" data-md-kind="Attribuutsoort">
 <h6>geometrie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort geometrie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -162,7 +162,7 @@ betreffende pand zich bevindt.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_oorspronkelijk_bouwjaar" data-md-element="56ff89e0-d87e-4957-835d-933caa5f864a" data-md-kind="Attribuutsoort">
 <h6>oorspronkelijk bouwjaar</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort oorspronkelijk bouwjaar van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -195,7 +195,7 @@ betreffende pand zich bevindt.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand_attribuutsoort_status" data-md-element="5167cf01-55b4-4c4b-a52b-0077fbc66d46" data-md-kind="Attribuutsoort">
 <h6>status</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort status van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -255,7 +255,7 @@ betreffende pand zich bevindt.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Woonplaats</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -298,10 +298,10 @@ aangewezen woonplaats.</td>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Woonplaats</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_identificatie" data-md-element="8ac84ea5-b21f-466d-bcbb-0479896cffba" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -334,7 +334,7 @@ aangewezen woonplaats.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats_attribuutsoort_naam" data-md-element="0d2fc339-3fcc-4c86-8600-e4228c35df07" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort naam van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -389,7 +389,7 @@ aangewezen woonplaats.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Openbare ruimte</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -431,40 +431,33 @@ Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend forme
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Openbare ruimte</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-ref="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e">ligt in</a>
+Openbare ruimte <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-ref="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e">ligt in</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
+[ 1 ]
 </td>
 <td>
 Een openbare ruimte ligt in een woonplaats.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
-</td>
-<td>
-1</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Openbare ruimte</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_identificatie" data-md-element="28cd01fa-bc88-4479-8a4a-5c912ce81edf" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -497,7 +490,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_attribuutsoort_naam" data-md-element="3c031247-55be-43dd-903d-92a74f050f0c" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort naam van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -531,10 +524,10 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Openbare ruimte</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte_relatiesoort_ligt_in" data-md-element="0094ea86-9f7b-45fa-90b0-8ea4eadaac3e" data-md-kind="Relatiesoort">
 <h6>ligt in</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort ligt in van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -626,7 +619,7 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Nummeraanduiding</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -725,52 +718,42 @@ De fase van de levenscyclus van een nummeraanduiding, waarin de betreffende numm
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Nummeraanduiding</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in" data-md-ref="9501cede-8066-40fb-87ca-2e727da3e12a">ligt in</a>
+Nummeraanduiding <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in" data-md-ref="9501cede-8066-40fb-87ca-2e727da3e12a">ligt in</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
+[ 0..1 ]
 </td>
 <td>
 Een adresseerbaar object ligt in een woonplaats.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_woonplaats" data-md-ref="641c5804-6a95-4525-9187-d3ffcf4a6e08">Woonplaats</a>
-</td>
-<td>
-0..1</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_aan" data-md-ref="13c0a10f-4afb-42df-8d37-6a048065763b">ligt aan</a>
+Nummeraanduiding <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_aan" data-md-ref="13c0a10f-4afb-42df-8d37-6a048065763b">ligt aan</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a>
+[ 1 ]
 </td>
 <td>
 Een adresseerbaar object ligt aan een openbare ruimte.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_openbare_ruimte" data-md-ref="d2be4838-67d8-41ca-a92e-4948d0593865">Openbare ruimte</a>
-</td>
-<td>
-1</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Nummeraanduiding</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_identificatie" data-md-element="ec6d248c-68bb-45e6-a99f-9b750a591874" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -803,7 +786,7 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisnummer" data-md-element="081cb806-502f-4906-9788-329c808b8ba2" data-md-kind="Attribuutsoort">
 <h6>huisnummer</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort huisnummer van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -837,7 +820,7 @@ van een adresseerbaar object toegekende nummering.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisletter" data-md-element="4c9ac52c-a255-4be8-b208-8716aa6070d6" data-md-kind="Attribuutsoort">
 <h6>huisletter</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort huisletter van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -873,7 +856,7 @@ teken.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_huisnummertoevoeging" data-md-element="06fe007e-6385-4b58-8d07-ad60d00fd0d5" data-md-kind="Attribuutsoort">
 <h6>huisnummertoevoeging</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort huisnummertoevoeging van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -909,7 +892,7 @@ huisnummer en huisletter.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_postcode" data-md-element="e0d305ec-cdd2-4990-bf5e-f55a9c2bd707" data-md-kind="Attribuutsoort">
 <h6>postcode</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort postcode van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -944,7 +927,7 @@ huisnummer.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_attribuutsoort_status" data-md-element="2c9614f3-8caf-42f0-8411-a70b56cbbab3" data-md-kind="Attribuutsoort">
 <h6>status</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort status van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -984,10 +967,10 @@ De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</t
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Nummeraanduiding</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_in" data-md-element="9501cede-8066-40fb-87ca-2e727da3e12a" data-md-kind="Relatiesoort">
 <h6>ligt in</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort ligt in van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1070,7 +1053,7 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding_relatiesoort_ligt_aan" data-md-element="13c0a10f-4afb-42df-8d37-6a048065763b" data-md-kind="Relatiesoort">
 <h6>ligt aan</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort ligt aan van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1150,52 +1133,42 @@ Een adresseerbaar object is in de BAG een verblijfsobject, een standplaats of ee
 </table>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Adresseerbaar object</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_nevenadres" data-md-ref="2ec8c6b4-02cf-4aa3-9774-ce0fd48b2f18">heeft als nevenadres</a>
+Adresseerbaar object <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_nevenadres" data-md-ref="2ec8c6b4-02cf-4aa3-9774-ce0fd48b2f18">heeft als nevenadres</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a>
+[ 0..* ]
 </td>
 <td>
 Een adresseerbaar object heeft als nevenadres een nummeraanduiding.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a>
-</td>
-<td>
-0..*</td>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_hoofdadres" data-md-ref="a4aae8c2-e195-420f-9042-a95f811ca773">heeft als hoofdadres</a>
+Adresseerbaar object <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_hoofdadres" data-md-ref="a4aae8c2-e195-420f-9042-a95f811ca773">heeft als hoofdadres</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a>
+[ 1 ]
 </td>
 <td>
 Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_nummeraanduiding" data-md-ref="622791f0-309f-4757-bd97-57d1331f0d44">Nummeraanduiding</a>
-</td>
-<td>
-1</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Adresseerbaar object</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_nevenadres" data-md-element="2ec8c6b4-02cf-4aa3-9774-ce0fd48b2f18" data-md-kind="Relatiesoort">
 <h6>heeft als nevenadres</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort heeft als nevenadres van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object" data-md-ref="639d8900-ff45-42fa-8af3-36e3a3076156">Adresseerbaar object</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1248,7 +1221,7 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object_relatiesoort_heeft_als_hoofdadres" data-md-element="a4aae8c2-e195-420f-9042-a95f811ca773" data-md-kind="Relatiesoort">
 <h6>heeft als hoofdadres</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort heeft als hoofdadres van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object" data-md-ref="639d8900-ff45-42fa-8af3-36e3a3076156">Adresseerbaar object</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1328,7 +1301,7 @@ Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één 
 </table>
 
 <section class="notoc">
-<h5>Overzicht generalisaties</h5>
+<h5>Details generalisaties van Verblijfsobject</h5>
 <table id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_generalisatie_adresseerbaar_object" data-md-element="4ff4c0b2-24b5-431a-8ab3-da36eb4cf612" data-md-kind="Generalisatie" style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
@@ -1348,7 +1321,7 @@ Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één 
 </section>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Verblijfsobject</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -1402,40 +1375,41 @@ De fase van de levenscyclus van een verblijfsobject, waarin het betreffende verb
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Verblijfsobject</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_relatiesoort_maakt_deel_uit_van" data-md-ref="6af1d944-176e-47e9-a78d-a8b1568253ff">maakt deel uit van</a>
+Verblijfsobject <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_relatiesoort_maakt_deel_uit_van" data-md-ref="6af1d944-176e-47e9-a78d-a8b1568253ff">maakt deel uit van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a>
+[ 1..* ]
 </td>
 <td>
 Een verblijfsobject maakt onderdeel uit van een pand.</td>
+</tr>
+<tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_pand" data-md-ref="e053648f-defa-4625-b090-f63609603f40">Pand</a>
+Verblijfsobject <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_generalisatie_adresseerbaar_object" data-md-ref="4ff4c0b2-24b5-431a-8ab3-da36eb4cf612">is specialisatie van</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_adresseerbaar_object" data-md-ref="639d8900-ff45-42fa-8af3-36e3a3076156">Adresseerbaar object</a>
 </td>
 <td>
-1..*</td>
+Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden toegekend</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Verblijfsobject</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_identificatie" data-md-element="a594cef4-dd50-4b99-8175-420b3f2f302d" data-md-kind="Attribuutsoort">
 <h6>identificatie</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort identificatie van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject" data-md-ref="e12cd374-487f-4560-aa1a-a010d3b59345">Verblijfsobject</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1468,7 +1442,7 @@ Een verblijfsobject maakt onderdeel uit van een pand.</td>
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_gebruiksdoel" data-md-element="9a0937ef-ed99-4eb7-82bf-8f04e35c4db1" data-md-kind="Attribuutsoort">
 <h6>gebruiksdoel</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort gebruiksdoel van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject" data-md-ref="e12cd374-487f-4560-aa1a-a010d3b59345">Verblijfsobject</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1511,7 +1485,7 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </section>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_attribuutsoort_status" data-md-element="e9071796-da8f-4573-b354-15fd3e8873ca" data-md-kind="Attribuutsoort">
 <h6>status</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort status van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject" data-md-ref="e12cd374-487f-4560-aa1a-a010d3b59345">Verblijfsobject</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1545,10 +1519,10 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Verblijfsobject</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject_relatiesoort_maakt_deel_uit_van" data-md-element="6af1d944-176e-47e9-a78d-a8b1568253ff" data-md-kind="Relatiesoort">
 <h6>maakt deel uit van</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort maakt deel uit van van <a class="link" href="#informatiemodel_informatiemodel_funderingen_view_imbag_objecttype_verblijfsobject" data-md-ref="e12cd374-487f-4560-aa1a-a010d3b59345">Verblijfsobject</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -1672,7 +1646,7 @@ van een pand kan aannemen.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht waarden</h5>    
+<h5>Overzicht waarden van StatusPand</h5>    
 <table style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 75%"></colgroup>
@@ -1764,7 +1738,7 @@ Pand ten onrechte opgevoerd</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht waarden</h5>    
+<h5>Overzicht waarden van Gebruiksdoel</h5>    
 <table style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 75%"></colgroup>
@@ -1862,7 +1836,7 @@ Niet in dit lid benoemde gebruiksfunctie voor activiteiten waarbij het verblijve
 </table>
 
 <section class="notoc">
-<h5>Overzicht waarden</h5>    
+<h5>Overzicht waarden van StatusNaamgeving</h5>    
 <table style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 75%"></colgroup>
@@ -1907,7 +1881,7 @@ verblijfsobject kan aannemen.</td>
 </table>
 
 <section class="notoc">
-<h5>Overzicht waarden</h5>    
+<h5>Overzicht waarden van StatusVerblijfsobject</h5>    
 <table style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 75%"></colgroup>

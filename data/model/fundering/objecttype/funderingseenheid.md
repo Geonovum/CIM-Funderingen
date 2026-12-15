@@ -26,7 +26,7 @@
 </table>
 
 <section class="notoc">
-<h5>Overzicht attribuutsoorten</h5>
+<h5>Overzicht attribuutsoorten van Funderingseenheid</h5>
 <table data-md-summary style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
@@ -56,40 +56,33 @@
 </section>
 
 <section class="notoc">
-<h5>Overzicht Relatiesoorten</h5>
+<h5>Overzicht relaties van Funderingseenheid</h5>
 <table data-md-summary style="width: 100%">
-<colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 50%"></colgroup>
-<colgroup style="width: 18%"></colgroup>
-<colgroup style="width: 7%"></colgroup>
+<colgroup style="width: 50%"></colgroup>
 <tbody>
 <tr>
-  <th>Naam</th>
+  <th>Relatie</th>
   <th>Definitie</th>
-  <th>Type</th>
-  <th>Kard</th>
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-ref="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0">omvat</a>
+Funderingseenheid <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-ref="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0">omvat</a>
+<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
+[ 1..* ]
 </td>
 <td>
 De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid voor belastingafdracht naar de ondergrond.</td>
-<td>
-<a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_pand" data-md-ref="a38199bc-c88a-4e9a-8bc6-29a45c144251">Pand</a>
-</td>
-<td>
-1..*</td>
 </tr>
 </tbody>
 </table>
 </section>
 
 <section class="notoc">
-<h5>Details attribuutsoorten</h5>
+<h5>Details attribuutsoorten van Funderingseenheid</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_attribuutsoort_naam" data-md-element="42a5b199-06d6-40b2-8ee0-dcccd2a9abf2" data-md-kind="Attribuutsoort">
 <h6>naam</h6>
-<table style="width: 100%">
+<p><strong>Attribuutsoort naam van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
@@ -119,10 +112,10 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 </section>
 
 <section class="notoc">
-<h5>Details Relatiesoorten</h5>
+<h5>Details Relatiesoorten van Funderingseenheid</h5>
 <section class="notoc" id="informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid_relatiesoort_omvat" data-md-element="27cd30aa-7d4f-4b87-8fd6-126d0a428fa0" data-md-kind="Relatiesoort">
 <h6>omvat</h6>
-<table style="width: 100%">
+<p><strong>Relatiesoort omvat van <a class="link" href="#informatiemodel_informatiemodel_funderingen_domein_fundering_objecttype_funderingseenheid" data-md-ref="7a71519c-3e5f-4b5d-b7af-3a6e16a3b55b">Funderingseenheid</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">

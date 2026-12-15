@@ -16,7 +16,7 @@
 </table>
 
 <section class="notoc">
-<h3>Overzicht waarden</h3>    
+<h3>Overzicht waarden van Gebruiksdoel</h3>    
 <table style="width: 100%">
 <colgroup style="width: 25%"></colgroup>
 <colgroup style="width: 75%"></colgroup>
