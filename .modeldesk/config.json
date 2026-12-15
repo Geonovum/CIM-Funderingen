@@ -7,6 +7,9 @@
         "herkomst",
         "herkomstDefinitie",
         "identificatie",
-        "subtype"
+        "subtype",
+        "heeftTijdlijnRegistratie",
+        "indicatieMaterieleHistorie",
+        "indicatieFormeleHistorie"
     ]
 }
