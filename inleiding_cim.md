@@ -17,7 +17,7 @@ Op basis van deze eigenschappen worden panden ingedeeld in een klasse. Deze klas
 
 ### Pandtypen
 
-Pandtype is gedefinieerd als: de classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden. De definitie van het pandtype staat in de context van funderingsinformatie. Panden worden ook op andere manieren getypeerd, zoals bijvoorbeeld met de gebruiksfunctie in de Basisregistratie Adressen en Gebouwen (BAG). De pandtypen in het Informatiemodel Funderingen zijn gebaseerd op het rapport 'Gebouwtypologieën voor bodemdalings- en funderingsrisico’s‘ (TNO, Delft 2026).
+Pandtype is gedefinieerd als: de classificatie van een pand op basis van de bouwkundige verschijningsvorm en de constructieve samenhang met omliggende panden. De definitie van het pandtype staat in de context van funderingsinformatie. Panden worden ook op andere manieren getypeerd, zoals bijvoorbeeld met de gebruiksfunctie in de Basisregistratie Adressen en Gebouwen (BAG). De pandtypen in het Informatiemodel Funderingen zijn gebaseerd op het rapport 'Gebouwtypologieën voor bodemdalings- en funderingsrisico’s' (TNO, Delft 2026).
 
 De gehanteerde pandtypen zijn:
 
@@ -69,7 +69,7 @@ In onderstaande afbeelding zijn de verschillende pandtypen gevisualiseerd rondom
 - De panden p12 t/m p19 vormen visueel een rij. In detail geldt het volgende:
   - Het pand p12 is een appartementsgebouw, constructief verbonden met pand p13.
   - De panden p13 en p14 zijn afzonderlijk van elkaar gerealiseerd, maar zijn constructief met elkaar verbonden.
-  - Het pand p13 is constructief met pand p12 verbonden
+  - Het pand p13 is constructief met pand p12 verbonden.
   - Het pand p14 is constructief met pand p15 verbonden.
   - De panden p15 t/m p17 zijn gelijktijdig gebouwd, delen dragende wanden en rusten op een gemeenschappelijke funderingsconstructie.
   - Het pand p18 staat visueel tegen de panden p17 en p19 aan, maar heeft aan beide kanten een dilatatie; er is geen mandelige muur.
@@ -154,7 +154,7 @@ Als fundering per gevisualiseerd pand geldt:
 - Panden p2 en p3: het deel van de funderingsconstructie fc2-4 dat onder p2 respectievelijk p3 ligt;
 - Pand p4: het deel van de funderingsconstructie fc2-4 dat onder p4 ligt + fc4a.
 
-Voor pandtypen geld het volgende:
+Voor pandtypen geldt het volgende:
 
 - De fundering van een alleenstaand pand bestaat uit de funderingsconstructie waarop het hoofdgedeelte van het pand rust, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen.
 - De fundering van een seriematig rijtjespand bestaat uit een gedeelte van de funderingsconstructie(s) die het pand gemeenschappelijk heeft met de andere panden in de rij, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen. Bij een twee-onder-een-kappand bestaat de fundering uit een gedeelte (meestal de helft) van de funderingsconstructie waarop de hoofdgedeelten van de twee panden rusten, in combinatie met de funderingsconstructies van eventuele aanbouwen die bij het pand horen.
@@ -215,7 +215,7 @@ In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseen
 
 ### Aanbouwen
 
-Als een funderingseenheid uit meerdere panden bestaat en bij één van deze panden wordt een aanbouw gerealiseerd, dan heeft dat geen invloed op de funderingseenheid. Een aanbouw is namelijk onderdeel van een pand en een pand is als geheel onderdeel van een funderingseenheid. Dit sluit ook aan op de praktijk, waarin het niet uitgesloten kan worden dat de aanbouw van een pand invloed heeft op fundering van een ander pand.
+Als een funderingseenheid uit meerdere panden bestaat en bij één van deze panden wordt een aanbouw gerealiseerd, dan heeft dat geen invloed op de funderingseenheid. Een aanbouw is namelijk onderdeel van een pand en een pand is als geheel onderdeel van een funderingseenheid. Dit sluit ook aan op de praktijk, waarin het niet uitgesloten kan worden dat de aanbouw van een pand invloed heeft op de fundering van een ander pand.
 
 Voor de indeling van meerdere panden in één funderingseenheid is geen 100% zekerheid vereist dat belastingen tussen de panden worden overgedragen. Een vermoeden van belastingoverdracht is voldoende. De indeling van panden in funderingseenheden kan voorlopig zijn bepaald op basis van beschikbare informatie. Nader onderzoek kan meer inzicht geven in de daadwerkelijke samenhang en aanleiding geven om een funderingseenheid aan te passen.
 

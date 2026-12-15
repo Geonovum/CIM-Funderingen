@@ -10,7 +10,7 @@ Het informatiemodel kent een aantal vaste elementen. Een begrip van deze element
 
 Een entiteit is een onderscheidend geheel van eigenschappen die samen betekenis hebben. Een entiteit heeft altijd een naam en een definitie. In het informatiemodel herken je entiteiten aan de aanduiding ‘Objecttype’.
 
-Bij de attributen staan de namen van de eigenschappen van een entiteit vermeld. Achter elk attribuut staan de naam van de bijbehorende waardeverzameling (het informatie) en de kardinaliteit. De kardinaliteit wordt alleen vermeld als die afwijkt van 1. In het informatiemodel worden attributen aangeduid met het begrip ‘Attribuutsoort’.
+Bij de attributen staan de namen van de eigenschappen van een entiteit vermeld. Achter elk attribuut staan de naam van de bijbehorende waardeverzameling (het datatype) en de kardinaliteit. De kardinaliteit wordt alleen vermeld als die afwijkt van 1. In het informatiemodel worden attributen aangeduid met het begrip ‘Attribuutsoort’.
 
 Soms zijn meerdere attributen gegroepeerd in een gegevensgroep. De attributen blijven onderdeel van de entiteit, maar de inhoudelijke definitie van de gegevensgroep staat bij de beschrijving van de gegevensgroep. Een gegevensgroep kan bij meerdere entiteiten voorkomen.
 
@@ -26,7 +26,7 @@ Bovenstaand voorbeeld is te lezen als: de entiteit Bepaling bevat één of meer 
 
 ## Gegevensdefinitie
 
-De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens van het registratieobject. Eerst wordt het informatiemodel grafisch weergegeven. Daarna volgen de definities van de entiteiten waaruit het informatie is opgebouwd, inclusief hun eigenschappen: de attributen. De volgende aspecten van de gegevens worden vastgelegd:
+De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens van het registratieobject. Eerst wordt het informatiemodel grafisch weergegeven. Daarna volgen de definities van de entiteiten waaruit het informatiemodel is opgebouwd, inclusief hun eigenschappen: de attributen. De volgende aspecten van de gegevens worden vastgelegd:
 
 * **Type gegeven** Of het gegeven een entiteit, een attribuut of een gegevensgroep is, met in de laatste twee gevallen van welke entiteit het een attribuut is.
 
@@ -42,9 +42,9 @@ De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens
 
 * **Kardinaliteit** De kardinaliteit van een attribuut, wat aangeeft hoe vaak het attribuut moet of mag voorkomen.
 
-* **Indicatie afleidbaar** Aanduiding dat gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten.
+* **Indicatie afleidbaar** Aanduiding dat het gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten.
 
-* **Indicatie indentificerend** Indicatie dat een attribuutsoort het objecttype waar het bij hoort classificeert in (sub)typen.
+* **Indicatie classificerend** Indicatie dat een attribuutsoort het objecttype waar het bij hoort classificeert in (sub)typen.
 
 * **Supertype** Een algemener objecttype waarvan een of meer subtypen de eigenschappen en relaties erven. Een supertype beschrijft de gemeenschappelijke kenmerken van de onderliggende subtypen.
 
@@ -52,7 +52,7 @@ De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens
 
 * **Unidirectioneel** een relatie tussen twee objecttypen die slechts in één richting navigeerbaar is. Dit betekent dat vanuit het ene objecttype naar het andere objecttype kan worden genavigeerd, maar niet andersom.
 
-* **Aggregatietype** Aanduiding of het objecttype die de eigenaar is van een relatie het doel van relatie ziet als een samenstellend deel dat bij het objecttype hoort en wat de type van die samenstellingsrelatie is. Toegestane waarden zijn compositie, gedeeld en geen.
+* **Aggregatietype** Aanduiding of het objecttype dat de eigenaar is van een relatie het doel van de relatie ziet als een samenstellend deel dat bij het objecttype hoort en wat het type van die samenstellingsrelatie is. Toegestane waarden zijn compositie, gedeeld en geen.
 
 * **Bron** het objecttype van waaruit de relatie wordt gelegd.
  
