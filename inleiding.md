@@ -36,9 +36,10 @@ Een goede beschrijving geeft antwoord op deze vragen:
 
 Dit alles leg je vast in een informatiemodel. Zo kunnen mensen én machines de informatie begrijpen, beheren en uitwisselen.
 
-![Figuur 1 - Wat beschrijft een informatiemodel](media/waarom_informatiemodel_2.png)
-
-*Figuur 1 – Wat beschrijft een informatiemodel (Geonovum, 2024)*
+<figure>
+	<img src="./media/waarom_informatiemodel.png" alt="Wat beschrijft een informatiemodel (Geonovum 2024)"/>
+	<figcaption>"Wat beschrijft een informatiemodel (Geonovum 2024)</figcaption>
+</figure>
 
 ### Vier beschouwingsniveaus
 
@@ -58,9 +59,10 @@ Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het 
 
 Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere keten: van het inwinnen en registreren van gegevens, tot het analyseren, visualiseren, ontsluiten en gebruiken ervan. Het informatiemodel legt in die keten het **WAT** vast.
 
-![Informatiemodel in de keten](media/informatiemodel_keten_2.png)
-
-*Figuur 2 – Informatiemodel in de keten*
+<figure>
+	<img src="./media/informatiemodel_keten_2.png" alt="Informatiemodel in de keten"/>
+	<figcaption>"Informatiemodel in de keten</figcaption>
+</figure>
 
 **Wat moet het informatiemodel funderingen bevatten?**
 
