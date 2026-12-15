@@ -38,7 +38,7 @@ Een **seriematig rijtjespand** is een pand dat deel uitmaakt van een gehele reek
 
 - gelijktijdige bouw;
 - gedeelde dragende wanden met naastgelegen panden;
-- een of meer gezamenlijke funderingsconstructies;
+- een of meer gemeenschappelijke funderingsconstructies;
 - grotendeels uniforme bouwkundige kenmerken.
 
 Om deze redenen worden dergelijke panden vaak gezamenlijk beschouwd in funderingsonderzoeken en risicomodellen. Voorbeelden van seriematige rijtjespanden zijn rijtjes met twee eindwoningen en één of meerdere tussenwoningen en al dan niet geschakelde twee-onder-één-kapwoningen.
@@ -71,7 +71,7 @@ In onderstaande afbeelding zijn de verschillende pandtypen gevisualiseerd rondom
   - De panden p13 en p14 zijn afzonderlijk van elkaar gerealiseerd, maar zijn constructief met elkaar verbonden.
   - Het pand p13 is constructief met pand p12 verbonden
   - Het pand p14 is constructief met pand p15 verbonden.
-  - De panden p15 t/m p17 zijn gelijktijdig gebouwd, delen dragende wanden en rusten op een gezamenlijke funderingsconstructie.
+  - De panden p15 t/m p17 zijn gelijktijdig gebouwd, delen dragende wanden en rusten op een gemeenschappelijke funderingsconstructie.
   - Het pand p18 staat visueel tegen de panden p17 en p19 aan, maar heeft aan beide kanten een dilatatie; er is geen mandelige muur.
   - Het pand p19 staat visueel tegen pand p18 aan, maar ertussen is een dilatatie aanwezig; er is geen mandelige muur.
   - Als pandtypen gelden:
@@ -175,21 +175,21 @@ Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. In dat 
 
 Daarnaast worden de volgende meer complexe situaties onderscheiden, die achtereenvolgens worden toegelicht:
 
-- gezamenlijke funderingsconstructie;
-- gezamenlijke draagconstructies in de bovenbouw;
+- verbonden funderingsconstructies;
+- verbonden draagconstructies in de bovenbouw;
 - aan elkaar gebouwd zonder dilatatie;
 - aanbouwen.
 
-### Gezamenlijke funderingsconstructie
+### Verbonden funderingsconstructies
 
 Bij een funderingseenheid van meerdere panden kan er samenhang bestaan doordat funderingsconstructies die bij verschillende panden horen, aan elkaar zijn verbonden. In onderstaande afbeelding vormen de panden p1, p2 en p3 samen een funderingseenheid omdat de funderingsconstructie van pand p2 zowel aan die van pand p1 als aan die van pand p3 middels inbalking is verbonden.
 
 <figure>
-	<img src="./media/funderingseenheid_gezamenlijke_funderingsconstructie.png" alt="Visualisatie funderingseenheid op basis van gezamenlijke funderingsconstructie"/>
-	<figcaption>Funderingseenheid op basis van gezamenlijke funderingsconstructie.</figcaption>
+	<img src="./media/funderingseenheid_verbonden_funderingsconstructies.png" alt="Visualisatie funderingseenheid op basis van verbonden funderingsconstructies"/>
+	<figcaption>Funderingseenheid op basis van verbonden funderingsconstructies.</figcaption>
 </figure>
 
-### Gezamenlijke draagconstructies in bovenbouw
+### Verbonden draagconstructies in bovenbouw
 
 Samenhang kan bestaan doordat een pand gebruikmaakt van de (bovenbouw van de) draagconstructie van een ander pand. Een draagconstructie bestaat uit dragende onderdelen die belastingen van een pand afvoeren naar de fundering. Als een pand gebruikmaakt van de draagconstructie van een ander pand, kunnen belastingen daardoor gedeeltelijk via de fundering van dat andere pand aan de ondergrond worden overgedragen.
 
@@ -198,8 +198,8 @@ Wanneer een pand is ingebalkt in de draagconstructie van een ander pand, is het 
 In onderstaande afbeelding vormen de panden p1 en p2 samen een funderingseenheid omdat balken van de draagconstructie van pand p2 ingebalkt zijn in de draagconstructie van pand p1, waardoor pand p2 gedeeltelijk rust op de fundering van pand p1.
 
 <figure>
-	<img src="./media/funderingseenheid_gezamenlijke_draagconstructies_bovenbouw.png" alt="Visualisatie funderingseenheid op basis van gezamenlijke draagconstructies in bovenbouw"/>
-	<figcaption>Funderingseenheid op basis van gezamenlijke draagconstructies in bovenbouw.</figcaption>
+	<img src="./media/funderingseenheid_verbonden_draagconstructies_bovenbouw.png" alt="Visualisatie funderingseenheid op basis van verbonden draagconstructies in bovenbouw"/>
+	<figcaption>Funderingseenheid op basis van verbonden draagconstructies in bovenbouw.</figcaption>
 </figure>
 
 ### Aaneengebouwd zonder dilatatie
