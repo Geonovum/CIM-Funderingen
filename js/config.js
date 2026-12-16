@@ -5,7 +5,7 @@ let respecConfig = {
   // TODO: title is verplicht! Neem hieronder de titel van het document op
   title: "Conceptueel Informatiemodel Funderingen",
   //-- specStatus is verplicht! (activeer 1 van de volgende)
-   specStatus: "wv",                 // Werkversie
+  specStatus: "wv",                 // Werkversie
   //specStatus: "cv",               // Consultatieversie
   //specStatus: "vv",               // Versie ter vaststelling
   //specStatus: "def",              // Vastgestelde versie
@@ -35,17 +35,17 @@ let respecConfig = {
   //-- TODO shortName is verplicht! (komt in de URL: kies logische afkorting)
   //-- Regel: shortName mag geen hoofdletters bevatten.
   shortName: "cim-fun",
-  
+
   //edDraftURI = De URI van de draft version. Deze wordt automatisch afgeleid van de github URI; maar kan hier overschreven worden. 
-	//edDraftURI: ["https://geonovum.github.io", "/", "shortName"],
+  //edDraftURI: ["https://geonovum.github.io", "/", "shortName"],
 
   //-- publishDate is verplicht. Als je werkversie gekozen hebt  dan pakt Respec
   //-- de pushdate maar de publishDate is nog steeds verplicht.
   publishDate: "2026-02-09",
-  
+
   //-- publishVersion is verplicht. Hij mag wel leeg zijn [], maar niet de lege string zijn "".
   publishVersion: [],
- 
+
   //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! 
   //previousPublishDate: "2014-05-01",
   //previousMaturity: "CV",
@@ -68,26 +68,26 @@ let respecConfig = {
   //-- vul in: per auteur: name:, company:, companyURL: 
   authors:
     [
-  {
+      {
         name: "Jacob Vos",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       },
-  {
+      {
         name: "Mats Braster",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       },
-   {
+      {
         name: "Pano Maria",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
       },
-	{
+      {
         name: "Jan Wiersma",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
-	},
+      },
     ],
 
   // TODO: Vul de github URL in.
@@ -110,7 +110,7 @@ let respecConfig = {
   // - Voeg dan pas hieronder toe.
   // - Zie handleiding: https://geonovum.github.io/handleiding-tooling/ReSpec/ReSpec-onderdelen/#bibliografie
   //
-  localBiblio: 
+  localBiblio:
   {
     MIM12: {
       id: "MIM12",
@@ -126,6 +126,13 @@ let respecConfig = {
       diagramBacklinks: true,
       hoverCards: true,
       layout: true,
-    },
+      linkRewrite: {
+        bases: [{
+          fromBase: 'https://definities.geostandaarden.nl/',
+          toBase: 'https://staging-definities.geostandaarden.nl/'
+        }],
+        fields: ['begrip'],   // optional; without it, links in all property values
+      }
+    }
   },
 };
