@@ -1,4 +1,4 @@
-<h2 id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving" data-md-element="eac4d24b-3a17-4f78-bbfd-88586bb149fb" data-md-kind="Enumeratie">StatusNaamgeving</h2>
+<h2 id="informatiemodel_conceptueel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving" data-md-element="eac4d24b-3a17-4f78-bbfd-88586bb149fb" data-md-kind="Enumeratie">StatusNaamgeving</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
@@ -25,13 +25,13 @@
   <th>Waarde</th>
   <th>Definitie</th>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_uitgegeven" data-md-element="8af669fa-eb30-4785-ba7f-66579a101218" data-md-kind="Enumeratiewaarde">
+<tr id="informatiemodel_conceptueel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_uitgegeven" data-md-element="8af669fa-eb30-4785-ba7f-66579a101218" data-md-kind="Enumeratiewaarde">
 <td>
 Naamgeving uitgegeven</td>
 <td>
 Naam is uitgegeven door bevoegd gezag.</td>
 </tr>
-<tr id="informatiemodel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_ingetrokken" data-md-element="92be1f51-a039-44b4-bfaa-7fe69fd7f1c3" data-md-kind="Enumeratiewaarde">
+<tr id="informatiemodel_conceptueel_informatiemodel_funderingen_view_imbag_enumeratie_status_naamgeving_enumeratiewaarde_naamgeving_ingetrokken" data-md-element="92be1f51-a039-44b4-bfaa-7fe69fd7f1c3" data-md-kind="Enumeratiewaarde">
 <td>
 Naamgeving ingetrokken</td>
 <td>

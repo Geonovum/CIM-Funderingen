@@ -1,4 +1,4 @@
-<h2 id="informatiemodel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-element="2102c5fa-bbbc-4708-913b-3a802d9e644c" data-md-kind="Primitief datatype">AN</h2>
+<h2 id="informatiemodel_conceptueel_informatiemodel_funderingen_view_imbag_primitief_datatype_an" data-md-element="2102c5fa-bbbc-4708-913b-3a802d9e644c" data-md-kind="Primitief datatype">AN</h2>
 
 <table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
