@@ -129,7 +129,7 @@ let respecConfig = {
       linkRewrite: {
         bases: [{
           fromBase: 'https://definities.geostandaarden.nl/',
-          toBase: 'https://staging-definities.geostandaarden.nl/'
+          toLink: 'https://staging-definities.geostandaarden.nl/fundering/nl/page/?uri={iri}',
         }],
         fields: ['begrip'],   // optional; without it, links in all property values
       }
