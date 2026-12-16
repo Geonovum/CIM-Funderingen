@@ -4,17 +4,17 @@ Steeds meer gebouwen in Nederland hebben of krijgen funderingsschade. Dat komt d
 
 De Nationale Aanpak Funderingen (NAF) is een gezamenlijke aanpak van het Rijk, gemeenten, provincies, waterschappen, kennisinstellingen en marktpartijen. Deze aanpak moet eraan bijdragen dat woningeigenaren veilig en toekomstbestendig kunnen wonen. De Nationale Aanpak Funderingen brengt partijen samen. Door kennis te delen en te zorgen voor duidelijke en betrouwbare informatie bij funderingsproblemen, ondersteunen we eigenaren. Schade wordt hierdoor eerder herkend en kan effectiever worden aangepakt. Woningen moeten veilig en toekomstbestendig zijn en onze buurten leefbaar.
 
-## Doel van het informatiemodel
+## Doel van het Informatiemodel Funderingen
 
-Binnen de NAF is een deelopdracht het opstellen van het informatiemodel Funderingen. Het doel van het informatiemodel is het realiseren van een gemeenschappelijke semantische basis. Dat maakt het mogelijk voor overheden, kennisinstellingen, marktpartijen en andere betrokken organisaties om funderingsgegevens op een consistente en vergelijkbare manier te interpreteren en gebruiken.
+Binnen de NAF wordt gewerkt aan het Informatiemodel Funderingen. Het doel van het informatiemodel is het realiseren van een gemeenschappelijke semantische basis. Dat maakt het mogelijk voor overheden, kennisinstellingen, marktpartijen en andere betrokken organisaties om funderingsgegevens op een consistente en vergelijkbare manier te interpreteren en gebruiken.
 
-Het model legt vast welke gegevens over funderingen relevant zijn, wat deze gegevens betekenen en hoe zij onderling samenhangen. Binnen een andere deelopdracht wordt een risicomodel ontwikkeld door TNO/Deltares. Daarmee worden de risico’s op funderingsschade bepaald. Het informatiemodel ondersteunt het risicomodel door de benodigde funderingsgegevens te beschrijven en herleidbaar te maken.  
+Het model legt vast welke gegevens over funderingen relevant zijn, wat deze gegevens betekenen en hoe zij onderling samenhangen. Tegelijkertijd ontwikkelen TNO en Deltares binnen een andere deelopdracht een risicomodel om de risico’s op funderingsschade te bepalen. Het Informatiemodel Funderingen ondersteunt het risicomodel door duidelijk vast te leggen welke funderingsgegevens nodig zijn en waar deze vandaan komen.  
 
-Het informatiemodel ondersteunt het combineren van gegevens uit verschillende bronnen voor risicoanalyses en andere toepassingen binnen de funderingsopgave. We sluiten zoveel mogelijk aan bij bestaande registraties en standaarden, zoals de BAG en de BRO. Dit doen we om te voorkomen dat gegevens opnieuw worden gedefinieerd of vastgelegd. Het informatiemodel Funderingen beschrijft de betekenis en samenhang van de gegevens en staat los van de technische inrichting van een landelijke informatievoorziening.
+Het informatiemodel ondersteunt het combineren van gegevens uit verschillende bronnen voor risicoanalyses en andere toepassingen binnen de funderingsopgave. We sluiten zoveel mogelijk aan bij bestaande registraties en standaarden, zoals de BAG en de BRO. Dit doen we om te voorkomen dat gegevens opnieuw worden gedefinieerd of vastgelegd. Het informatiemodel beschrijft dus wat de gegevens betekenen en hoe ze samenhangen, maar niet hoe de landelijke informatievoorziening technisch wordt ingericht.
 
 ## Scope
 
-De scope van het informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader [TO DO: Link maken] zijn de begrippen, definities en de relaties beschreven en vastgelegd.
+De scope van het Informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader [TO DO: Link maken] zijn de begrippen, definities en de relaties beschreven en vastgelegd.
 
 De huidige kern van het informatiemodel is gericht op de benodigde informatie voor de risicomodellering. Het model wordt hierna uitgebreid met andere thema’s en domeinen, zoals informatie die voortkomt uit de risicomodellering, onderzoek, monitoring en herstelrapportages.
 
@@ -43,7 +43,10 @@ Dit alles leg je vast in een informatiemodel. Zo kunnen mensen én machines de i
 
 ### Vier beschouwingsniveaus
 
-Bij het modelleren van een domein werk je op verschillende niveaus. Van "wat betekent dit begrip?" tot "hoe sla ik dit op in een database?". Het Metamodel Informatie Modellering onderscheidt 4 niveaus:
+Om ervoor te zorgen dat informatiemodellen in Nederland goed op elkaar aansluiten, is het Metamodel Informatie Modellering (MIM) ontwikkeld. Dit biedt een gemeenschappelijke aanpak voor het maken van informatiemodellen.
+Bij het maken van een informatiemodel kijk je op verschillende manieren naar informatie. Bijvoorbeeld naar de betekenis van begrippen, maar ook naar hoe je gegevens uiteindelijk opslaat in een database.
+
+Het Metamodel Informatie Modellering (MIM) onderscheidt 4 niveaus:
 
 1. **Model van begrippen** - Beschrijft de begrippen binnen een domein en hun onderlinge relaties.
 
@@ -53,7 +56,7 @@ Bij het modelleren van een domein werk je op verschillende niveaus. Van "wat bet
 
 1. **Technisch model** - Beschrijft de structuur van de technologie waarmee informatie wordt opgeslagen of uitgewisseld. Sterk afhankelijk van de gebruikte opslagtechnologie.
 
-Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het begrippenkader Funderingen is niveau 1. Dit document is het conceptueel informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening.
+Niveaus 1 en 2 zijn het belangrijkst voor de *beschrijving* van informatie. Het Begrippenkader Funderingen is niveau 1. Dit document is het conceptueel Informatiemodel Funderingen op niveau 2. Niveaus 3 en 4 zijn nodig voor de *bouw* van de uiteindelijke voorziening.
 
 ## Het informatiemodel in de keten
 
@@ -64,9 +67,9 @@ Een informatiemodel staat niet op zichzelf. Het maakt deel uit van een bredere k
 	<figcaption>Informatiemodel in de keten.</figcaption>
 </figure>
 
-**Wat moet het informatiemodel funderingen bevatten?**
+**Wat moet het Informatiemodel Funderingen bevatten?**
 
-Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het informatiemodel Funderingen moet bevatten. Geonovum heeft een gedetailleerde inventarisatie gedaan van de informatiebehoefte van de betrokken belanghebbenden. Het Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0 (Geonovum 2026) bevat de resultaten en is de basis voor het informatiemodel Funderingen.
+Het rapport *Olifant onder de Kamer* (ABD, 2025) beschrijft op hoofdlijnen welke gegevens het Informatiemodel Funderingen moet bevatten. Geonovum heeft een gedetailleerde inventarisatie gedaan van de informatiebehoefte van de betrokken belanghebbenden. Het Adviesrapport Informatiemodellering Funderingen Fase 1 v1.0 (Geonovum 2026) bevat de resultaten en is de basis voor het Informatiemodel Funderingen.
 
 Het informatiemodel gaat 3 soorten informatie bevatten:
 
@@ -78,7 +81,7 @@ Het informatiemodel gaat 3 soorten informatie bevatten:
 
 ## Uitgangspunten en ontwerpprincipes
 
-Bij de ontwikkeling van het informatiemodel Funderingen hanteren we de volgende ontwerpprincipes:
+Bij de ontwikkeling van het Informatiemodel Funderingen hanteren we de volgende ontwerpprincipes:
 
 - **Modellering volgens MIM en UML** - Het informatiemodel modelleren we volgens het Metamodel Informatie Modellering (MIM). Voor de grafische weergave van het model gebruiken we UML (Unified Modeling Language).
 
