@@ -21,7 +21,7 @@ Bovenstaand voorbeeld is te lezen als: de entiteit Bepaling bevat één of meer 
 
 ## Gegevensdefinitie
 
-De gegevensdefinitie vormt de basis van de catalogus en beschrijft alle gegevens van het registratieobject. Eerst wordt het informatiemodel grafisch weergegeven. Daarna volgen de definities van de entiteiten waaruit het informatiemodel is opgebouwd, inclusief hun eigenschappen: de attributen. De volgende aspecten van de gegevens worden vastgelegd:
+De gegevensdefinitie vormt de basis van het informatiemodel en beschrijft alle gegevens van de objecten. Eerst wordt het informatiemodel grafisch weergegeven. Daarna volgen de definities van de entiteiten waaruit het informatiemodel is opgebouwd, inclusief hun eigenschappen: de attributen. De volgende aspecten van de gegevens worden vastgelegd:
 
 * **Type gegeven** Of het gegeven een entiteit, een attribuut of een gegevensgroep is, met in de laatste twee gevallen van welke entiteit het een attribuut is.
 
