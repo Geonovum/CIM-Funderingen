@@ -1,6 +1,6 @@
-# Inleiding op informatiemodel funderingen
+# Inleiding op Informatiemodel Funderingen
 
-Dit hoofdstuk beschrijft de belangrijkste concepten en uitgangspunten van het Informatiemodel Funderingen en de onderlinge samenhang daartussen. Onderdelen zijn de typering van panden, het onderscheid tussen een fundering en een funderingsconstructie en het groeperen van panden in funderingseenheden. Aan de hand van voorbeelden wordt verduidelijkt hoe deze concepten worden toegepast bij het vastleggen en uitwisselen van funderingsinformatie.
+In dit hoofdstuk leggen we de belangrijkste onderdelen van het Informatiemodel Funderingen uit en laten we zien hoe ze met elkaar samenhangen. Onderdelen zijn de typering van panden, het onderscheid tussen een fundering en een funderingsconstructie en het groeperen van panden in funderingseenheden. Met voorbeelden laten we zien hoe deze onderdelen worden gebruikt om funderingsinformatie vast te leggen en uit te wisselen.
 
 ## Pand
 
@@ -8,10 +8,10 @@ Dit hoofdstuk beschrijft de belangrijkste concepten en uitgangspunten van het In
 
 Voor het modelleren van funderingsrisico’s worden panden geclassificeerd op bouwvorm en constructie. Hierbij zijn de volgende eigenschappen van belang:
 
-- het type van een pand;
-- de aan- of afwezigheid van ondergrondse ruimten;
-- het aantal bouwlagen;
-- overige relevante bouwkundige kenmerken.
+- Het type van een pand;
+- De aan- of afwezigheid van ondergrondse ruimten;
+- Het aantal bouwlagen;
+- Overige relevante bouwkundige kenmerken.
 
 Op basis van deze eigenschappen worden panden ingedeeld in een klasse. Deze klassen zijn van belang om het verwachte gedrag van funderingen te voorspellen. De klasse wordt de gebouwtypologie van het pand genoemd.
 
@@ -21,34 +21,34 @@ Pandtype is gedefinieerd als: de classificatie van een pand op basis van de bouw
 
 De gehanteerde pandtypen zijn:
 
-- alleenstaand pand;
-- seriematig rijtjespand;
-- niet-seriematig rijtjespand.
+- Alleenstaand pand;
+- Seriematig rijtjespand;
+- Niet-seriematig rijtjespand.
 
 Ieder pand wordt geclassificeerd in één pandtype. De classificatie van een pand als seriematig of niet-seriematig rijtjespand geeft een indicatie van de mogelijke onderlinge beïnvloeding van funderingen. Uit deze classificatie kan niet worden afgeleid of en in welke mate panden daadwerkelijk elkaars fundering beïnvloeden.
 
 Van constructieve verbondenheid in de context van funderingsaanpak is in ieder geval sprake wanneer:
 
-- panden gebouwd zijn op dezelfde funderingsconstructie(s);
-- panden door inbalking met elkaar verbonden zijn, ongeacht welk pand gebruikmaakt van de funderingsconstructie en/of de draagconstructie van het andere pand.
+- Panden gebouwd zijn op dezelfde funderingsconstructie(s);
+- Panden door inbalking met elkaar verbonden zijn, ongeacht welk pand gebruikmaakt van de funderingsconstructie en/of de draagconstructie van het andere pand.
 
 Een **alleenstaand pand** is een pand dat niet constructief is verbonden met een ander pand. Hiervoor wordt ook de term ‘vrijstaand’ gebruikt. Risico's en funderingsproblemen zijn beperkt tot het betreffende pand zelf. Ze zijn niet afhankelijk van aangrenzende constructies. Voorbeelden van alleenstaande panden zijn vrijstaande eengezinswoningen, vrijstaande appartementsgebouwen en flatgebouwen.
 
 Een **seriematig rijtjespand** is een pand dat deel uitmaakt van een gehele reeks van twee of meer aan elkaar verbonden panden die in één project zijn gerealiseerd. Hiervoor wordt ook de term ‘repeterend’ gebruikt. Veelvoorkomende kenmerken van seriematige rijtjespanden zijn:
 
-- gelijktijdige bouw;
-- gedeelde dragende wanden met naastgelegen panden;
-- een of meer gemeenschappelijke funderingsconstructies;
-- grotendeels uniforme bouwkundige kenmerken.
+- Gelijktijdige bouw;
+- Gedeelde dragende wanden met naastgelegen panden;
+- Een of meer gemeenschappelijke funderingsconstructies;
+- Grotendeels uniforme bouwkundige kenmerken.
 
 Om deze redenen worden dergelijke panden vaak gezamenlijk beschouwd in funderingsonderzoeken en risicomodellen. Voorbeelden van seriematige rijtjespanden zijn rijtjes met twee eindwoningen en één of meerdere tussenwoningen en al dan niet geschakelde twee-onder-één-kapwoningen.
 
 Een **niet-seriematig rijtjespand** is een pand dat deel uitmaakt van een gehele reeks van twee of meer aan elkaar verbonden panden die niet in één project zijn gerealiseerd. Hiervoor wordt ook de term ‘heterogeen’ gebruikt. De panden in de rij zijn bouwkundig niet uniform. Kenmerkende verschillen zijn:
 
-- breedte en hoogte;
-- bouwjaar;
-- draagconstructie;
-- funderingsconstructie.
+- Breedte en hoogte;
+- Bouwjaar;
+- Draagconstructie;
+- Funderingsconstructie.
 
 De constructieve verbondenheid tussen de panden kan ertoe leiden dat zij elkaars fundering beïnvloeden. Voorbeelden van niet-seriematige rijtjespanden zijn historische binnenstedelijke pandenrijen, zoals grachtenpanden. In veel gevallen zijn er mandelige muren aanwezig.
 
@@ -91,9 +91,9 @@ Een funderingsconstructie wordt als één geheel beschouwd op basis van de wijze
 
 Een funderingsconstructie heeft één funderingstype. Een funderingstype is nooit een hybride oftewel gemengd type. Als een pand op verschillende manieren is gefundeerd, is er sprake van meerdere funderingsconstructies, elk van een homogeen type. Een paar voorbeelden:
 
-- het hoofdgebouw is op palen gefundeerd en de aangebouwde garage heeft een strokenfundering;
-- het pand is op palen gefundeerd maar onder de kelder ligt een plaatfundering;
-- een dijkhuis heeft aan de dijkzijde een getrapte fundering en is verder op palen gefundeerd.
+- Het hoofdgebouw is op palen gefundeerd en de aangebouwde garage heeft een strokenfundering;
+- Het pand is op palen gefundeerd maar onder de kelder ligt een plaatfundering;
+- Een dijkhuis heeft aan de dijkzijde een getrapte fundering en is verder op palen gefundeerd.
 
 Een funderingsconstructie draagt de belastingen over aan de ondergrond van:
 
@@ -133,8 +133,8 @@ De afbakening van een fundering wordt niet strikt geometrisch bepaald op basis v
 
 Als een pand een aanbouw heeft met een eigen funderingsconstructie, dan omvat de fundering van het pand:
 
-- de funderingsconstructie die onder het hoofdgedeelte van het pand ligt;
-- de funderingsconstructie van die aanbouw.
+- De funderingsconstructie die onder het hoofdgedeelte van het pand ligt;
+- De funderingsconstructie van die aanbouw.
 
 **Pand op gemeenschappelijke funderingsconstructie**
 
@@ -175,10 +175,10 @@ Een funderingseenheid bestaat in een eenvoudige situatie uit één pand. In dat 
 
 Daarnaast worden de volgende meer complexe situaties onderscheiden, die achtereenvolgens worden toegelicht:
 
-- verbonden funderingsconstructies;
-- verbonden draagconstructies in de bovenbouw;
-- aan elkaar gebouwd zonder dilatatie;
-- aanbouwen.
+- Verbonden funderingsconstructies;
+- Verbonden draagconstructies in de bovenbouw;
+- Aan elkaar gebouwd zonder dilatatie;
+- Aanbouwen.
 
 ### Verbonden funderingsconstructies
 
@@ -227,7 +227,7 @@ Voor pandtypen geldt het volgende:
 
 ## Relatie met informatiemodel BAG
 
-In het informatiemodel Funderingen staat het objecttype ‘Pand’ centraal. Dit objecttype is overgenomen uit het informatiemodel van de Basisregistratie Adressen en Gebouwen (IMBAG). Het begrip ‘Pand’ heeft in dit informatiemodel dan ook dezelfde betekenis als in het IMBAG. Het informatiemodel Funderingen heeft betrekking op panden met minstens één verblijfsobject met het gebruiksdoel ‘woonfunctie’. Zowel de verblijfsobjecten als de gebruiksdoelen worden geregistreerd in de BAG.
+In het Informatiemodel Funderingen staat het objecttype ‘Pand’ centraal. Dit objecttype is overgenomen uit het informatiemodel van de Basisregistratie Adressen en Gebouwen (IMBAG). Het begrip ‘Pand’ heeft in dit informatiemodel dan ook dezelfde betekenis als in het IMBAG. Het informatiemodel Funderingen heeft betrekking op panden met minstens één verblijfsobject met het gebruiksdoel ‘woonfunctie’. Zowel de verblijfsobjecten als de gebruiksdoelen worden geregistreerd in de BAG.
 
 Niet alle BAG-gegevens zijn relevant voor de funderingsaanpak. Daarom is alleen een selectie van gegevensdefinities uit het IMBAG opgenomen. Deze staan beschreven in paragraaf [View IMBAG](#informatiemodel_informatiemodel_funderingen_view_imbag).
 
