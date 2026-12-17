@@ -24,7 +24,7 @@ Als je gegevens wilt verzamelen, registreren of uitwisselen, moet je eerst besch
 
 Een goede beschrijving geeft antwoord op deze vragen:
 
-- **Waarover gaat de informatie?** Denk aan een persoon of een gebouw. We noemen dit *objecten* — de onderwerpen van gesprek.
+- **Waarover gaat de informatie?** Denk aan een persoon of een gebouw. We noemen dit *objecten*: de onderwerpen van gesprek.
 
 - **Hoe zijn die objecten gemodelleerd?** Als zogenaamde *informatieobjecten*.
 
