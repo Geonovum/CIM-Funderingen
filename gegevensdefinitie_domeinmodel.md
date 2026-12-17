@@ -45,10 +45,6 @@ De gegevensdefinitie vormt de basis van het informatiemodel en beschrijft alle g
 
 * **Mixin** Een objecttype dat wordt gebruikt om gemeenschappelijke eigenschappen en relaties aan andere objecttypen toe te kennen via overerving, zonder dat het noodzakelijk een zelfstandige categorie objecten vertegenwoordigt. Een mixin is vooral bedoeld voor het hergebruik van gemeenschappelijke kenmerken bij verschillende objecttypen.
 
-* **Unidirectioneel** een relatie tussen twee objecttypen die slechts in één richting navigeerbaar is. Dit betekent dat vanuit het ene objecttype naar het andere objecttype kan worden genavigeerd, maar niet andersom.
-
-* **Aggregatietype** Aanduiding of het objecttype dat de eigenaar is van een relatie het doel van de relatie ziet als een samenstellend deel dat bij het objecttype hoort en wat het type van die samenstellingsrelatie is. Toegestane waarden zijn compositie, gedeeld en geen.
-
 * **Bron** het objecttype van waaruit de relatie wordt gelegd.
  
 * **Doel** het objecttype waarnaar de relatie verwijst.
