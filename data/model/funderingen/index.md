@@ -259,7 +259,7 @@ Een funderingsconstructie is van één funderingstype. Een funderingstype is noo
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-ref="191af0b0-d133-42b6-b9a8-2b87089098bd">aanlegniveau</a>
+<a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_onderkant_funderingsconstructie" data-md-ref="191af0b0-d133-42b6-b9a8-2b87089098bd">onderkant funderingsconstructie</a>
 </td>
 <td>
 Niveau van de onderkant van het diepstliggende funderingselement van de funderingsconstructie ten opzichte van NAP.</td>
@@ -271,7 +271,7 @@ Niveau van de onderkant van het diepstliggende funderingselement van de funderin
 </tr>
 <tr>
 <td>
-<a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering" data-md-ref="8affa587-5add-4e7c-b1b8-9cd2a78f0052">bovenkant fundering</a>
+<a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_funderingsconstructie" data-md-ref="8affa587-5add-4e7c-b1b8-9cd2a78f0052">bovenkant funderingsconstructie</a>
 </td>
 <td>
 Niveau van de bovenkant van het hoogstliggende funderingselement van de funderingsconstructie ten opzichte van NAP.</td>
@@ -336,23 +336,27 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 
 <section class="notoc">
 <h5>Details attribuutsoorten van Funderingsconstructie</h5>
-<section class="notoc" id="informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau" data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd" data-md-kind="Attribuutsoort">
-<h6>aanlegniveau</h6>
-<p><strong>Attribuutsoort aanlegniveau van <a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
+<section class="notoc" id="informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_onderkant_funderingsconstructie" data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd" data-md-kind="Attribuutsoort">
+<h6>onderkant funderingsconstructie</h6>
+<p><strong>Attribuutsoort onderkant funderingsconstructie van <a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
 <th>Naam</th>
-<td>aanlegniveau</td>
+<td>onderkant funderingsconstructie</td>
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Niveau van de onderkant van het diepstliggende funderingselement van de funderingsconstructie ten opzichte van NAP.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Bij een ondiepe funderingsconstructie is dit het aanlegniveau, bij een diepe funderingsconstructie het paalpuntniveau.</td>
+</tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/id/begrip/aanlegniveau">https://definities.geostandaarden.nl/fundering/id/begrip/aanlegniveau</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/id/begrip/onderkant_funderingsconstructie">https://definities.geostandaarden.nl/fundering/id/begrip/onderkant_funderingsconstructie</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -360,7 +364,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -384,14 +388,14 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tbody>
 </table>
 </section>
-<section class="notoc" id="informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering" data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052" data-md-kind="Attribuutsoort">
-<h6>bovenkant fundering</h6>
-<p><strong>Attribuutsoort bovenkant fundering van <a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
+<section class="notoc" id="informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_funderingsconstructie" data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052" data-md-kind="Attribuutsoort">
+<h6>bovenkant funderingsconstructie</h6>
+<p><strong>Attribuutsoort bovenkant funderingsconstructie van <a class="link" href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie" data-md-ref="9c0db91c-3fd9-422c-ba0c-461e5758aefc">Funderingsconstructie</a></strong></p><table style="width: 100%">
 <colgroup style="width: 30%"></colgroup>
 <colgroup style="width: 70%"></colgroup>
 <tr data-md-field="naam">
 <th>Naam</th>
-<td>bovenkant fundering</td>
+<td>bovenkant funderingsconstructie</td>
 </tr>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
@@ -400,7 +404,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <tr data-md-field="begrip">
 <th>Begrip</th>
 <td>
-<a href="https://definities.geostandaarden.nl/fundering/id/begrip/aanleghoogte">https://definities.geostandaarden.nl/fundering/id/begrip/aanleghoogte</a></td>
+<a href="https://definities.geostandaarden.nl/fundering/id/begrip/bovenkant_funderingsconstructie">https://definities.geostandaarden.nl/fundering/id/begrip/bovenkant_funderingsconstructie</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -408,7 +412,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -455,7 +459,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -464,14 +468,6 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -506,13 +502,18 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <th>Definitie</th>
 <td>De funderingsconstructie draagt de belastingen van panden van de gerelateerde funderingseenheid over aan de ondergrond.</td>
 </tr>
+<tr data-md-field="toelichting">
+<th>Toelichting</th>
+<td>Deze relatie wordt afgeleid uit andere relaties. Dit gebeurt als volgt. Eerst wordt aan de hand van de relatie &#39;Funderingsconstructie draagt Pand&#39; bepaald welke panden (één of meer) de funderingsconstructie draagt. Vervolgens wordt aan de hand van de relatie &#39;Funderingseenheid omvat Pand&#39; bepaald tot welke funderingseenheid deze panden behoren. Hieruit volgt dat de funderingsconstructie panden van die funderingseenheid draagt.
+Een funderingsconstructie draagt uitsluitend panden die tot dezelfde funderingseenheid behoren. Het is dus niet toegestaan dat een funderingsconstructie panden draagt die bij verschillende funderingseenheden horen.</td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -521,14 +522,6 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -569,7 +562,7 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -578,14 +571,6 @@ Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -1133,7 +1118,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1181,7 +1166,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1224,7 +1209,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1328,7 +1313,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -1380,7 +1365,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2037,7 +2022,7 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2258,7 +2243,7 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2680,7 +2665,7 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -2727,7 +2712,7 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2736,14 +2721,6 @@ De funderingseenheid omvat het gerelateerde pand als onderdeel van een eenheid v
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -2849,7 +2826,7 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2858,14 +2835,6 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -2912,7 +2881,7 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -2921,14 +2890,6 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>

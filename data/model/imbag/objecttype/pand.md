@@ -151,7 +151,7 @@ betreffende pand zich bevindt.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -190,7 +190,11 @@ betreffende pand zich bevindt.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Bij het initieel opvoeren van een PAND wordt door de gemeente een reële inschatting gemaakt van het waarschijnlijke bouwjaar van het PAND. Bij het bouwkundig gereed opleveren van het PAND wordt deze waarde in voorkomende gevallen aangepast. Indien in latere jaren wijzigingen aan een pand worden aangebracht, leidt dit niet tot wijziging van het bouwjaar.</td>
+<td>Bij het initieel opvoeren van een PAND wordt door de gemeente een reële inschatting gemaakt van het waarschijnlijke bouwjaar van het PAND. Bij het bouwkundig gereed opleveren van het PAND wordt deze waarde in voorkomende gevallen aangepast. Indien in latere jaren wijzigingen aan een pand worden aangebracht, leidt dit niet tot wijziging van het bouwjaar.
+
+Funderingspecifieke informatie:
+
+Ten aanzien van de nauwkeurigheid van bouwjaren worden tolerantiegrenzen gehanteerd. Zie hiervoor de Catalogus Basisregistratie Adressen en Gebouwen. Vooral bij zeer oude panden kan het onmogelijk zijn om het bouwjaar binnen die tolerantiegrenzen te bepalen. In die gevallen wordt het bouwjaar zo goed mogelijk geschat.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -198,7 +202,7 @@ betreffende pand zich bevindt.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -238,7 +242,11 @@ betreffende pand zich bevindt.</td>
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel daadwerkelijk aanwezige panden, als nog tot stand te brengen en verdwenen panden. Om het onderscheid tussen de stadia in de levenscyclus van het pand te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
+<td>De basisregistratie adressen en gebouwen bevat gegevens over zowel daadwerkelijk aanwezige panden, als nog tot stand te brengen en verdwenen panden. Om het onderscheid tussen de stadia in de levenscyclus van het pand te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.
+
+Funderingspecifieke informatie:
+
+De status van een pand is mede bepalend of een pand relevant is in het kader van bijvoorbeeld risicomodellering of funderingsonderzoek. Onder andere panden in de status &#39;Bouwvergunning verleend&#39; en &#39;Pand gesloopt&#39; vallen buiten scope. Zie de Catalogus Basisregistratie Adressen en Gebouwen voor de lijst met pandstatussen.</td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -246,7 +254,7 @@ betreffende pand zich bevindt.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>

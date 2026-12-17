@@ -56,8 +56,8 @@
     <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">
       <title>⁨«Relatiesoort» is gekoppeld aan⁩ (⁨Funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
       <desc>⁨Funderingsconstructie⁩: ⁨0..*⁩; ⁨Funderingsconstructie⁩: ⁨0..*⁩</desc>
-      <path d="M583.75 81L 546.75,81Q 541.75,81 541.75,86L 541.75,206Q 541.75,211 546.75,211L 647.75,211Q 652.75,211 652.75,206L652.75 142" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ff0403b6-f55c-47ad-8a72-86dba97b029d-triangle-filled)"/>
-      <path d="M583.75 81L 546.75,81Q 541.75,81 541.75,86L 541.75,206Q 541.75,211 546.75,211L 647.75,211Q 652.75,211 652.75,206L652.75 142" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
+      <path d="M564.75 81L 533.75,81Q 528.75,81 528.75,86L 528.75,206Q 528.75,211 533.75,211L 635.75,211Q 640.75,211 640.75,206L640.75 142" fill="none" stroke="#4b5563" stroke-width="1" marker-end="url(#md-ff0403b6-f55c-47ad-8a72-86dba97b029d-triangle-filled)"/>
+      <path d="M564.75 81L 533.75,81Q 528.75,81 528.75,86L 528.75,206Q 528.75,211 533.75,211L 635.75,211Q 640.75,211 640.75,206L640.75 142" fill="none" stroke="#4b5563" stroke-width="10" visibility="hidden" pointer-events="stroke"/>
     </a>
   </g>
   <g data-md-element="a9eda16e-9135-4f7c-8c17-d7953c3be04e">
@@ -118,43 +118,43 @@
     <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_relatiesoort_is_gekoppeld_aan">
       <title>⁨«Relatiesoort» is gekoppeld aan⁩ (⁨Funderingsconstructie⁩ → ⁨Funderingsconstructie⁩)</title>
       <g>
-        <rect x="551.5" y="192.5" width="90.72" height="36.38" fill="#ffffff"/>
-        <text x="560.25" y="205.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
-        <text x="553.5" y="221.69" font-size="10.8" fill="#000000" textLength="86.72" lengthAdjust="spacingAndGlyphs">is gekoppeld aan</text>
+        <rect x="539" y="192.5" width="90.72" height="36.38" fill="#ffffff"/>
+        <text x="547.75" y="205.5" font-size="10.8" fill="#000000" textLength="73.2" lengthAdjust="spacingAndGlyphs">«Relatiesoort»</text>
+        <text x="541" y="221.69" font-size="10.8" fill="#000000" textLength="86.72" lengthAdjust="spacingAndGlyphs">is gekoppeld aan</text>
       </g>
       <g>
-        <text x="564.75" y="66" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+        <text x="546" y="66" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
       </g>
       <g>
-        <text x="625" y="154" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
+        <text x="612.5" y="154" font-size="10.8" fill="#000000" textLength="18.17" lengthAdjust="spacingAndGlyphs">0..*</text>
       </g>
     </a>
   </g>
   <g data-md-element="9c0db91c-3fd9-422c-ba0c-461e5758aefc">
     <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie">
       <title>Funderingsconstructie</title>
-      <rect x="583.75" y="20" width="280" height="122" rx="2" fill="#f5f7fd"/>
-      <rect x="584.25" y="20.5" width="279" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
-      <rect x="584.75" y="21" width="278" height="47.5" fill="#4f73cc"/>
-      <line x1="584.75" y1="68" x2="862.75" y2="68" stroke="#4f73cc" stroke-width="1"/>
-      <text x="686.8" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
-      <text x="626.75" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="194" lengthAdjust="spacingAndGlyphs">Funderingsconstructie</text>
-      <text x="592.75" y="88.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
+      <rect x="565" y="20" width="305.45" height="122" rx="2" fill="#f5f7fd"/>
+      <rect x="565.5" y="20.5" width="304.45" height="121" rx="1.5" fill="none" stroke="#4f73cc" stroke-width="1"/>
+      <rect x="566" y="21" width="303.45" height="47.5" fill="#4f73cc"/>
+      <line x1="566" y1="68" x2="869.45" y2="68" stroke="#4f73cc" stroke-width="1"/>
+      <text x="680.77" y="37" font-size="12" font-weight="300" fill="#ffffff" textLength="73.91" lengthAdjust="spacingAndGlyphs">«Objecttype»</text>
+      <text x="620.72" y="58" font-size="18" font-weight="500" fill="#ffffff" textLength="194" lengthAdjust="spacingAndGlyphs">Funderingsconstructie</text>
+      <text x="574" y="88.5" font-size="12" font-weight="300" fill="#000000" textLength="88.02" lengthAdjust="spacingAndGlyphs">«Attribuutsoort»</text>
     </a>
     <g data-md-element="191af0b0-d133-42b6-b9a8-2b87089098bd">
-      <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau">
-        <title>aanlegniveau</title>
-        <text x="592.75" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="90.56" lengthAdjust="spacingAndGlyphs">aanlegniveau</text>
-        <text x="683.31" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="691.78" y="107.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+      <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_onderkant_funderingsconstructie">
+        <title>onderkant funderingsconstructie</title>
+        <text x="574" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="223.89" lengthAdjust="spacingAndGlyphs">onderkant funderingsconstructie</text>
+        <text x="797.89" y="107.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="806.36" y="107.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
       </a>
     </g>
     <g data-md-element="8affa587-5add-4e7c-b1b8-9cd2a78f0052">
-      <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering">
-        <title>bovenkant fundering</title>
-        <text x="592.75" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="141.08" lengthAdjust="spacingAndGlyphs">bovenkant fundering</text>
-        <text x="733.83" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
-        <text x="742.3" y="127.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
+      <a href="#informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_funderingsconstructie">
+        <title>bovenkant funderingsconstructie</title>
+        <text x="574" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="225.81" lengthAdjust="spacingAndGlyphs">bovenkant funderingsconstructie</text>
+        <text x="799.81" y="127.5" font-size="14" font-weight="600" fill="#000000" textLength="4.47" lengthAdjust="spacingAndGlyphs">:</text>
+        <text x="808.28" y="127.5" font-size="14" fill="#000000" textLength="53.17" lengthAdjust="spacingAndGlyphs">Decimal</text>
       </a>
     </g>
   </g>

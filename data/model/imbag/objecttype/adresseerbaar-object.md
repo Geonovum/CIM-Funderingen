@@ -75,7 +75,7 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -84,14 +84,6 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..1</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -132,7 +124,7 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -141,14 +133,6 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..1</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -389,7 +373,7 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -436,7 +420,7 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -483,7 +467,7 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -492,14 +476,6 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>

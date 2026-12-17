@@ -302,7 +302,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -350,7 +350,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -393,7 +393,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -497,7 +497,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -549,7 +549,7 @@ Funderingsconstructie die de belasting via palen overbrengt in diepere lagen.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>

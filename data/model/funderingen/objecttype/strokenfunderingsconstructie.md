@@ -191,7 +191,7 @@ Funderingsconstructie waarbij de funderingselementen de krachten direct, zonder 
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>

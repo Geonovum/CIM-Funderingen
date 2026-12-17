@@ -1,6 +1,6 @@
 {
   "convention": "1",
-  "generatedFrom": "4b857fb3-1fdb-4ce1-aa92-9038c277ad07",
+  "generatedFrom": "1bfcdaca-8feb-4ff4-a8fb-8f85cec0e5ae",
   "elements": [
     {
       "id": "5aa4923a-6258-4e7b-8bba-ae7192501e3a",
@@ -92,9 +92,9 @@
     },
     {
       "id": "191af0b0-d133-42b6-b9a8-2b87089098bd",
-      "anchor": "informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_aanlegniveau",
+      "anchor": "informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_onderkant_funderingsconstructie",
       "path": "data/model/funderingen/objecttype/funderingsconstructie.md",
-      "title": "aanlegniveau",
+      "title": "onderkant funderingsconstructie",
       "kind": "Attribuutsoort",
       "refs": [],
       "diagrams": [
@@ -107,9 +107,9 @@
     },
     {
       "id": "8affa587-5add-4e7c-b1b8-9cd2a78f0052",
-      "anchor": "informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_fundering",
+      "anchor": "informatiemodel_conceptueel_informatiemodel_funderingen_domein_funderingen_objecttype_funderingsconstructie_attribuutsoort_bovenkant_funderingsconstructie",
       "path": "data/model/funderingen/objecttype/funderingsconstructie.md",
-      "title": "bovenkant fundering",
+      "title": "bovenkant funderingsconstructie",
       "kind": "Attribuutsoort",
       "refs": [],
       "diagrams": [

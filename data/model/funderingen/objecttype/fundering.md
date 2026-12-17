@@ -78,7 +78,7 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -87,14 +87,6 @@ De fundering heeft de gerelateerde funderingsconstructie geheel of gedeeltelijk 
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -141,7 +133,7 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -150,14 +142,6 @@ Met deze relatie wordt alleen aangegeven dát een funderingsconstructie geheel o
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>1..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>

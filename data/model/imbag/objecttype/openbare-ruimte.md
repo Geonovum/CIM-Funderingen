@@ -153,7 +153,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -200,7 +200,7 @@ Een openbare ruimte ligt in een woonplaats.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -209,14 +209,6 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>

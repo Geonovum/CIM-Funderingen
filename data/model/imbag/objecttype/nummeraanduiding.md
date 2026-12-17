@@ -14,7 +14,17 @@
 </tr>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
-<td>Nummeraanduidingen kunnen alleen worden toegekend aan als zodanig aangewezen adresseerbare objecttypen. De thans aangewezen adresseerbare objecttypen zijn verblijfsobjecten, standplaatsen en ligplaatsen. Zie paragraaf 10.2 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Nummeraanduiding.</td>
+<td>Nummeraanduidingen kunnen alleen worden toegekend aan als zodanig aangewezen adresseerbare objecttypen. De thans aangewezen adresseerbare objecttypen zijn verblijfsobjecten, standplaatsen en ligplaatsen. Zie paragraaf 10.2 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Nummeraanduiding.
+
+Funderingspecifieke informatie:
+
+Ieder verblijfsobject heeft een adres. Een adres in de BAG is een combinatie van een woonplaats, een openbare ruimte (bijv. een bepaalde straat) en een nummeraanduiding (bijv. het huisnummer 11b).
+
+Ieder verblijfsobject heeft één hoofdadres en kan één of meer nevenadressen hebben.
+
+Welke panden bij een adres (nummeraanduiding) horen, kan worden bepaald door na te gaan aan welke verblijfsobjecten (= adresseerbare objecten) een adres is gekoppeld, en van welke panden die verblijfsobjecten deel uitmaken.
+
+Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verblijfsobjecten (= adresseerbare objecten) deel uitmaken van dat pand, en welke adressen (nummeraanduidingen) gekoppeld zijn aan die verblijfsobjecten.</td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
@@ -224,7 +234,7 @@ van een adresseerbaar object toegekende nummering.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -270,7 +280,7 @@ teken.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -316,7 +326,7 @@ huisnummer en huisletter.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -361,7 +371,7 @@ huisnummer.</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -412,7 +422,7 @@ De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</t
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="type">
 <th>Type</th>
@@ -453,25 +463,13 @@ De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</t
 <th>Definitie</th>
 <td>Een adresseerbaar object ligt in een woonplaats.</td>
 </tr>
-<tr data-md-field="toelichting">
-<th>Toelichting</th>
-<td>Funderingspecifieke informatie:
-
-Ieder verblijfsobject heeft een adres. Een adres in de BAG is een combinatie van een woonplaats, een openbare ruimte (bijv. een bepaalde straat) en een nummeraanduiding (bijv. het huisnummer 11b).
-
-Ieder verblijfsobject heeft één hoofdadres en kan één of meer nevenadressen hebben.
-
-Welke panden bij een adres (nummeraanduiding) horen, kan worden bepaald door na te gaan aan welke verblijfsobjecten (= adresseerbare objecten) een adres is gekoppeld, en van welke panden die verblijfsobjecten deel uitmaken.
-
-Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verblijfsobjecten (= adresseerbare objecten) deel uitmaken van dat pand, en welke adressen (nummeraanduidingen) gekoppeld zijn aan die verblijfsobjecten.</td>
-</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -480,14 +478,6 @@ Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verb
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
@@ -546,7 +536,7 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 </tr>
 <tr data-md-field="heeftTijdlijnGeldigheid">
 <th>Heeft tijdlijn geldigheid</th>
-<td>Nee</td>
+<td>Ja</td>
 </tr>
 <tr data-md-field="kardinaliteit">
 <th>Kardinaliteit</th>
@@ -555,14 +545,6 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 <tr data-md-field="kardinaliteitRelatieBron">
 <th>Kardinaliteit relatie bron</th>
 <td>0..*</td>
-</tr>
-<tr data-md-field="unidirectioneel">
-<th>Unidirectioneel</th>
-<td>Ja</td>
-</tr>
-<tr data-md-field="aggregatietype">
-<th>Aggregatietype</th>
-<td>Geen</td>
 </tr>
 <tr data-md-field="indicatieAfleidbaar">
 <th>Indicatie afleidbaar</th>
