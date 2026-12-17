@@ -14,7 +14,7 @@ Het informatiemodel ondersteunt het combineren van gegevens uit verschillende br
 
 ## Scope
 
-De scope van het Informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader [TO DO: Link maken] zijn de begrippen, definities en de relaties beschreven en vastgelegd.
+De scope van het Informatiemodel Funderingen is de informatie over funderingen van panden met een woonfunctie. Het bevat zowel kenmerken van de fundering zelf als de relevante context waarin deze informatie betekenis krijgt. Bijvoorbeeld de relatie met panden en funderingseenheden, de typering en groepering van panden en de herkomst en kwaliteit van funderingsgegevens. In het bijbehorende begrippenkader [Geonovum: Fundering](https://definities.geostandaarden.nl/fundering/) zijn de begrippen, definities en de relaties beschreven en vastgelegd.
 
 De huidige kern van het informatiemodel is gericht op de benodigde informatie voor de risicomodellering. Het model wordt hierna uitgebreid met andere thema’s en domeinen, zoals informatie die voortkomt uit de risicomodellering, onderzoek, monitoring en herstelrapportages.
 
