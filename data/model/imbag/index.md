@@ -218,7 +218,9 @@ betreffende pand zich bevindt.</td>
 
 Funderingspecifieke informatie:
 
-Ten aanzien van de nauwkeurigheid van bouwjaren worden tolerantiegrenzen gehanteerd. Zie hiervoor de Catalogus Basisregistratie Adressen en Gebouwen. Vooral bij zeer oude panden kan het onmogelijk zijn om het bouwjaar binnen die tolerantiegrenzen te bepalen. In die gevallen wordt het bouwjaar zo goed mogelijk geschat.</td>
+Ten aanzien van de nauwkeurigheid van bouwjaren worden tolerantiegrenzen gehanteerd. Zie hiervoor de Catalogus Basisregistratie Adressen en Gebouwen. Vooral bij zeer oude panden kan het onmogelijk zijn om het bouwjaar binnen die tolerantiegrenzen te bepalen. In die gevallen wordt het bouwjaar zo goed mogelijk geschat.
+
+In de meeste gevallen weerspiegelt het bouwjaar van het pand de leeftijd van de funderingsconstructie(s) ervan. Het kan echter voorkomen dat een pand wordt gesloopt en dat op de funderingsconstructie(s) ervan een nieuw pand wordt gerealiseerd. In zo&#39;n geval zegt het bouwjaar bij het pand niets over de leeftijd van de funderingsconstructie(s).</td>
 </tr>
 <tr data-md-field="begrip">
 <th>Begrip</th>
