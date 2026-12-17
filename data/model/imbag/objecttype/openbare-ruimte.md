@@ -16,6 +16,11 @@
 <th>Toelichting</th>
 <td>Als openbare ruimte worden onder meer aangemerkt wegen, water, spoorbanen en landschappelijke gebieden. Zie paragraaf 10.3 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Openbare ruimte.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/OpenbareRuimte">http://bag.basisregistraties.overheid.nl/id/concept/OpenbareRuimte</a></td>
+</tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
 <td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig aangewezen openbare ruimten op het Nederlands grondgebied. Nieuwe openbare ruimten worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de openbare ruimte als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde openbare ruimten in de zin van artikel 2, tweede lid, onderdeel b, sub 4 van de wet. De gegevens over openbare ruimten blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de openbare ruimte als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over openbare ruimten die voor 1 juli 2009 zijn ingetrokken.</td>
@@ -104,6 +109,11 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een openbare ruimte.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -146,6 +156,11 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend formeel gemeentelijk besluit.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Naam">http://bag.basisregistraties.overheid.nl/id/concept/Naam</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

@@ -12,6 +12,11 @@
 <td>Een aanduiding van alle waarden die de status van een
 verblijfsobject kan aannemen.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>

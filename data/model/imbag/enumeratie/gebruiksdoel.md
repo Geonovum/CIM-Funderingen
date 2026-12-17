@@ -11,6 +11,11 @@
 <th>Definitie</th>
 <td>Een categorisering waarmee het gebruiksdoel van een object kan worden verbijzonderd.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel">http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>

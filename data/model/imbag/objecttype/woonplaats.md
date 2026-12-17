@@ -87,6 +87,11 @@ aangewezen woonplaats.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een woonplaats, zoals opgenomen in de landelijke woonplaatsentabel.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -134,6 +139,11 @@ aangewezen woonplaats.</td>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
 <td>Het maximale aantal te gebruiken tekens voor een benaming is tachtig. Het verdient aanbeveling te streven naar korte benamingen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Naam">http://bag.basisregistraties.overheid.nl/id/concept/Naam</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

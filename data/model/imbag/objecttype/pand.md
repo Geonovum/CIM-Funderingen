@@ -16,6 +16,11 @@
 <th>Toelichting</th>
 <td>Zie paragraaf 10.6 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Pand.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Pand">http://bag.basisregistraties.overheid.nl/id/concept/Pand</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -102,6 +107,11 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een pand.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -144,6 +154,11 @@ betreffende pand zich bevindt.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Geometrie">http://bag.basisregistraties.overheid.nl/id/concept/Geometrie</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -196,6 +211,11 @@ Funderingspecifieke informatie:
 
 Ten aanzien van de nauwkeurigheid van bouwjaren worden tolerantiegrenzen gehanteerd. Zie hiervoor de Catalogus Basisregistratie Adressen en Gebouwen. Vooral bij zeer oude panden kan het onmogelijk zijn om het bouwjaar binnen die tolerantiegrenzen te bepalen. In die gevallen wordt het bouwjaar zo goed mogelijk geschat.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/OorspronkelijkBouwjaar">http://bag.basisregistraties.overheid.nl/id/concept/OorspronkelijkBouwjaar</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -247,6 +267,11 @@ betreffende pand zich bevindt.</td>
 Funderingspecifieke informatie:
 
 De status van een pand is mede bepalend of een pand relevant is in het kader van bijvoorbeeld risicomodellering of funderingsonderzoek. Onder andere panden in de status &#39;Bouwvergunning verleend&#39; en &#39;Pand gesloopt&#39; vallen buiten scope. Zie de Catalogus Basisregistratie Adressen en Gebouwen voor de lijst met pandstatussen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

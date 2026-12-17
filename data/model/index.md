@@ -3140,6 +3140,11 @@ Beton zonder wapening.</td>
 <th>Toelichting</th>
 <td>Zie paragraaf 10.6 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Pand.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Pand">http://bag.basisregistraties.overheid.nl/id/concept/Pand</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -3226,6 +3231,11 @@ betreffende pand zich bevindt.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een pand.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -3268,6 +3278,11 @@ betreffende pand zich bevindt.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>De minimaal tweedimensionale geometrische representatie van het bovenzicht van de omtrekken van een pand.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Geometrie">http://bag.basisregistraties.overheid.nl/id/concept/Geometrie</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -3320,6 +3335,11 @@ Funderingspecifieke informatie:
 
 Ten aanzien van de nauwkeurigheid van bouwjaren worden tolerantiegrenzen gehanteerd. Zie hiervoor de Catalogus Basisregistratie Adressen en Gebouwen. Vooral bij zeer oude panden kan het onmogelijk zijn om het bouwjaar binnen die tolerantiegrenzen te bepalen. In die gevallen wordt het bouwjaar zo goed mogelijk geschat.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/OorspronkelijkBouwjaar">http://bag.basisregistraties.overheid.nl/id/concept/OorspronkelijkBouwjaar</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -3371,6 +3391,11 @@ betreffende pand zich bevindt.</td>
 Funderingspecifieke informatie:
 
 De status van een pand is mede bepalend of een pand relevant is in het kader van bijvoorbeeld risicomodellering of funderingsonderzoek. Onder andere panden in de status &#39;Bouwvergunning verleend&#39; en &#39;Pand gesloopt&#39; vallen buiten scope. Zie de Catalogus Basisregistratie Adressen en Gebouwen voor de lijst met pandstatussen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -3495,6 +3520,11 @@ aangewezen woonplaats.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een woonplaats, zoals opgenomen in de landelijke woonplaatsentabel.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -3542,6 +3572,11 @@ aangewezen woonplaats.</td>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
 <td>Het maximale aantal te gebruiken tekens voor een benaming is tachtig. Het verdient aanbeveling te streven naar korte benamingen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Naam">http://bag.basisregistraties.overheid.nl/id/concept/Naam</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -3594,6 +3629,11 @@ aangewezen woonplaats.</td>
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
 <td>Als openbare ruimte worden onder meer aangemerkt wegen, water, spoorbanen en landschappelijke gebieden. Zie paragraaf 10.3 Catalogus BAG 2018 voor de interpretatie van de definitie van het objecttype Openbare ruimte.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/OpenbareRuimte">http://bag.basisregistraties.overheid.nl/id/concept/OpenbareRuimte</a></td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
@@ -3683,6 +3723,11 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <th>Definitie</th>
 <td>De unieke aanduiding van een openbare ruimte.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -3725,6 +3770,11 @@ Een openbare ruimte ligt in een woonplaats.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een naam die aan een openbare ruimte is toegekend in een daartoe strekkend formeel gemeentelijk besluit.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Naam">http://bag.basisregistraties.overheid.nl/id/concept/Naam</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -3858,6 +3908,11 @@ Ieder verblijfsobject heeft één hoofdadres en kan één of meer nevenadressen 
 Welke panden bij een adres (nummeraanduiding) horen, kan worden bepaald door na te gaan aan welke verblijfsobjecten (= adresseerbare objecten) een adres is gekoppeld, en van welke panden die verblijfsobjecten deel uitmaken.
 
 Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verblijfsobjecten (= adresseerbare objecten) deel uitmaken van dat pand, en welke adressen (nummeraanduidingen) gekoppeld zijn aan die verblijfsobjecten.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Nummeraanduiding">http://bag.basisregistraties.overheid.nl/id/concept/Nummeraanduiding</a></td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
@@ -4017,6 +4072,11 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <th>Toelichting</th>
 <td>Elke nummeraanduiding waarvan gegevens zijn opgenomen in de basisregistratie adressen en gebouwen, wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -4060,6 +4120,11 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <th>Definitie</th>
 <td>Een door of namens het gemeentebestuur ten aanzien
 van een adresseerbaar object toegekende nummering.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisnummer">http://bag.basisregistraties.overheid.nl/id/concept/Huisnummer</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4107,6 +4172,11 @@ van een adresseerbaar object toegekende toevoeging
 aan een huisnummer in de vorm van een alfanumeriek
 teken.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisletter">http://bag.basisregistraties.overheid.nl/id/concept/Huisletter</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -4153,6 +4223,11 @@ van een adresseerbaar object toegekende nadere
 toevoeging aan een huisnummer of een combinatie van
 huisnummer en huisletter.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisnummertoevoeging">http://bag.basisregistraties.overheid.nl/id/concept/Huisnummertoevoeging</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -4197,6 +4272,11 @@ huisnummer en huisletter.</td>
 <td>De door PostNL vastgestelde code behorende bij een
 bepaalde combinatie van een straatnaam en een
 huisnummer.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Postcode">http://bag.basisregistraties.overheid.nl/id/concept/Postcode</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4248,6 +4328,11 @@ huisnummer.</td>
 Funderingspecifieke informatie:
 
 De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4423,6 +4508,11 @@ Dit gegeven dient te worden opgenomen op het moment dat een object is gelegen in
 
 Een adresseerbaar object is in de BAG een verblijfsobject, een standplaats of een ligplaats. Voor de funderingsaanpak, en daarmee ook voor het Informatiemodel Funderingen, zijn standplaatsen en ligplaatsen buiten scope.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/AdresseerbaarObject">http://bag.basisregistraties.overheid.nl/id/concept/AdresseerbaarObject</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -4474,6 +4564,11 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <th>Definitie</th>
 <td>Een adresseerbaar object heeft als nevenadres een nummeraanduiding.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Nevenadres">http://bag.basisregistraties.overheid.nl/id/concept/Nevenadres</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -4522,6 +4617,11 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Hoofdadres">http://bag.basisregistraties.overheid.nl/id/concept/Hoofdadres</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4584,6 +4684,11 @@ Funderingspecifieke informatie:
 In de BAG zijn adressen niet aan een pand gekoppeld, maar aan verblijfsobjecten die weer aan panden zijn gerelateerd. Een verblijfsobject is een zelfstandig bruikbare eenheid, met een eigen toegang.
 
 Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één woonhuis is, dan heeft het pand één verblijfsobject. Als bijvoorbeeld een pand op de begane grond een winkel heeft en twee appartementen erboven met elk een eigen toegang, dan heeft het pand drie verblijfsobjecten. Een verblijfsobject hoort meestal bij één pand maar kan deel uitmaken van meerdere panden.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Verblijfsobject">http://bag.basisregistraties.overheid.nl/id/concept/Verblijfsobject</a></td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
@@ -4717,6 +4822,11 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 <th>Toelichting</th>
 <td>Elk verblijfsobject waarvan gegevens zijn opgenomen in de basisregistratie gebouwen wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -4772,6 +4882,11 @@ In de BAG wordt het oorspronkelijke gebruiksdoel geregistreerd. Er is geen verpl
 
 De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG houdt dat in: panden die minimaal één verblijfsobject omvatten dat het gebruiksdoel &#39;woonfunctie&#39; heeft.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel">http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -4818,6 +4933,11 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
 <td>De BAG bevat gegevens over zowel daadwerkelijk aanwezige verblijfsobjecten, als nog tot stand te brengen en verdwenen verblijfsobjecten. Om het onderscheid tussen de stadia in de levenscyclus van het verblijfsobject te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -4970,6 +5090,11 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <td>Een codering van de verschillende waarden die de status
 van een pand kan aannemen.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -5061,6 +5186,11 @@ Pand ten onrechte opgevoerd</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een categorisering waarmee het gebruiksdoel van een object kan worden verbijzonderd.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel">http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel</a></td>
 </tr>
 <tbody>
 </tbody>
@@ -5160,6 +5290,11 @@ Niet in dit lid benoemde gebruiksfunctie voor activiteiten waarbij het verblijve
 <th>Definitie</th>
 <td>Een aanduiding van alle waarden die de status van een openbare ruimte of een nummeraanduiding kan aannemen.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -5204,6 +5339,11 @@ Naam is ingetrokken door bevoegd gezag.</td>
 <th>Definitie</th>
 <td>Een aanduiding van alle waarden die de status van een
 verblijfsobject kan aannemen.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tbody>
 </tbody>

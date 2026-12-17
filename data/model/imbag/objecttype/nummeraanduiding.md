@@ -26,6 +26,11 @@ Welke panden bij een adres (nummeraanduiding) horen, kan worden bepaald door na 
 
 Welke adressen bij een pand horen, kan worden bepaald door na te gaan welke verblijfsobjecten (= adresseerbare objecten) deel uitmaken van dat pand, en welke adressen (nummeraanduidingen) gekoppeld zijn aan die verblijfsobjecten.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Nummeraanduiding">http://bag.basisregistraties.overheid.nl/id/concept/Nummeraanduiding</a></td>
+</tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
 <td>De basisregistratie adressen en gebouwen bevat alle officieel als zodanig toegekende nummeraanduidingen op het Nederlandse grondgebied. Nieuwe nummeraanduidingen worden in de basisregistratie adressen en gebouwen opgenomen op basis van daartoe aangewezen brondocumenten waarin het ontstaan van de nummeraanduiding als zodanig is vastgelegd. Daarnaast bevat de basisregistratie adressen en gebouwen alle geconstateerde nummeraanduidingen in de zin van artikel 2, tweede lid, onderdeel b, sub 5 van de wet. De gegevens over nummeraanduidingen blijven in de basisregistratie adressen en gebouwen aanwezig, ook indien de nummeraanduiding als zodanig wordt ingetrokken. De basisregistratie adressen en gebouwen bevat in principe geen gegevens over nummeraanduidingen die voor 1 juli 2009 zijn ingetrokken.</td>
@@ -184,6 +189,11 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <th>Toelichting</th>
 <td>Elke nummeraanduiding waarvan gegevens zijn opgenomen in de basisregistratie adressen en gebouwen, wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -227,6 +237,11 @@ Een adresseerbaar object ligt aan een openbare ruimte.</td>
 <th>Definitie</th>
 <td>Een door of namens het gemeentebestuur ten aanzien
 van een adresseerbaar object toegekende nummering.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisnummer">http://bag.basisregistraties.overheid.nl/id/concept/Huisnummer</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -274,6 +289,11 @@ van een adresseerbaar object toegekende toevoeging
 aan een huisnummer in de vorm van een alfanumeriek
 teken.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisletter">http://bag.basisregistraties.overheid.nl/id/concept/Huisletter</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -320,6 +340,11 @@ van een adresseerbaar object toegekende nadere
 toevoeging aan een huisnummer of een combinatie van
 huisnummer en huisletter.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Huisnummertoevoeging">http://bag.basisregistraties.overheid.nl/id/concept/Huisnummertoevoeging</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -364,6 +389,11 @@ huisnummer en huisletter.</td>
 <td>De door PostNL vastgestelde code behorende bij een
 bepaalde combinatie van een straatnaam en een
 huisnummer.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Postcode">http://bag.basisregistraties.overheid.nl/id/concept/Postcode</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -415,6 +445,11 @@ huisnummer.</td>
 Funderingspecifieke informatie:
 
 De nummeraanduiding van een pand kan in gebruik zijn of kan ingetrokken zijn.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>

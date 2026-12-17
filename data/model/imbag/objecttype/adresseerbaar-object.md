@@ -18,6 +18,11 @@
 
 Een adresseerbaar object is in de BAG een verblijfsobject, een standplaats of een ligplaats. Voor de funderingsaanpak, en daarmee ook voor het Informatiemodel Funderingen, zijn standplaatsen en ligplaatsen buiten scope.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/AdresseerbaarObject">http://bag.basisregistraties.overheid.nl/id/concept/AdresseerbaarObject</a></td>
+</tr>
 <tbody>
 </tbody>
 </table>
@@ -69,6 +74,11 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <th>Definitie</th>
 <td>Een adresseerbaar object heeft als nevenadres een nummeraanduiding.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Nevenadres">http://bag.basisregistraties.overheid.nl/id/concept/Nevenadres</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -117,6 +127,11 @@ Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
 <tr data-md-field="definitie" data-md-definition>
 <th>Definitie</th>
 <td>Een adresseerbaar object heeft als hoofadres een nummeraanduiding.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Hoofdadres">http://bag.basisregistraties.overheid.nl/id/concept/Hoofdadres</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
@@ -179,6 +194,11 @@ Funderingspecifieke informatie:
 In de BAG zijn adressen niet aan een pand gekoppeld, maar aan verblijfsobjecten die weer aan panden zijn gerelateerd. Een verblijfsobject is een zelfstandig bruikbare eenheid, met een eigen toegang.
 
 Een pand omvat één of meer verblijfsobjecten. Als bijvoorbeeld een pand één woonhuis is, dan heeft het pand één verblijfsobject. Als bijvoorbeeld een pand op de begane grond een winkel heeft en twee appartementen erboven met elk een eigen toegang, dan heeft het pand drie verblijfsobjecten. Een verblijfsobject hoort meestal bij één pand maar kan deel uitmaken van meerdere panden.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Verblijfsobject">http://bag.basisregistraties.overheid.nl/id/concept/Verblijfsobject</a></td>
 </tr>
 <tr data-md-field="populatie">
 <th>Populatie</th>
@@ -312,6 +332,11 @@ Een Adresseerbaar object is een (abstract) object waaraan adressen kunnen worden
 <th>Toelichting</th>
 <td>Elk verblijfsobject waarvan gegevens zijn opgenomen in de basisregistratie gebouwen wordt uniek aangeduid door middel van een identificatiecode.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Identificatie">http://bag.basisregistraties.overheid.nl/id/concept/Identificatie</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Ja</td>
@@ -367,6 +392,11 @@ In de BAG wordt het oorspronkelijke gebruiksdoel geregistreerd. Er is geen verpl
 
 De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG houdt dat in: panden die minimaal één verblijfsobject omvatten dat het gebruiksdoel &#39;woonfunctie&#39; heeft.</td>
 </tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel">http://bag.basisregistraties.overheid.nl/id/concept/Gebruiksdoel</a></td>
+</tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
 <td>Nee</td>
@@ -413,6 +443,11 @@ De scope van het Informatiemodel Funderingen zijn woningen. In termen van de BAG
 <tr data-md-field="toelichting">
 <th>Toelichting</th>
 <td>De BAG bevat gegevens over zowel daadwerkelijk aanwezige verblijfsobjecten, als nog tot stand te brengen en verdwenen verblijfsobjecten. Om het onderscheid tussen de stadia in de levenscyclus van het verblijfsobject te kunnen maken, wordt gebruik gemaakt van dit statusgegeven.</td>
+</tr>
+<tr data-md-field="begrip">
+<th>Begrip</th>
+<td>
+<a href="http://bag.basisregistraties.overheid.nl/id/concept/Status">http://bag.basisregistraties.overheid.nl/id/concept/Status</a></td>
 </tr>
 <tr data-md-field="identificerend">
 <th>Identificerend</th>
